@@ -1,7 +1,7 @@
 {
   "league": "KLEAGUE",
   "season": "2026",
-  "collected_at": "2026-11-28T10:08:16+09:00",
+  "collected_at": "2026-11-29T01:18:28+09:00",
   "source_url": "https://portal.kleague.com/mainFrame.do (관중정보)",
   "games": [
     {
@@ -4803,6 +4803,66 @@
       "away": "충남아산",
       "venue": "목동 종합",
       "attendance": 4690
+    },
+    {
+      "game_id": "하나은행 K리그1 2026-217",
+      "date": "2026-11-28",
+      "stage": "k1",
+      "competition": "하나은행 K리그1 2026",
+      "home": "서울",
+      "away": "대전",
+      "venue": "서울 월드컵",
+      "attendance": 27477
+    },
+    {
+      "game_id": "하나은행 K리그1 2026-218",
+      "date": "2026-11-28",
+      "stage": "k1",
+      "competition": "하나은행 K리그1 2026",
+      "home": "안양",
+      "away": "제주",
+      "venue": "안양 종합",
+      "attendance": 4052
+    },
+    {
+      "game_id": "하나은행 K리그1 2026-219",
+      "date": "2026-11-28",
+      "stage": "k1",
+      "competition": "하나은행 K리그1 2026",
+      "home": "포항",
+      "away": "광주",
+      "venue": "포항 스틸야드",
+      "attendance": 7865
+    },
+    {
+      "game_id": "하나은행 K리그1 2026-220",
+      "date": "2026-11-28",
+      "stage": "k1",
+      "competition": "하나은행 K리그1 2026",
+      "home": "부천",
+      "away": "김천",
+      "venue": "부천 종합",
+      "attendance": 3748
+    },
+    {
+      "game_id": "하나은행 K리그2 2026-265",
+      "date": "2026-11-28",
+      "stage": "k2",
+      "competition": "하나은행 K리그2 2026",
+      "home": "용인",
+      "away": "파주",
+      "venue": "용인 미르",
+      "attendance": 2831
+    },
+    {
+      "game_id": "하나은행 K리그2 2026-268",
+      "date": "2026-11-28",
+      "stage": "k2",
+      "competition": "하나은행 K리그2 2026",
+      "home": "김해",
+      "away": "성남",
+      "venue": "김해 종합",
+      "attendance": 2115
     }
   ]
 }
