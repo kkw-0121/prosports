@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T10:03:07+09:00",
-  "as_of": "2026-11-29",
+  "generated_at": "2026-11-30T01:18:52+09:00",
+  "as_of": "2026-11-30",
   "excel_as_of": "2026.11.24",
   "rows": [
     {
@@ -70,9 +70,9 @@
       "row": "2027 (2026-2027)",
       "year": "2027",
       "split": "2026-2027",
-      "attendance": 384949,
-      "games": 147,
-      "average": 2618.700680272109,
+      "attendance": 389929,
+      "games": 149,
+      "average": 2616.973154362416,
       "complete": true
     }
   ],
@@ -352,7 +352,7 @@
             "average": null
           },
           "has_data": false,
-          "collected_at": "2026-11-29T10:00:53+09:00",
+          "collected_at": "2026-11-30T01:16:44+09:00",
           "last_game": null,
           "official": [],
           "official_status": "not_provided",
@@ -362,8 +362,8 @@
       "status": {
         "state": "ok",
         "label": "정상",
-        "message": "마지막 성공 2026-11-29 10:00",
-        "last_success": "2026-11-29T10:00:53+09:00"
+        "message": "마지막 성공 2026-11-30 01:16",
+        "last_success": "2026-11-30T01:16:44+09:00"
       }
     },
     "KLEAGUE": {
@@ -658,9 +658,9 @@
         }
       },
       "status": {
-        "state": "ok",
-        "label": "정상",
-        "message": "마지막 성공 2026-11-29 10:01",
+        "state": "fail",
+        "label": "실패",
+        "message": "TimeoutError: Locator.click: Timeout 45000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=\"조회\")\n    - locator resolved to <button type=\"button\" id=\"btnSearch\" class=\"btn-primary btn-sm-search btn-searchForm\">조회</button>\n  - attempting click action\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div id=\"loading_goal\" class=\"loading-goal\">…</div> intercepts pointer events\n    - retrying click action\n    - waiting 20ms\n    2 × waiting for element to be visible, enabled and stable\n      - element is visible, enabled and stable\n      - scrolling into view if needed\n      - done scrolling\n      - <div id=\"loading_goal\" class=\"loading-goal\">…</div> intercepts pointer events\n    - retrying click action\n      - waiting 100ms\n    86 × waiting for element to be visible, enabled and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - <div id=\"loading_goal\" class=\"loading-goal\">…</div> intercepts pointer events\n     - retrying click action\n       - waiting 500ms\n",
         "last_success": "2026-11-29T10:01:59+09:00"
       }
     },
@@ -894,7 +894,7 @@
             "average": 3217.194805194805
           },
           "has_data": true,
-          "collected_at": "2026-11-29T10:02:30+09:00",
+          "collected_at": "2026-11-30T01:18:18+09:00",
           "last_game": "2026-11-19",
           "official": [
             {
@@ -913,8 +913,8 @@
       "status": {
         "state": "ok",
         "label": "정상",
-        "message": "마지막 성공 2026-11-29 10:02",
-        "last_success": "2026-11-29T10:02:30+09:00"
+        "message": "마지막 성공 2026-11-30 01:18",
+        "last_success": "2026-11-30T01:18:18+09:00"
       }
     },
     "WKBL": {
@@ -1147,8 +1147,8 @@
             "average": 1399.25
           },
           "has_data": true,
-          "collected_at": "2026-11-29T10:02:39+09:00",
-          "last_game": "2026-11-28",
+          "collected_at": "2026-11-30T01:18:28+09:00",
+          "last_game": "2026-11-29",
           "official": [
             {
               "key": "total",
@@ -1161,15 +1161,15 @@
           ],
           "official_status": "provided",
           "notes": [
-            "관중 반영 대기 4경기 (연맹 집계 반영 후 포함): 2026-11-25 우리은행-KB스타즈, 2026-11-27 삼성생명-신한은행, 2026-11-28 BNK 썸-KB스타즈"
+            "관중 반영 대기 5경기 (연맹 집계 반영 후 포함): 2026-11-25 우리은행-KB스타즈, 2026-11-27 삼성생명-신한은행, 2026-11-28 BNK 썸-KB스타즈"
           ]
         }
       },
       "status": {
         "state": "ok",
         "label": "정상",
-        "message": "마지막 성공 2026-11-29 10:02",
-        "last_success": "2026-11-29T10:02:39+09:00"
+        "message": "마지막 성공 2026-11-30 01:18",
+        "last_success": "2026-11-30T01:18:28+09:00"
       }
     },
     "KOVO": {
@@ -1506,9 +1506,9 @@
           "source": "collected",
           "items": {
             "men_regular": {
-              "attendance": 55458,
-              "games": 25,
-              "average": 2218.32
+              "attendance": 58416,
+              "games": 26,
+              "average": 2246.769230769231
             },
             "men_postseason": {
               "attendance": 0,
@@ -1516,9 +1516,9 @@
               "average": null
             },
             "women_regular": {
-              "attendance": 53782,
-              "games": 25,
-              "average": 2151.28
+              "attendance": 55804,
+              "games": 26,
+              "average": 2146.3076923076924
             },
             "women_postseason": {
               "attendance": 0,
@@ -1532,13 +1532,13 @@
             }
           },
           "total": {
-            "attendance": 109240,
-            "games": 50,
-            "average": 2184.8
+            "attendance": 114220,
+            "games": 52,
+            "average": 2196.5384615384614
           },
           "has_data": true,
-          "collected_at": "2026-11-29T10:03:07+09:00",
-          "last_game": "2026-11-28",
+          "collected_at": "2026-11-30T01:18:52+09:00",
+          "last_game": "2026-11-29",
           "official": [],
           "official_status": "not_provided",
           "notes": []
@@ -1547,8 +1547,8 @@
       "status": {
         "state": "ok",
         "label": "정상",
-        "message": "마지막 성공 2026-11-29 10:03",
-        "last_success": "2026-11-29T10:03:07+09:00"
+        "message": "마지막 성공 2026-11-30 01:18",
+        "last_success": "2026-11-30T01:18:52+09:00"
       }
     }
   },
@@ -8267,6 +8267,12 @@
             "day": 29,
             "attendance": 109240,
             "games": 50
+          },
+          {
+            "date": "2026-11-29",
+            "day": 30,
+            "attendance": 114220,
+            "games": 52
           }
         ],
         "prev": [
@@ -9130,27 +9136,57 @@
           }
         ],
         "compare": {
-          "day": 29,
-          "date": "2026-11-28",
-          "prev_date": "2025-11-15",
+          "day": 30,
+          "date": "2026-11-29",
+          "prev_date": "2025-11-16",
           "cur": {
-            "attendance": 109240,
-            "games": 50,
-            "average": 2184.8
+            "attendance": 114220,
+            "games": 52,
+            "average": 2196.5384615384614
           },
           "prev": {
-            "attendance": 104600,
-            "games": 49,
-            "average": 2134.6938775510203
+            "attendance": 111485,
+            "games": 51,
+            "average": 2185.9803921568628
           },
-          "rate_attendance": 4.435946462715106,
-          "rate_average": 2.3472275334608192
+          "rate_attendance": 2.453244831143203,
+          "rate_average": 0.48299012285198206
         },
         "notes": []
       }
     }
   ],
   "recent": [
+    {
+      "league": "WKBL",
+      "date": "2026-11-29",
+      "label": "정규리그",
+      "home": "BNK 썸",
+      "away": "삼성생명",
+      "venue": null,
+      "attendance": null,
+      "pending": true
+    },
+    {
+      "league": "KOVO",
+      "date": "2026-11-29",
+      "label": "남자부 정규리그",
+      "home": "삼성화재",
+      "away": "현대캐피탈",
+      "venue": "대전충무체육관",
+      "attendance": 2958,
+      "pending": false
+    },
+    {
+      "league": "KOVO",
+      "date": "2026-11-29",
+      "label": "여자부 정규리그",
+      "home": "SOOP",
+      "away": "한국도로공사",
+      "venue": "숲 스타디움",
+      "attendance": 2022,
+      "pending": false
+    },
     {
       "league": "WKBL",
       "date": "2026-11-28",
@@ -9349,16 +9385,6 @@
       "away": "GS칼텍스",
       "venue": "대전충무체육관",
       "attendance": 1632,
-      "pending": false
-    },
-    {
-      "league": "WKBL",
-      "date": "2026-11-23",
-      "label": "정규리그",
-      "home": "신한은행",
-      "away": "하나은행",
-      "venue": null,
-      "attendance": null,
       "pending": false
     }
   ],

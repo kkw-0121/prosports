@@ -1,7 +1,7 @@
 {
   "league": "KOVO",
   "season": "2026-2027",
-  "collected_at": "2026-11-29T10:03:07+09:00",
+  "collected_at": "2026-11-30T01:18:52+09:00",
   "source_url": "https://kovo.co.kr/games/v-leagues/schedules?season=023&gender=all&league=201",
   "games": [
     {
@@ -553,6 +553,28 @@
       "away": "IBK기업은행",
       "venue": "대전충무체육관",
       "attendance": 2978
+    },
+    {
+      "game_id": "023-201-1-51",
+      "date": "2026-11-29",
+      "stage": "regular",
+      "division": "men",
+      "league_name": "정규리그",
+      "home": "삼성화재",
+      "away": "현대캐피탈",
+      "venue": "대전충무체육관",
+      "attendance": 2958
+    },
+    {
+      "game_id": "023-201-2-52",
+      "date": "2026-11-29",
+      "stage": "regular",
+      "division": "women",
+      "league_name": "정규리그",
+      "home": "SOOP",
+      "away": "한국도로공사",
+      "venue": "숲 스타디움",
+      "attendance": 2022
     }
   ],
   "notes": [
