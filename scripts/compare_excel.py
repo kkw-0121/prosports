@@ -43,7 +43,9 @@ def allowed_cells(cfg) -> set[tuple[str, str]]:
                 ok.add((wb["summary_sheet"], f"{col}{r}"))
             code = next(k for k, v in cfg["leagues"].items() if v is lg)
             sid = season_id(srow, lg)
-            if sid in lg["collect"] or (ROOT / "data" / "games" / f"{code}_{sid}.json").exists():
+            # 자동 수집 시즌 + 경기별 자료가 있는 시즌(기준일 보기에서 날짜만큼 잘라 채움)
+            if sid in lg["collect"] or any((ROOT / "data" / folder / f"{code}_{sid}.json").exists()
+                                           for folder in ("games", "reference")):
                 for it in lg["items"]:
                     ok.add((lg["sheet"], f"{it['attendance_col']}{it['first_row'] + i}"))
                     ok.add((lg["sheet"], f"{it['games_col']}{it['first_row'] + i}"))

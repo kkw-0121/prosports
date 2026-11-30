@@ -67,6 +67,14 @@
       const is = this.doc.createElementNS(NS, "is"), t = this.doc.createElementNS(NS, "t");
       t.textContent = text; is.appendChild(t); c.appendChild(is);
     }
+    /** 값 지우기 (수식 칸은 건드리지 않음) */
+    clear(ref) {
+      const c = this.cell(ref);
+      if (this.child(c, "f")) return false;
+      [...c.childNodes].forEach((n) => c.removeChild(n));
+      c.removeAttribute("t");
+      return true;
+    }
     getNumber(ref) {
       const v = this.child(this.cell(ref), "v");
       return v && v.textContent !== "" && !isNaN(+v.textContent) ? +v.textContent : 0;
@@ -122,7 +130,15 @@
         : `<c r="${col}${r}" s="${s}" t="inlineStr"><is><t xml:space="preserve">${xmlEsc(v)}</t></is></c>`);
     let r = 1;
     rows.push(`<row r="${r}">${cell("A", r, "연맹 공식 누적치 대조", st.title)}</row>`); r += 1;
-    rows.push(`<row r="${r}">${cell("A", r, `기준일 ${D.as_of.replaceAll("-", ".")} · 종합·리그별 시트는 경기별 합계로 채움 · 차이 = 연맹 공식 − 경기별 합계`, st.text)}</row>`); r += 2;
+    rows.push(`<row r="${r}">${cell("A", r, `기준일 ${D.as_of.replaceAll("-", ".")} · 종합·리그별 시트는 경기별 합계로 채움 · 차이 = 연맹 공식 − 경기별 합계`, st.text)}</row>`); r += 1;
+    // 기준일 값을 알 수 없는 종목이 있으면, 종합 시트 합계에서 빠진다는 경고
+    const excl = (D.rows || []).filter((x) => x.excluded && x.excluded.length)
+      .map((x) => `${x.year}행 ${x.excluded.map((c) => D.leagues[c].name).join("·")}`);
+    if (excl.length) {
+      rows.push(`<row r="${r}">${cell("A", r, `※ 기준일 값을 알 수 없어 빈칸으로 둔 종목(${excl.join(", ")})은 종합 시트 합계에서 0으로 계산됩니다.`, st.textWarn)}</row>`);
+      r += 1;
+    }
+    r += 1;
     const cols = ["종목", "시즌", "항목", "경기별 합계", "연맹 공식", "차이", "비고"];
     rows.push(`<row r="${r}">${cols.map((h, i) => cell("ABCDEFG"[i], r, h, st.head)).join("")}</row>`); r += 1;
     for (const [code, lg] of Object.entries(D.leagues)) {
@@ -141,7 +157,7 @@
         } else {
           rows.push(`<row r="${r}">${cell("A", r, name, st.text)}${cell("B", r, sid, st.text)}${cell("C", r, "시즌 전체", st.text)}`
             + `${cell("D", r, s.total.attendance, st.num)}${cell("E", r, null, st.text)}${cell("F", r, null, st.text)}`
-            + `${cell("G", r, s.has_data ? "공식 누적치 미제공" : "아직 경기 없음", st.text)}</row>`);
+            + `${cell("G", r, D.past ? (s.source === "unknown" ? "기준일 값 알 수 없음 (경기별 자료 없음)" : "과거 기준일 보기라 공식 누적치 비교 안 함") : (s.has_data ? "공식 누적치 미제공" : "아직 경기 없음"), st.text)}</row>`);
           r += 1;
         }
         for (const n of s.notes) {
@@ -189,8 +205,21 @@
         if (s.source === "baseline") return;            // 엑셀 확정값 시즌은 양식 그대로
         for (const it of xl.items) {
           const v = s.items[it.key], row = it.first_row + i;
-          if (!v || (!v.games && !v.attendance)) continue;           // 경기 없음 → 양식 그대로(빈칸)
-          if (v.attendance == null) { skipped.push(`${lg.name} ${sid} ${it.label}`); continue; }   // 모르면 비워 둠
+          const aRef = `${it.attendance_col}${row}`, gRef = `${it.games_col}${row}`;
+          if (v && v.attendance == null && v.games == null) {          // 기준일 값을 알 수 없음 → 빈칸 (0 과 구분)
+            skipped.push(`${lg.name} ${sid} ${it.label}`);
+            if (D.past) { sh.clear(aRef); sh.clear(gRef); }
+            continue;
+          }
+          if (!v || (!v.games && !v.attendance)) {                    // 경기 없음
+            if (D.past) { sh.setNumber(aRef, 0); sh.setNumber(gRef, 0); }   // 과거 기준일: 양식의 최신 값이 남지 않게 0
+            continue;                                                // 최신 기준: 양식 그대로(빈칸)
+          }
+          if (v.attendance == null) {                                // 모르면 비워 둠
+            skipped.push(`${lg.name} ${sid} ${it.label}`);
+            if (D.past) { sh.clear(aRef); sh.clear(gRef); }
+            continue;
+          }
           const a = sh.setNumber(`${it.attendance_col}${row}`, v.attendance);
           const g = sh.setNumber(`${it.games_col}${row}`, v.games);
           if (!a || !g) throw new Error(`${xl.sheet} ${row}행은 수식 칸이라 바꾸지 않음 (설정 확인 필요)`);

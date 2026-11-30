@@ -26,7 +26,18 @@
     <section class="season-bar" aria-label="시즌 선택">
       <span class="season-bar-label">시즌</span>
       <div class="chips" id="seasonChips" role="tablist"></div>
+      <div class="asof-box">
+        <span class="asof-label">기준일</span>
+        <input type="hidden" id="asOfInput">
+        <button type="button" class="asof-btn" id="asOfBtn" aria-haspopup="dialog" aria-expanded="false">
+          <span class="asof-btn-text"></span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+        </button>
+        <div class="cal" id="asOfCal" role="dialog" aria-label="기준일 고르기" hidden></div>
+        <button type="button" class="asof-reset" id="asOfReset" hidden>최신으로</button>
+      </div>
     </section>
+    <div class="asof-notice" id="asOfNotice" hidden></div>
 
     <section class="kpis" id="kpis"></section>
 
@@ -101,6 +112,8 @@
   <div class="tooltip" id="tooltip" role="status" hidden></div>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.6/dist/chart.umd.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+  <script src="assets/calendar.js?v=__BUILD__"></script>
+  <script src="assets/asof.js?v=__BUILD__"></script>
   <script src="assets/excel.js?v=__BUILD__"></script>
   <script src="assets/app.js?v=__BUILD__"></script>
 </body>

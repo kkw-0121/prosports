@@ -7,6 +7,7 @@
 """
 from __future__ import annotations
 
+import json
 import sys
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -214,6 +215,42 @@ def build_recent(cfg: dict, as_of: str) -> list[dict]:
     return rows
 
 
+GAMES_OUT = ROOT / "site" / "data" / "games.json"
+
+
+def build_games_bundle(cfg: dict) -> dict:
+    """기준일 보기용 경기별 자료 묶음. 화면에서 날짜를 바꿀 때만 불러온다.
+
+    {리그: {시즌: {live, snapshot, games: [[날짜, 항목키, 관중|null, 홈, 원정, 경기장, 반영대기]], history}}}
+    경기별 자료가 있는 시즌만 (자동 수집 파일 우선, 없으면 비교용 자료).
+    """
+    out = {}
+    for code, lg in cfg["leagues"].items():
+        for srow in cfg["seasons"]:
+            sid = season_id(srow, lg)
+            path = _per_game_file(code, sid)
+            if path is None:
+                continue
+            data = load_json(path)
+            rows = []
+            for g in data["games"]:
+                item = next((it for it in lg["items"] if g["stage"] in it["stages"]
+                             and ("division" not in it or it["division"] == g.get("division"))), None)
+                if item is None:
+                    continue
+                rows.append([g["date"], item["key"], g.get("attendance"), g.get("home"), g.get("away"),
+                             g.get("venue"), 1 if g.get("pending") else 0])
+            rows.sort(key=lambda r: r[0])
+            out.setdefault(code, {})[sid] = {
+                "live": sid in lg["collect"],
+                "snapshot": data.get("attendance_method") == "season_total_snapshot",
+                "games": rows,
+                "history": [[h["last_game"], h["games"], h["total"]] for h in data.get("total_history", [])
+                            if h.get("last_game")],
+            }
+    return out
+
+
 def main() -> None:
     cfg = load_config()
     base = load_json(BASELINE_PATH)
@@ -228,6 +265,7 @@ def main() -> None:
             sid = season_id(srow, lg)
             src = "baseline"
             notes, official, collected_at = [], None, None
+            snap = {}      # 여자농구: 일정상 경기 수 · 관중 반영 경기 수 · 반영 기준일
             gpath = DATA_DIR / "games" / f"{code}_{sid}.json"
             if gpath.exists():
                 # 수집 파일이 있으면 그 값을 씀. collect 목록에 있으면 '진행 중'(collected),
@@ -240,6 +278,11 @@ def main() -> None:
                 opath = DATA_DIR / "official" / f"{code}_{sid}.json"
                 official = load_json(opath) if opath.exists() else None
                 last_game = max((g["date"] for g in data["games"]), default=None)
+                if data.get("attendance_method") == "season_total_snapshot":
+                    hist = [h for h in data.get("total_history", []) if h.get("last_game")]
+                    snap = {"played_games": len(data["games"]),
+                            "pending_games": sum(1 for g in data["games"] if g.get("pending")),
+                            "reflected_through": hist[-1]["last_game"] if hist else None}
             else:
                 items = {k: {"attendance": v["attendance"], "games": v["games"]}
                          for k, v in base["leagues"][code][sid].items()}
@@ -261,6 +304,7 @@ def main() -> None:
                 "official_status": ("provided" if official else
                                     ("not_provided" if src in ("collected", "final") else "baseline")),
                 "notes": notes,
+                **snap,
             }
         leagues_out[code] = {
             "code": code, "name": lg["name"], "abbr": lg.get("abbr", code), "sheet": lg["sheet"],
@@ -306,7 +350,9 @@ def main() -> None:
                         for code, lg in cfg["leagues"].items()},
         },
     })
-    print(f"저장: {OUT}")
+    GAMES_OUT.write_text(json.dumps(build_games_bundle(cfg), ensure_ascii=False, separators=(",", ":")),
+                         encoding="utf-8")   # 크기를 줄이려고 줄바꿈 없이 저장
+    print(f"저장: {OUT}, {GAMES_OUT}")
 
 
 if __name__ == "__main__":

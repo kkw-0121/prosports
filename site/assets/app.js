@@ -32,7 +32,7 @@
   }
   const shortSeason = (sid) => (sid.includes("-") ? `${sid.slice(0, 4)}-${sid.slice(-2)}` : sid);
 
-  let D, leagues, codes, rowIdx, mainSport, detailSport, progSport;
+  let CAL, D, RAW, G, leagues, codes, rowIdx, mainSport, detailSport, progSport;
   const charts = {};
 
   // ---------------------------------------------------------------- 공통 계산
@@ -92,7 +92,7 @@
     const basis = p?.partial ? `전 시즌 같은 종목(${p.names.join("·")})` : "전 시즌";
     $("#kpis").innerHTML = `
       <div class="card kpi">
-        <div class="label">전체 총 관중 ${live ? '<span class="tag live">진행 중</span>' : ""}</div>
+        <div class="label">전체 총 관중 ${live ? '<span class="tag live">진행 중</span>' : ""}${excludedTag(r)}</div>
         <div class="value">${num(r.attendance)}<span class="unit">명</span></div>
         <div class="meta"><span>약 ${koUnit(r.attendance)}</span><span>${esc(r.row)}</span></div>
       </div>
@@ -115,13 +115,15 @@
       const prev = rowIdx > 0 ? seasonOf(c, rowIdx - 1) : null;
       const badge = isLive(c, rowIdx) ? (s.has_data ? BADGE.live : BADGE.pre) : BADGE.final;
       let body;
-      if (!s.has_data) {
+      if (s.source === "unknown") {
+        body = `<div class="empty">기준일 값 알 수 없음<br><small>경기별 관중 자료가 없는 시즌</small></div>`;
+      } else if (!s.has_data) {
         const last = prev && prev.has_data ? `직전 시즌 ${shortSeason(seasonKey(c, rowIdx - 1))}: ${koUnit(prev.total.attendance)}` : "";
         body = `<div class="empty">아직 경기 없음<br><small>${esc(last)}</small></div>`;
       } else {
         body = `
           <div class="big">${num(s.total.attendance)}<small>${koUnit(s.total.attendance)}</small></div>
-          <dl><dt>경기 수</dt><dd>${num(s.total.games)}</dd><dt>평균</dt><dd>${num(s.total.average)}명</dd></dl>
+          <dl><dt>경기 수</dt><dd>${num(s.total.games)}</dd><dt>평균</dt><dd>${num(s.total.average)}명</dd></dl>${snapLine(s)}
           <div class="foot-row"><span class="card-sub">평균 · 전 시즌 대비</span>${deltaTag(delta(s.total.average, prev?.total.average), "평균 관중 전 시즌 대비")}</div>`;
       }
       return `<article class="card sport ${c === mainSport ? "active" : ""}" style="--c:${color(c)}" data-code="${c}" tabindex="0">
@@ -241,13 +243,18 @@
         return `<div class="off-row diff"><div class="t">${esc(o.label)} <span>공식 집계와 ${num(Math.abs(o.diff))}명 차이</span></div>
           <div class="d">경기별 합계 ${num(o.ours)}명 · 연맹 공식 ${num(o.official)}명 (${o.diff > 0 ? "공식이 많음" : "공식이 적음"})</div></div>`;
       }).join("");
+    } else if (s.official_status === "past") {
+      box = `<div class="off-row none"><div class="t">기준일 보기 중</div><div class="d">연맹 공식 누적치는 최신 값이라, 과거 기준일에서는 비교하지 않음</div></div>`;
     } else if (s.official_status === "not_provided") {
       box = `<div class="off-row none"><div class="t">공식 누적치 미제공</div><div class="d">연맹이 이 시즌 누적 관중을 따로 발표하지 않아 경기별 합계만 표시</div></div>`;
     } else {
       box = `<div class="off-row none"><div class="t">확정값</div><div class="d">지난 시즌은 엑셀에 입력된 확정값(엑셀 기준일 ${esc(D.excel_as_of)})을 사용</div></div>`;
     }
     box += s.notes.map((n) => `<div class="note">${esc(n)}</div>`).join("");
-    if (s.source !== "baseline" && s.last_game) box += `<div class="note">마지막 반영 경기 ${s.last_game.replaceAll("-", ".")} · 수집 ${s.collected_at.slice(0, 16).replace("T", " ")}</div>`;
+    if (s.source !== "baseline" && s.last_game) {
+      const when = D.past ? ` · ${D.as_of.replaceAll("-", ".")} 기준` : (s.collected_at ? ` · 수집 ${s.collected_at.slice(0, 16).replace("T", " ")}` : "");
+      box += `<div class="note">마지막 반영 경기 ${s.last_game.replaceAll("-", ".")}${when}</div>`;
+    }
     $("#officialBox").innerHTML = `<h3 class="card-sub" style="margin:0">${shortSeason(sid)} 시즌 · 연맹 공식 집계 대조</h3>` + box;
 
     // 표: 칸마다 관중(크게) + 경기·평균(작게) → 열 수를 줄여 가로 스크롤 없이
@@ -260,6 +267,17 @@
         ${items.map((it) => statCell(se.items[it.key], it.label)).join("")}${statCell(se.total, "합계", "total")}</tr>`;
     }).join("");
     $("#detailTable").innerHTML = `<table class="stat stack"><thead>${head}</thead><tbody>${body}</tbody></table>`;
+  }
+
+  /** 기준일 값을 알 수 없는 종목이 전체 합계에서 빠졌을 때 표시 */
+  function excludedTag(r) {
+    if (!r.excluded || !r.excluded.length) return "";
+    return `<span class="tag warn" title="기준일 값을 알 수 없어 합계에서 빠짐">${r.excluded.map((c) => esc(leagues[c].name)).join("·")} 제외</span>`;
+  }
+  /** 여자농구: 일정상 경기 수 중 관중이 반영된 경기 수 */
+  function snapLine(s) {
+    if (s.played_games == null || !s.pending_games) return "";
+    return `<div class="snap-line">일정상 ${num(s.played_games)}경기 · 관중 반영 ${num(s.played_games - s.pending_games)}경기 (${esc((s.reflected_through || "").slice(5).replace("-", "."))}까지)</div>`;
   }
 
   /** 표는 최근 시즌이 위로: [값, 원래 순번] 목록을 거꾸로 (그래프는 왼쪽→오른쪽 시간순 그대로) */
@@ -280,7 +298,7 @@
     const body = newestFirst(D.rows).map(([r, i]) => `<tr class="${i === rowIdx ? "sel" : ""}">
       <td class="row-head">${esc(r.year)}<small>${esc(r.split)}</small></td>${codes.map((c) =>
         statCell(seasonOf(c, i).total, label(c))).join("")}
-      ${statCell({ attendance: r.attendance, games: r.games, average: r.average }, "전체", "total")}</tr>`).join("");
+      ${statCell({ attendance: r.attendance, games: r.games, average: r.average }, "전체", "total").replace("</td>", `${excludedTag(r) ? `<small class="warn-txt">${(r.excluded || []).map((c) => esc(leagues[c].name)).join("·")} 제외</small>` : ""}</td>`)}</tr>`).join("");
     $("#summaryTable").innerHTML = `<table class="stat stack"><thead>${head}</thead><tbody>${body}</tbody></table>`;
   }
 
@@ -396,6 +414,38 @@
     $("#recentTable").innerHTML = `<table class="recent stack"><thead><tr><th>날짜</th><th>리그</th><th>구분</th><th>경기</th><th>경기장</th><th class="num">관중</th></tr></thead><tbody>${body}</tbody></table>`;
   }
 
+  // ---------------------------------------------------------------- 기준일 보기 (assets/asof.js)
+  /** 화면 데이터 V 로 전체를 다시 그림. 시즌은 기준일의 연도, 종목은 기본 규칙(야구→축구→농구 순 첫 진행 종목) */
+  function show(V) {
+    D = V; leagues = D.leagues; codes = Object.keys(leagues);
+    const year = D.as_of.slice(0, 4);
+    rowIdx = D.rows.findIndex((r) => r.year === year);
+    if (rowIdx < 0) rowIdx = D.rows.reduce((last, r, i) => (r.year <= year ? i : last), D.rows.length - 1);
+    mainSport = detailSport = progSport = defaultSport(rowIdx);
+    const past = !!D.past;
+    $("#asOfReset").hidden = !past;
+    $("#asOfNotice").hidden = !past;
+    if (past) {
+      $("#asOfNotice").innerHTML = `<b>${D.as_of.replaceAll("-", ".")} 기준</b>으로 보는 중입니다. 그날까지 열린 경기만 더한 값이며, `
+        + `연맹 공식 누적치 비교는 최신 기준에서만 제공합니다. 엑셀 다운로드도 이 기준일로 만들어집니다.`;
+    }
+    renderHeader(); renderFoot(); renderAll();
+    if (D.recent) renderRecent();
+    if (CAL) { $("#asOfInput").value = D.as_of; CAL.sync(); }
+  }
+
+  async function setAsOf(date) {
+    if (!date || date >= RAW.as_of) { show(RAW); return; }
+    if (date < window.AsOf.minDate) date = window.AsOf.minDate;
+    try {
+      if (!G) G = await fetch("data/games.json", { cache: "no-store" }).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
+      show(window.AsOf.computeView(RAW, G, date));
+    } catch (e) {
+      alert(`기준일 자료를 불러오지 못했습니다: ${e.message}`);
+      $("#asOfInput").value = RAW.as_of; show(RAW);
+    }
+  }
+
   // ---------------------------------------------------------------- 엑셀 다운로드 (assets/excel.js)
   $("#btnExcel").addEventListener("click", async () => {
     const btn = $("#btnExcel");
@@ -419,14 +469,13 @@
   fetch("data/summary.json", { cache: "no-store" })
     .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then((data) => {
-      D = data; leagues = D.leagues; codes = Object.keys(leagues);
-      // 처음 시즌 = 올해 연도(한국 시간). 그 행이 아직 없으면 올해보다 앞선 가장 최근 행
-      const thisYear = String(new Date(Date.now() + 9 * 3600e3).getUTCFullYear());
-      rowIdx = D.rows.findIndex((r) => r.year === thisYear);
-      if (rowIdx < 0) rowIdx = D.rows.reduce((last, r, i) => (r.year <= thisYear ? i : last), D.rows.length - 1);
-      mainSport = detailSport = progSport = defaultSport(rowIdx);
-      renderHeader(); renderFoot(); renderAll();
-      if (D.recent) renderRecent();
+      RAW = data;
+      const input = $("#asOfInput");
+      input.min = window.AsOf.minDate; input.max = RAW.as_of; input.value = RAW.as_of;   // 기본: 최신
+      input.addEventListener("change", () => setAsOf(input.value));
+      CAL = window.AsOfCalendar.init({ input, button: $("#asOfBtn"), panel: $("#asOfCal") });
+      $("#asOfReset").addEventListener("click", () => { input.value = RAW.as_of; setAsOf(RAW.as_of); });
+      show(RAW);
     })
     .catch((e) => {
       document.querySelector(".page").insertAdjacentHTML("afterbegin",
