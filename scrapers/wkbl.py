@@ -22,6 +22,8 @@ from scrapers.base import CollectError, Http, Result, load_config, load_previous
 BASE = "https://www.wkbl.or.kr"
 SCHEDULE = f"{BASE}/game/sch/schedule1.asp"
 CROWD = f"{BASE}/history/crowd.asp"
+RESULT = f"{BASE}/game/result.asp"
+VENUE_RE = re.compile(r"\d{4}년 \d{1,2}월 \d{1,2}일 \S+ \d{1,2}:\d{2} (\S+)")
 REGULAR_TYPE = "01"
 
 
@@ -66,8 +68,22 @@ def _parse_month(html: str, code: str, ym: str) -> list[dict]:
             "date": f"{link_ym[:4]}-{link_ym[4:6]}-{int(day):02d}",
             "stage": "regular" if ym != "p" else "postseason",
             "home": names[0], "away": names[1], "venue": None,
+            "result_ym": link_ym,              # 결과 화면 주소용 (경기장 읽기)
         })
     return games
+
+
+def _venue(http: Http, code: str, g: dict) -> str | None:
+    """경기 결과 화면에서 경기장 이름 읽기 ('2026년 11월 1일 일요일 16:02 청주체육관'). 못 읽으면 비워 둠."""
+    _, gtype, gno = g["game_id"].split("-")
+    try:
+        html = http.get(RESULT, raw_name=f"result_{g['game_id']}.html",
+                        params={"season_gu": code, "gun": "1", "game_type": gtype, "game_no": gno,
+                                "ym": g.get("result_ym", ""), "viewType": "2"}).text
+    except CollectError:
+        return None
+    m = VENUE_RE.search(re.sub(r"\s+", " ", BeautifulSoup(html, "html.parser").get_text(" ")))
+    return m.group(1) if m else None
 
 
 def _season_total(http: Http, season: str) -> int:
@@ -102,6 +118,10 @@ def collect(season: str) -> Result:
     # 시즌 합계가 늘었을 때 대기 경기가 정확히 1경기면 증가분 = 그 경기 관중.
     for g in games:
         old = prev_games.get(g["game_id"])
+        if old is not None and old.get("venue"):
+            g["venue"] = old["venue"]                     # 이미 읽은 경기장은 다시 요청하지 않음
+        else:
+            g["venue"] = _venue(http, code, g)
         if old is not None:
             for k in ("attendance", "attendance_known", "pending"):
                 g[k] = old.get(k)
