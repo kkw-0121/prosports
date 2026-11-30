@@ -1,7 +1,7 @@
 {
   "league": "KLEAGUE",
   "season": "2026",
-  "collected_at": "2026-11-29T10:01:43+09:00",
+  "collected_at": "2026-11-30T10:09:49+09:00",
   "source_url": "https://portal.kleague.com/mainFrame.do (관중정보)",
   "games": [
     {
@@ -4863,6 +4863,86 @@
       "away": "성남",
       "venue": "김해 종합",
       "attendance": 2115
+    },
+    {
+      "game_id": "하나은행 K리그1 2026-221",
+      "date": "2026-11-29",
+      "stage": "k1",
+      "competition": "하나은행 K리그1 2026",
+      "home": "울산",
+      "away": "전북",
+      "venue": "울산 문수",
+      "attendance": 15120
+    },
+    {
+      "game_id": "하나은행 K리그1 2026-222",
+      "date": "2026-11-29",
+      "stage": "k1",
+      "competition": "하나은행 K리그1 2026",
+      "home": "인천",
+      "away": "강원",
+      "venue": "인천 전용",
+      "attendance": 10230
+    },
+    {
+      "game_id": "하나은행 K리그2 2026-266",
+      "date": "2026-11-29",
+      "stage": "k2",
+      "competition": "하나은행 K리그2 2026",
+      "home": "충남아산",
+      "away": "부산",
+      "venue": "아산 이순신",
+      "attendance": 2159
+    },
+    {
+      "game_id": "하나은행 K리그2 2026-267",
+      "date": "2026-11-29",
+      "stage": "k2",
+      "competition": "하나은행 K리그2 2026",
+      "home": "천안",
+      "away": "대구",
+      "venue": "천안 종합",
+      "attendance": 4447
+    },
+    {
+      "game_id": "하나은행 K리그2 2026-269",
+      "date": "2026-11-29",
+      "stage": "k2",
+      "competition": "하나은행 K리그2 2026",
+      "home": "김포",
+      "away": "화성",
+      "venue": "김포솔터축구장",
+      "attendance": 1266
+    },
+    {
+      "game_id": "하나은행 K리그2 2026-270",
+      "date": "2026-11-29",
+      "stage": "k2",
+      "competition": "하나은행 K리그2 2026",
+      "home": "경남",
+      "away": "서울E",
+      "venue": "창원 축구센터",
+      "attendance": 2136
+    },
+    {
+      "game_id": "하나은행 K리그2 2026-271",
+      "date": "2026-11-29",
+      "stage": "k2",
+      "competition": "하나은행 K리그2 2026",
+      "home": "전남",
+      "away": "수원",
+      "venue": "순천 팔마",
+      "attendance": 8688
+    },
+    {
+      "game_id": "하나은행 K리그2 2026-272",
+      "date": "2026-11-29",
+      "stage": "k2",
+      "competition": "하나은행 K리그2 2026",
+      "home": "수원FC",
+      "away": "충북청주",
+      "venue": "수원 종합",
+      "attendance": 3446
     }
   ]
 }

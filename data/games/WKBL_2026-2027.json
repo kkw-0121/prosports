@@ -1,7 +1,7 @@
 {
   "league": "WKBL",
   "season": "2026-2027",
-  "collected_at": "2026-11-30T01:18:28+09:00",
+  "collected_at": "2026-11-30T10:10:42+09:00",
   "source_url": "https://www.wkbl.or.kr/game/sch/schedule1.asp + https://www.wkbl.or.kr/history/crowd.asp",
   "games": [
     {
@@ -254,7 +254,7 @@
       "venue": null,
       "attendance": null,
       "attendance_known": false,
-      "pending": true
+      "pending": false
     },
     {
       "game_id": "047-01-22",
@@ -266,7 +266,7 @@
       "venue": null,
       "attendance": null,
       "attendance_known": false,
-      "pending": true
+      "pending": false
     },
     {
       "game_id": "047-01-23",
@@ -278,7 +278,7 @@
       "venue": null,
       "attendance": null,
       "attendance_known": false,
-      "pending": true
+      "pending": false
     },
     {
       "game_id": "047-01-24",
@@ -290,7 +290,7 @@
       "venue": null,
       "attendance": null,
       "attendance_known": false,
-      "pending": true
+      "pending": false
     },
     {
       "game_id": "047-01-25",
@@ -302,15 +302,15 @@
       "venue": null,
       "attendance": null,
       "attendance_known": false,
-      "pending": true
+      "pending": false
     }
   ],
   "attendance_method": "season_total_snapshot",
-  "season_total": 27985,
+  "season_total": 34625,
   "stage_totals": {
     "regular": {
-      "attendance": 27985,
-      "games": 20
+      "attendance": 34625,
+      "games": 25
     },
     "postseason": {
       "attendance": 0,
@@ -323,6 +323,15 @@
       "games": 20,
       "total": 27985,
       "recorded_at": "2026-11-27T15:23:23+09:00"
+    },
+    {
+      "last_game": "2026-11-29",
+      "games": 25,
+      "total": 34625,
+      "recorded_at": "2026-11-30T10:10:42+09:00"
     }
+  ],
+  "notes": [
+    "관중 반영 대기 경기 5개가 한꺼번에 반영됨 → 경기별 구분 불가 (합계는 정확)"
   ]
 }
