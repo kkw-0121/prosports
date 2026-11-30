@@ -161,7 +161,7 @@ def main() -> int:
         problems.append(f"시트 순서 이상: {wn.sheetnames}")
 
     verdict = "✅ 서식 차이 없음 (바뀐 것은 숫자 칸·기준일·새 시트뿐)" if not problems else f"❌ 문제 {len(problems)}건"
-    out = [f"# 엑셀 다운로드 ↔ 원본 양식 대조", "", f"- 원본: `{orig_p.name}`", f"- 다운로드: `{new_p.name}`",
+    out = ["# 엑셀 다운로드 ↔ 원본 양식 대조", "", f"- 원본: `{orig_p.name}`", f"- 다운로드: `{new_p.name}`",
            f"- **결과: {verdict}**", ""] + lines
     if problems:
         out += ["## 문제 목록", ""] + [f"- {p}" for p in problems[:100]]

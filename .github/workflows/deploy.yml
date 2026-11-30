@@ -31,6 +31,12 @@ jobs:
         with:
           ref: main            # 수집 작업이 방금 커밋한 최신 데이터까지 포함
       - uses: actions/configure-pages@v6
+      # 화면 파일 주소에 이번 배포 번호를 붙여, 브라우저가 옛 화면 코드를 기억해 새 데이터와 섞이지 않게 함
+      - name: 화면 파일 버전 표시
+        run: |
+          ver="$(git rev-parse --short HEAD)-$(date +%s)"
+          sed -i "s/__BUILD__/${ver}/g" site/index.html
+          grep -c "$ver" site/index.html
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site

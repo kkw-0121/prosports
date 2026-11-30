@@ -19,7 +19,7 @@ MODULES = {"KBO": "kbo", "KLEAGUE": "kleague", "KBL": "kbl", "WKBL": "wkbl", "KO
 
 def run_league(code: str, seasons: list[str], dry_run: bool, dump_dir) -> bool:
     mod = importlib.import_module(f"scrapers.{MODULES[code]}")
-    summary = {}
+    summary, partial = {}, []
     try:
         for season in seasons:
             print(f"[{code} {season}] 수집 시작")
@@ -39,9 +39,14 @@ def run_league(code: str, seasons: list[str], dry_run: bool, dump_dir) -> bool:
                 print(f"    경고: {w}")
             for n in res.notes:
                 print(f"    참고: {n}")
+            if res.partial_error:
+                print(f"    일부 실패: {res.partial_error}", file=sys.stderr)
+                partial.append(f"[{season}] {res.partial_error}")
         if not dry_run:
             update_status(code, True, summary)
-        return True
+            if partial:                       # 받은 데이터는 저장했지만 일부 실패 → '실패'로 알림
+                update_status(code, False, " / ".join(partial))
+        return not partial
     except Exception as e:  # noqa: BLE001 — 리그 단위로 격리
         msg = str(e) if isinstance(e, CollectError) else f"{type(e).__name__}: {e}"
         print(f"[{code}] 실패: {msg}", file=sys.stderr)

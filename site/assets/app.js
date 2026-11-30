@@ -52,9 +52,19 @@
   function renderHeader() {
     $("#asOf").textContent = D.as_of.replaceAll("-", ".");
     $("#statusList").innerHTML = codes.map((c) => {
-      const s = leagues[c].status;
+      const s = liveStatus(leagues[c].status);
       return `<li class="status ${s.state}" title="${esc(s.message)}"><span class="dot"></span>${esc(label(c))} <b>${s.label}</b></li>`;
     }).join("");
+  }
+
+  /** 수집 상태를 '지금 시각' 기준으로 다시 판단: 수집 자체가 멈춰도 26시간이 지나면 '지연'으로 보이게 */
+  const STALE_HOURS = 26;
+  function liveStatus(s) {
+    if (s.state !== "ok" || !s.last_success) return s;
+    const hours = (Date.now() - new Date(s.last_success).getTime()) / 3600e3;
+    if (hours <= STALE_HOURS) return s;
+    return { ...s, state: "delay", label: "지연",
+             message: `마지막 성공 ${s.last_success.slice(0, 16).replace("T", " ")} (${Math.floor(hours)}시간 전)` };
   }
 
   function renderChips() {

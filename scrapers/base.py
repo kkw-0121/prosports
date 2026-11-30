@@ -115,6 +115,8 @@ class Result:
     notes: list[str] = field(default_factory=list)
     allow_fewer: bool = False             # 스냅샷 방식 등 경기 수 감소를 허용해야 할 때만
     extra: dict = field(default_factory=dict)  # 파일에 함께 저장할 값 (WKBL stage_totals 등)
+    # 일부만 실패: 받은 데이터는 저장하되 '실패'로 알림 (예: K리그 PO만 포털 실패)
+    partial_error: str | None = None
 
 
 def total_attendance(games: list[dict]) -> int:
