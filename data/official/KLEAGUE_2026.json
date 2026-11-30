@@ -1,13 +1,18 @@
 {
   "league": "KLEAGUE",
   "season": "2026",
-  "collected_at": "2026-11-30T10:09:49+09:00",
-  "source_url": "https://portal.kleague.com/mainFrame.do (관중정보)",
+  "collected_at": "2026-11-30T10:51:18+09:00",
+  "source_url": "https://www.kleague.com/record/audience.do + https://portal.kleague.com (플레이오프)",
   "items": {
     "k1": {
       "attendance": 1905737,
-      "games": null,
-      "note": "포털 메인 화면 'K리그1 총 누적관중수'"
+      "games": 222,
+      "note": "K리그 홈페이지 관중 현황 리그 누적"
+    },
+    "k2": {
+      "attendance": 1207701,
+      "games": 272,
+      "note": "K리그 홈페이지 관중 현황 리그 누적"
     }
   }
 }

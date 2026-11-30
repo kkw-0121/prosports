@@ -1,8 +1,8 @@
 {
   "league": "KLEAGUE",
   "season": "2026",
-  "collected_at": "2026-11-30T10:09:49+09:00",
-  "source_url": "https://portal.kleague.com/mainFrame.do (관중정보)",
+  "collected_at": "2026-11-30T10:51:18+09:00",
+  "source_url": "https://www.kleague.com/record/audience.do + https://portal.kleague.com (플레이오프)",
   "games": [
     {
       "game_id": "하나은행 K리그1 2026-1",
@@ -11,7 +11,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "인천",
       "away": "서울",
-      "venue": "인천 전용",
+      "venue": "인천 축구 전용경기장",
       "attendance": 18108
     },
     {
@@ -21,7 +21,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "울산",
       "away": "강원",
-      "venue": "울산 문수",
+      "venue": "울산 문수 축구경기장",
       "attendance": 11036
     },
     {
@@ -31,7 +31,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "김천",
       "away": "포항",
-      "venue": "김천 종합",
+      "venue": "김천 종합 운동장",
       "attendance": 4377
     },
     {
@@ -41,7 +41,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "김해",
       "away": "안산",
-      "venue": "김해 종합",
+      "venue": "김해 종합 운동장",
       "attendance": 7407
     },
     {
@@ -51,7 +51,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "수원",
       "away": "서울E",
-      "venue": "수원 월드컵",
+      "venue": "수원 월드컵 경기장",
       "attendance": 24071
     },
     {
@@ -61,7 +61,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "전북",
       "away": "부천",
-      "venue": "전주 월드컵",
+      "venue": "전주 월드컵 경기장",
       "attendance": 20681
     },
     {
@@ -71,7 +71,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "제주",
       "away": "광주",
-      "venue": "제주 월드컵",
+      "venue": "제주 월드컵 경기장",
       "attendance": 8891
     },
     {
@@ -81,7 +81,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "용인",
       "away": "천안",
-      "venue": "용인 미르",
+      "venue": "용인 미르스타디움",
       "attendance": 10220
     },
     {
@@ -101,7 +101,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "충북청주",
       "away": "수원FC",
-      "venue": "청주 종합",
+      "venue": "청주 종합 경기장",
       "attendance": 3792
     },
     {
@@ -121,7 +121,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "대전",
       "away": "안양",
-      "venue": "대전 월드컵",
+      "venue": "대전 월드컵 경기장",
       "attendance": 14787
     },
     {
@@ -131,7 +131,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "충남아산",
       "away": "파주",
-      "venue": "아산 이순신",
+      "venue": "이순신 종합운동장",
       "attendance": 4546
     },
     {
@@ -141,7 +141,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "부산",
       "away": "성남",
-      "venue": "부산 구덕",
+      "venue": "부산 구덕 운동장",
       "attendance": 2643
     },
     {
@@ -151,7 +151,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "부천",
       "away": "대전",
-      "venue": "부천 종합",
+      "venue": "부천 종합 운동장",
       "attendance": 10224
     },
     {
@@ -161,7 +161,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "광주",
       "away": "인천",
-      "venue": "광주 월드컵",
+      "venue": "광주 월드컵 경기장",
       "attendance": 7574
     },
     {
@@ -191,7 +191,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "수원FC",
       "away": "용인",
-      "venue": "수원 종합",
+      "venue": "수원 종합 운동장",
       "attendance": 5040
     },
     {
@@ -201,7 +201,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "서울E",
       "away": "경남",
-      "venue": "목동 종합",
+      "venue": "목동 종합 운동장",
       "attendance": 5170
     },
     {
@@ -211,7 +211,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "김천",
       "away": "전북",
-      "venue": "김천 종합",
+      "venue": "김천 종합 운동장",
       "attendance": 3323
     },
     {
@@ -221,7 +221,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "안양",
       "away": "제주",
-      "venue": "안양 종합",
+      "venue": "안양 종합 운동장",
       "attendance": 10021
     },
     {
@@ -231,7 +231,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "안산",
       "away": "부산",
-      "venue": "안산 와스타디움",
+      "venue": "안산 와~스타디움",
       "attendance": 3375
     },
     {
@@ -241,7 +241,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "성남",
       "away": "충북청주",
-      "venue": "탄천 종합",
+      "venue": "탄천 종합 운동장",
       "attendance": 3100
     },
     {
@@ -251,7 +251,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "천안",
       "away": "김포",
-      "venue": "천안 종합",
+      "venue": "천안 종합 운동장",
       "attendance": 5830
     },
     {
@@ -261,7 +261,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "화성",
       "away": "김해",
-      "venue": "화성 종합",
+      "venue": "화성종합경기타운",
       "attendance": 3304
     },
     {
@@ -271,7 +271,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "광주",
       "away": "전북",
-      "venue": "광주 월드컵",
+      "venue": "광주 월드컵 경기장",
       "attendance": 7006
     },
     {
@@ -281,7 +281,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "대전",
       "away": "김천",
-      "venue": "대전 월드컵",
+      "venue": "대전 월드컵 경기장",
       "attendance": 6494
     },
     {
@@ -291,7 +291,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "김해",
       "away": "수원FC",
-      "venue": "김해 종합",
+      "venue": "김해 종합 운동장",
       "attendance": 3247
     },
     {
@@ -301,7 +301,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "서울E",
       "away": "부산",
-      "venue": "목동 종합",
+      "venue": "목동 종합 운동장",
       "attendance": 2702
     },
     {
@@ -311,7 +311,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "수원",
       "away": "전남",
-      "venue": "수원 월드컵",
+      "venue": "수원 월드컵 경기장",
       "attendance": 17569
     },
     {
@@ -321,7 +321,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "용인",
       "away": "김포",
-      "venue": "용인 미르",
+      "venue": "용인 미르스타디움",
       "attendance": 2674
     },
     {
@@ -341,7 +341,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "부천",
       "away": "울산",
-      "venue": "부천 종합",
+      "venue": "부천 종합 운동장",
       "attendance": 8558
     },
     {
@@ -351,7 +351,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "제주",
       "away": "서울",
-      "venue": "제주 월드컵",
+      "venue": "제주 월드컵 경기장",
       "attendance": 7518
     },
     {
@@ -381,7 +381,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "충남아산",
       "away": "대구",
-      "venue": "아산 이순신",
+      "venue": "이순신 종합운동장",
       "attendance": 4864
     },
     {
@@ -391,7 +391,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "안산",
       "away": "파주",
-      "venue": "안산 와스타디움",
+      "venue": "안산 와~스타디움",
       "attendance": 1908
     },
     {
@@ -401,7 +401,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "화성",
       "away": "천안",
-      "venue": "화성 종합",
+      "venue": "화성종합경기타운",
       "attendance": 1639
     },
     {
@@ -411,7 +411,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "김천",
       "away": "광주",
-      "venue": "김천 종합",
+      "venue": "김천 종합 운동장",
       "attendance": 1044
     },
     {
@@ -421,7 +421,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "부천",
       "away": "강원",
-      "venue": "부천 종합",
+      "venue": "부천 종합 운동장",
       "attendance": 3132
     },
     {
@@ -431,7 +431,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "인천",
       "away": "대전",
-      "venue": "인천 전용",
+      "venue": "인천 축구 전용경기장",
       "attendance": 6360
     },
     {
@@ -441,7 +441,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "제주",
       "away": "울산",
-      "venue": "제주 월드컵",
+      "venue": "제주 월드컵 경기장",
       "attendance": 2832
     },
     {
@@ -451,7 +451,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "전북",
       "away": "안양",
-      "venue": "전주 월드컵",
+      "venue": "전주 월드컵 경기장",
       "attendance": 6650
     },
     {
@@ -471,7 +471,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "대전",
       "away": "전북",
-      "venue": "대전 월드컵",
+      "venue": "대전 월드컵 경기장",
       "attendance": 12550
     },
     {
@@ -481,7 +481,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "성남",
       "away": "충남아산",
-      "venue": "탄천 종합",
+      "venue": "탄천 종합 운동장",
       "attendance": 2135
     },
     {
@@ -501,7 +501,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "김해",
       "away": "수원",
-      "venue": "김해 종합",
+      "venue": "김해 종합 운동장",
       "attendance": 9431
     },
     {
@@ -511,7 +511,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "천안",
       "away": "서울E",
-      "venue": "천안 종합",
+      "venue": "천안 종합 운동장",
       "attendance": 2022
     },
     {
@@ -521,7 +521,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "충북청주",
       "away": "안산",
-      "venue": "청주 종합",
+      "venue": "청주 종합 경기장",
       "attendance": 1792
     },
     {
@@ -531,7 +531,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "서울",
       "away": "광주",
-      "venue": "서울 월드컵",
+      "venue": "서울 월드컵 경기장",
       "attendance": 24122
     },
     {
@@ -541,7 +541,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "울산",
       "away": "김천",
-      "venue": "울산 문수",
+      "venue": "울산 문수 축구경기장",
       "attendance": 11655
     },
     {
@@ -551,7 +551,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "안양",
       "away": "인천",
-      "venue": "안양 종합",
+      "venue": "안양 종합 운동장",
       "attendance": 9391
     },
     {
@@ -581,7 +581,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "화성",
       "away": "용인",
-      "venue": "화성 종합",
+      "venue": "화성종합경기타운",
       "attendance": 2520
     },
     {
@@ -591,7 +591,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "부산",
       "away": "대구",
-      "venue": "부산 구덕",
+      "venue": "부산 구덕 운동장",
       "attendance": 5833
     },
     {
@@ -621,7 +621,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "용인",
       "away": "수원",
-      "venue": "용인 미르",
+      "venue": "용인 미르스타디움",
       "attendance": 10619
     },
     {
@@ -631,7 +631,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "충남아산",
       "away": "화성",
-      "venue": "아산 이순신",
+      "venue": "이순신 종합운동장",
       "attendance": 2083
     },
     {
@@ -641,7 +641,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "성남",
       "away": "김포",
-      "venue": "탄천 종합",
+      "venue": "탄천 종합 운동장",
       "attendance": 2277
     },
     {
@@ -651,7 +651,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "천안",
       "away": "전남",
-      "venue": "천안 종합",
+      "venue": "천안 종합 운동장",
       "attendance": 2013
     },
     {
@@ -661,7 +661,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "안산",
       "away": "경남",
-      "venue": "안산 와스타디움",
+      "venue": "안산 와~스타디움",
       "attendance": 2040
     },
     {
@@ -671,7 +671,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "충북청주",
       "away": "부산",
-      "venue": "청주 종합",
+      "venue": "청주 종합 경기장",
       "attendance": 1802
     },
     {
@@ -681,7 +681,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "수원FC",
       "away": "파주",
-      "venue": "수원 종합",
+      "venue": "수원 종합 운동장",
       "attendance": 2621
     },
     {
@@ -701,7 +701,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "제주",
       "away": "부천",
-      "venue": "제주 월드컵",
+      "venue": "제주 월드컵 경기장",
       "attendance": 5035
     },
     {
@@ -711,7 +711,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "전북",
       "away": "울산",
-      "venue": "전주 월드컵",
+      "venue": "전주 월드컵 경기장",
       "attendance": 20532
     },
     {
@@ -741,7 +741,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "용인",
       "away": "전남",
-      "venue": "용인 미르",
+      "venue": "용인 미르스타디움",
       "attendance": 2106
     },
     {
@@ -751,7 +751,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "서울E",
       "away": "수원FC",
-      "venue": "목동 종합",
+      "venue": "목동 종합 운동장",
       "attendance": 3113
     },
     {
@@ -761,7 +761,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "화성",
       "away": "성남",
-      "venue": "화성 종합",
+      "venue": "화성종합경기타운",
       "attendance": 2209
     },
     {
@@ -781,7 +781,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "안양",
       "away": "서울",
-      "venue": "안양 종합",
+      "venue": "안양 종합 운동장",
       "attendance": 11542
     },
     {
@@ -791,7 +791,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "인천",
       "away": "김천",
-      "venue": "인천 전용",
+      "venue": "인천 축구 전용경기장",
       "attendance": 8239
     },
     {
@@ -811,7 +811,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "수원",
       "away": "충북청주",
-      "venue": "수원 월드컵",
+      "venue": "수원 월드컵 경기장",
       "attendance": 15918
     },
     {
@@ -831,7 +831,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "안산",
       "away": "충남아산",
-      "venue": "안산 와스타디움",
+      "venue": "안산 와~스타디움",
       "attendance": 1987
     },
     {
@@ -851,7 +851,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "서울",
       "away": "전북",
-      "venue": "서울 월드컵",
+      "venue": "서울 월드컵 경기장",
       "attendance": 34068
     },
     {
@@ -861,7 +861,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "광주",
       "away": "부천",
-      "venue": "광주 월드컵",
+      "venue": "광주 월드컵 경기장",
       "attendance": 2842
     },
     {
@@ -871,7 +871,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "인천",
       "away": "울산",
-      "venue": "인천 전용",
+      "venue": "인천 축구 전용경기장",
       "attendance": 11358
     },
     {
@@ -881,7 +881,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "부산",
       "away": "용인",
-      "venue": "부산 구덕",
+      "venue": "부산 구덕 운동장",
       "attendance": 2819
     },
     {
@@ -891,7 +891,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "수원FC",
       "away": "대구",
-      "venue": "수원 종합",
+      "venue": "수원 종합 운동장",
       "attendance": 3016
     },
     {
@@ -911,7 +911,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "화성",
       "away": "전남",
-      "venue": "화성 종합",
+      "venue": "화성종합경기타운",
       "attendance": 2042
     },
     {
@@ -921,7 +921,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "대전",
       "away": "강원",
-      "venue": "대전 월드컵",
+      "venue": "대전 월드컵 경기장",
       "attendance": 7082
     },
     {
@@ -931,7 +931,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "김천",
       "away": "안양",
-      "venue": "김천 종합",
+      "venue": "김천 종합 운동장",
       "attendance": 1832
     },
     {
@@ -941,7 +941,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "수원",
       "away": "김포",
-      "venue": "수원 월드컵",
+      "venue": "수원 월드컵 경기장",
       "attendance": 14030
     },
     {
@@ -951,7 +951,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "천안",
       "away": "충북청주",
-      "venue": "천안 종합",
+      "venue": "천안 종합 운동장",
       "attendance": 1962
     },
     {
@@ -961,7 +961,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "성남",
       "away": "안산",
-      "venue": "탄천 종합",
+      "venue": "탄천 종합 운동장",
       "attendance": 3176
     },
     {
@@ -971,7 +971,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "충남아산",
       "away": "김해",
-      "venue": "아산 이순신",
+      "venue": "이순신 종합운동장",
       "attendance": 2096
     },
     {
@@ -981,7 +981,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "울산",
       "away": "서울",
-      "venue": "울산 문수",
+      "venue": "울산 문수 축구경기장",
       "attendance": 6567
     },
     {
@@ -1001,7 +1001,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "서울",
       "away": "대전",
-      "venue": "서울 월드컵",
+      "venue": "서울 월드컵 경기장",
       "attendance": 22503
     },
     {
@@ -1011,7 +1011,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "제주",
       "away": "김천",
-      "venue": "제주 월드컵",
+      "venue": "제주 월드컵 경기장",
       "attendance": 2937
     },
     {
@@ -1021,7 +1021,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "부천",
       "away": "인천",
-      "venue": "부천 종합",
+      "venue": "부천 종합 운동장",
       "attendance": 9314
     },
     {
@@ -1031,7 +1031,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "부산",
       "away": "수원FC",
-      "venue": "부산 구덕",
+      "venue": "부산 구덕 운동장",
       "attendance": 3332
     },
     {
@@ -1061,7 +1061,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "충북청주",
       "away": "김해",
-      "venue": "청주 종합",
+      "venue": "청주 종합 경기장",
       "attendance": 1887
     },
     {
@@ -1071,7 +1071,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "울산",
       "away": "광주",
-      "venue": "울산 문수",
+      "venue": "울산 문수 축구경기장",
       "attendance": 8962
     },
     {
@@ -1091,7 +1091,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "안산",
       "away": "서울E",
-      "venue": "안산 와스타디움",
+      "venue": "안산 와~스타디움",
       "attendance": 2403
     },
     {
@@ -1101,7 +1101,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "성남",
       "away": "파주",
-      "venue": "탄천 종합",
+      "venue": "탄천 종합 운동장",
       "attendance": 2329
     },
     {
@@ -1111,7 +1111,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "화성",
       "away": "김포",
-      "venue": "화성 종합",
+      "venue": "화성종합경기타운",
       "attendance": 2275
     },
     {
@@ -1121,7 +1121,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "충남아산",
       "away": "전남",
-      "venue": "아산 이순신",
+      "venue": "이순신 종합운동장",
       "attendance": 1605
     },
     {
@@ -1131,7 +1131,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "김천",
       "away": "강원",
-      "venue": "김천 종합",
+      "venue": "김천 종합 운동장",
       "attendance": 1125
     },
     {
@@ -1141,7 +1141,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "서울",
       "away": "부천",
-      "venue": "서울 월드컵",
+      "venue": "서울 월드컵 경기장",
       "attendance": 10257
     },
     {
@@ -1151,7 +1151,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "전북",
       "away": "인천",
-      "venue": "전주 월드컵",
+      "venue": "전주 월드컵 경기장",
       "attendance": 8074
     },
     {
@@ -1161,7 +1161,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "대전",
       "away": "제주",
-      "venue": "대전 월드컵",
+      "venue": "대전 월드컵 경기장",
       "attendance": 2908
     },
     {
@@ -1171,7 +1171,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "안양",
       "away": "울산",
-      "venue": "안양 종합",
+      "venue": "안양 종합 운동장",
       "attendance": 5076
     },
     {
@@ -1201,7 +1201,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "인천",
       "away": "제주",
-      "venue": "인천 전용",
+      "venue": "인천 축구 전용경기장",
       "attendance": 8371
     },
     {
@@ -1211,7 +1211,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "부천",
       "away": "김천",
-      "venue": "부천 종합",
+      "venue": "부천 종합 운동장",
       "attendance": 5119
     },
     {
@@ -1221,7 +1221,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "수원",
       "away": "부산",
-      "venue": "수원 월드컵",
+      "venue": "수원 월드컵 경기장",
       "attendance": 16092
     },
     {
@@ -1241,7 +1241,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "천안",
       "away": "성남",
-      "venue": "천안 종합",
+      "venue": "천안 종합 운동장",
       "attendance": 2228
     },
     {
@@ -1251,7 +1251,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "안산",
       "away": "전남",
-      "venue": "안산 와스타디움",
+      "venue": "안산 와~스타디움",
       "attendance": 1982
     },
     {
@@ -1261,7 +1261,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "전북",
       "away": "포항",
-      "venue": "전주 월드컵",
+      "venue": "전주 월드컵 경기장",
       "attendance": 14501
     },
     {
@@ -1271,7 +1271,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "광주",
       "away": "안양",
-      "venue": "광주 월드컵",
+      "venue": "광주 월드컵 경기장",
       "attendance": 2667
     },
     {
@@ -1281,7 +1281,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "울산",
       "away": "대전",
-      "venue": "울산 문수",
+      "venue": "울산 문수 축구경기장",
       "attendance": 14618
     },
     {
@@ -1291,7 +1291,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "수원FC",
       "away": "김포",
-      "venue": "수원 종합",
+      "venue": "수원 종합 운동장",
       "attendance": 2127
     },
     {
@@ -1301,7 +1301,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "서울E",
       "away": "화성",
-      "venue": "목동 종합",
+      "venue": "목동 종합 운동장",
       "attendance": 4206
     },
     {
@@ -1311,7 +1311,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "충북청주",
       "away": "충남아산",
-      "venue": "청주 종합",
+      "venue": "청주 종합 경기장",
       "attendance": 2013
     },
     {
@@ -1321,7 +1321,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "용인",
       "away": "김해",
-      "venue": "용인 미르",
+      "venue": "용인 미르스타디움",
       "attendance": 3006
     },
     {
@@ -1331,7 +1331,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "서울",
       "away": "김천",
-      "venue": "서울 월드컵",
+      "venue": "서울 월드컵 경기장",
       "attendance": 22337
     },
     {
@@ -1341,7 +1341,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "울산",
       "away": "포항",
-      "venue": "울산 문수",
+      "venue": "울산 문수 축구경기장",
       "attendance": 16413
     },
     {
@@ -1351,7 +1351,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "인천",
       "away": "강원",
-      "venue": "인천 전용",
+      "venue": "인천 축구 전용경기장",
       "attendance": 11404
     },
     {
@@ -1361,7 +1361,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "제주",
       "away": "전북",
-      "venue": "제주 월드컵",
+      "venue": "제주 월드컵 경기장",
       "attendance": 8568
     },
     {
@@ -1371,7 +1371,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "안양",
       "away": "부천",
-      "venue": "안양 종합",
+      "venue": "안양 종합 운동장",
       "attendance": 7664
     },
     {
@@ -1381,7 +1381,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "광주",
       "away": "대전",
-      "venue": "광주 월드컵",
+      "venue": "광주 월드컵 경기장",
       "attendance": 3186
     },
     {
@@ -1401,7 +1401,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "화성",
       "away": "안산",
-      "venue": "화성 종합",
+      "venue": "화성종합경기타운",
       "attendance": 2072
     },
     {
@@ -1411,7 +1411,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "서울E",
       "away": "김포",
-      "venue": "목동 종합",
+      "venue": "목동 종합 운동장",
       "attendance": 3083
     },
     {
@@ -1421,7 +1421,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "천안",
       "away": "충남아산",
-      "venue": "천안 종합",
+      "venue": "천안 종합 운동장",
       "attendance": 1967
     },
     {
@@ -1441,7 +1441,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "김해",
       "away": "부산",
-      "venue": "김해 종합",
+      "venue": "김해 종합 운동장",
       "attendance": 1930
     },
     {
@@ -1451,7 +1451,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "용인",
       "away": "성남",
-      "venue": "용인 미르",
+      "venue": "용인 미르스타디움",
       "attendance": 3200
     },
     {
@@ -1461,7 +1461,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "수원FC",
       "away": "수원",
-      "venue": "수원 종합",
+      "venue": "수원 종합 운동장",
       "attendance": 9312
     },
     {
@@ -1471,7 +1471,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "전북",
       "away": "광주",
-      "venue": "전주 월드컵",
+      "venue": "전주 월드컵 경기장",
       "attendance": 20364
     },
     {
@@ -1481,7 +1481,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "부천",
       "away": "제주",
-      "venue": "부천 종합",
+      "venue": "부천 종합 운동장",
       "attendance": 8183
     },
     {
@@ -1491,7 +1491,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "김천",
       "away": "울산",
-      "venue": "김천 종합",
+      "venue": "김천 종합 운동장",
       "attendance": 3603
     },
     {
@@ -1501,7 +1501,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "대전",
       "away": "인천",
-      "venue": "대전 월드컵",
+      "venue": "대전 월드컵 경기장",
       "attendance": 11670
     },
     {
@@ -1521,7 +1521,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "서울",
       "away": "안양",
-      "venue": "서울 월드컵",
+      "venue": "서울 월드컵 경기장",
       "attendance": 35729
     },
     {
@@ -1531,7 +1531,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "제주",
       "away": "서울",
-      "venue": "제주 월드컵",
+      "venue": "제주 월드컵 경기장",
       "attendance": 6051
     },
     {
@@ -1541,7 +1541,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "김천",
       "away": "인천",
-      "venue": "김천 종합",
+      "venue": "김천 종합 운동장",
       "attendance": 2218
     },
     {
@@ -1551,7 +1551,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "광주",
       "away": "강원",
-      "venue": "광주 월드컵",
+      "venue": "광주 월드컵 경기장",
       "attendance": 6013
     },
     {
@@ -1561,7 +1561,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "대전",
       "away": "포항",
-      "venue": "대전 월드컵",
+      "venue": "대전 월드컵 경기장",
       "attendance": 7605
     },
     {
@@ -1571,7 +1571,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "충남아산",
       "away": "서울E",
-      "venue": "아산 이순신",
+      "venue": "이순신 종합운동장",
       "attendance": 1839
     },
     {
@@ -1581,7 +1581,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "화성",
       "away": "수원FC",
-      "venue": "화성 종합",
+      "venue": "화성종합경기타운",
       "attendance": 3423
     },
     {
@@ -1591,7 +1591,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "수원",
       "away": "대구",
-      "venue": "수원 월드컵",
+      "venue": "수원 월드컵 경기장",
       "attendance": 18693
     },
     {
@@ -1601,7 +1601,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "충북청주",
       "away": "김포",
-      "venue": "청주 종합",
+      "venue": "청주 종합 경기장",
       "attendance": 4130
     },
     {
@@ -1611,7 +1611,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "울산",
       "away": "부천",
-      "venue": "울산 문수",
+      "venue": "울산 문수 축구경기장",
       "attendance": 14931
     },
     {
@@ -1621,7 +1621,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "안양",
       "away": "전북",
-      "venue": "안양 종합",
+      "venue": "안양 종합 운동장",
       "attendance": 10026
     },
     {
@@ -1631,7 +1631,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "성남",
       "away": "전남",
-      "venue": "탄천 종합",
+      "venue": "탄천 종합 운동장",
       "attendance": 2401
     },
     {
@@ -1641,7 +1641,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "안산",
       "away": "용인",
-      "venue": "안산 와스타디움",
+      "venue": "안산 와~스타디움",
       "attendance": 2001
     },
     {
@@ -1651,7 +1651,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "부산",
       "away": "천안",
-      "venue": "부산 구덕",
+      "venue": "부산 구덕 운동장",
       "attendance": 3386
     },
     {
@@ -1681,7 +1681,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "광주",
       "away": "서울",
-      "venue": "광주 월드컵",
+      "venue": "광주 월드컵 경기장",
       "attendance": 1942
     },
     {
@@ -1691,7 +1691,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "인천",
       "away": "포항",
-      "venue": "인천 전용",
+      "venue": "인천 축구 전용경기장",
       "attendance": 6620
     },
     {
@@ -1701,7 +1701,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "울산",
       "away": "제주",
-      "venue": "울산 문수",
+      "venue": "울산 문수 축구경기장",
       "attendance": 5087
     },
     {
@@ -1711,7 +1711,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "안양",
       "away": "김천",
-      "venue": "안양 종합",
+      "venue": "안양 종합 운동장",
       "attendance": 4509
     },
     {
@@ -1721,7 +1721,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "부천",
       "away": "전북",
-      "venue": "부천 종합",
+      "venue": "부천 종합 운동장",
       "attendance": 6066
     },
     {
@@ -1731,7 +1731,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "대전",
       "away": "서울",
-      "venue": "대전 월드컵",
+      "venue": "대전 월드컵 경기장",
       "attendance": 11687
     },
     {
@@ -1741,7 +1741,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "인천",
       "away": "광주",
-      "venue": "인천 전용",
+      "venue": "인천 축구 전용경기장",
       "attendance": 11128
     },
     {
@@ -1751,7 +1751,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "서울E",
       "away": "용인",
-      "venue": "목동 종합",
+      "venue": "목동 종합 운동장",
       "attendance": 2760
     },
     {
@@ -1761,7 +1761,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "전남",
       "away": "충북청주",
-      "venue": "광양 전용",
+      "venue": "광양 전용 구장",
       "attendance": 8493
     },
     {
@@ -1771,7 +1771,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "천안",
       "away": "파주",
-      "venue": "천안 종합",
+      "venue": "천안 종합 운동장",
       "attendance": 2526
     },
     {
@@ -1781,7 +1781,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "안산",
       "away": "김포",
-      "venue": "안산 와스타디움",
+      "venue": "안산 와~스타디움",
       "attendance": 2038
     },
     {
@@ -1791,7 +1791,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "전북",
       "away": "김천",
-      "venue": "전주 월드컵",
+      "venue": "전주 월드컵 경기장",
       "attendance": 31447
     },
     {
@@ -1801,7 +1801,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "제주",
       "away": "안양",
-      "venue": "제주 월드컵",
+      "venue": "제주 월드컵 경기장",
       "attendance": 6039
     },
     {
@@ -1821,7 +1821,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "부천",
       "away": "포항",
-      "venue": "부천 종합",
+      "venue": "부천 종합 운동장",
       "attendance": 6421
     },
     {
@@ -1831,7 +1831,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "성남",
       "away": "경남",
-      "venue": "탄천 종합",
+      "venue": "탄천 종합 운동장",
       "attendance": 2737
     },
     {
@@ -1841,7 +1841,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "김해",
       "away": "대구",
-      "venue": "김해 종합",
+      "venue": "김해 종합 운동장",
       "attendance": 3525
     },
     {
@@ -1851,7 +1851,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "화성",
       "away": "부산",
-      "venue": "화성 종합",
+      "venue": "화성종합경기타운",
       "attendance": 2765
     },
     {
@@ -1861,7 +1861,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "충남아산",
       "away": "수원FC",
-      "venue": "아산 이순신",
+      "venue": "이순신 종합운동장",
       "attendance": 2341
     },
     {
@@ -1871,7 +1871,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "전남",
       "away": "김해",
-      "venue": "광양 전용",
+      "venue": "광양 전용 구장",
       "attendance": 4736
     },
     {
@@ -1891,7 +1891,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "충북청주",
       "away": "화성",
-      "venue": "청주 종합",
+      "venue": "청주 종합 경기장",
       "attendance": 2504
     },
     {
@@ -1901,7 +1901,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "용인",
       "away": "충남아산",
-      "venue": "용인 미르",
+      "venue": "용인 미르스타디움",
       "attendance": 3319
     },
     {
@@ -1921,7 +1921,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "서울E",
       "away": "성남",
-      "venue": "목동 종합",
+      "venue": "목동 종합 운동장",
       "attendance": 4163
     },
     {
@@ -1931,7 +1931,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "수원",
       "away": "천안",
-      "venue": "수원 월드컵",
+      "venue": "수원 월드컵 경기장",
       "attendance": 16193
     },
     {
@@ -1951,7 +1951,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "부산",
       "away": "파주",
-      "venue": "부산 구덕",
+      "venue": "부산 구덕 운동장",
       "attendance": 3806
     },
     {
@@ -1961,7 +1961,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "충남아산",
       "away": "수원",
-      "venue": "아산 이순신",
+      "venue": "이순신 종합운동장",
       "attendance": 8546
     },
     {
@@ -1971,7 +1971,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "용인",
       "away": "대구",
-      "venue": "용인 미르",
+      "venue": "용인 미르스타디움",
       "attendance": 3826
     },
     {
@@ -1981,7 +1981,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "김해",
       "away": "김포",
-      "venue": "김해 종합",
+      "venue": "김해 종합 운동장",
       "attendance": 1392
     },
     {
@@ -1991,7 +1991,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "수원FC",
       "away": "성남",
-      "venue": "수원 종합",
+      "venue": "수원 종합 운동장",
       "attendance": 3052
     },
     {
@@ -2001,7 +2001,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "화성",
       "away": "경남",
-      "venue": "화성 종합",
+      "venue": "화성종합경기타운",
       "attendance": 3045
     },
     {
@@ -2011,7 +2011,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "전남",
       "away": "서울E",
-      "venue": "광양 전용",
+      "venue": "광양 전용 구장",
       "attendance": 7623
     },
     {
@@ -2021,7 +2021,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "안산",
       "away": "천안",
-      "venue": "안산 와스타디움",
+      "venue": "안산 와~스타디움",
       "attendance": 2132
     },
     {
@@ -2041,7 +2041,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "부산",
       "away": "충남아산",
-      "venue": "부산 구덕",
+      "venue": "부산 구덕 운동장",
       "attendance": 3528
     },
     {
@@ -2051,7 +2051,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "성남",
       "away": "김해",
-      "venue": "탄천 종합",
+      "venue": "탄천 종합 운동장",
       "attendance": 2160
     },
     {
@@ -2071,7 +2071,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "화성",
       "away": "수원",
-      "venue": "화성 종합",
+      "venue": "화성종합경기타운",
       "attendance": 15231
     },
     {
@@ -2081,7 +2081,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "천안",
       "away": "수원FC",
-      "venue": "천안 종합",
+      "venue": "천안 종합 운동장",
       "attendance": 2345
     },
     {
@@ -2091,7 +2091,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "서울E",
       "away": "충북청주",
-      "venue": "목동 종합",
+      "venue": "목동 종합 운동장",
       "attendance": 3264
     },
     {
@@ -2111,7 +2111,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "전북",
       "away": "강원",
-      "venue": "전주 월드컵",
+      "venue": "전주 월드컵 경기장",
       "attendance": 15551
     },
     {
@@ -2121,7 +2121,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "대전",
       "away": "부천",
-      "venue": "대전 월드컵",
+      "venue": "대전 월드컵 경기장",
       "attendance": 7736
     },
     {
@@ -2131,7 +2131,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "안양",
       "away": "포항",
-      "venue": "안양 종합",
+      "venue": "안양 종합 운동장",
       "attendance": 8210
     },
     {
@@ -2141,7 +2141,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "충북청주",
       "away": "대구",
-      "venue": "청주 종합",
+      "venue": "청주 종합 경기장",
       "attendance": 4279
     },
     {
@@ -2151,7 +2151,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "안산",
       "away": "수원FC",
-      "venue": "안산 와스타디움",
+      "venue": "안산 와~스타디움",
       "attendance": 5556
     },
     {
@@ -2171,7 +2171,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "수원",
       "away": "성남",
-      "venue": "수원 월드컵",
+      "venue": "수원 월드컵 경기장",
       "attendance": 16775
     },
     {
@@ -2181,7 +2181,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "서울",
       "away": "인천",
-      "venue": "서울 월드컵",
+      "venue": "서울 월드컵 경기장",
       "attendance": 22600
     },
     {
@@ -2191,7 +2191,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "김천",
       "away": "제주",
-      "venue": "김천 종합",
+      "venue": "김천 종합 운동장",
       "attendance": 1284
     },
     {
@@ -2201,7 +2201,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "광주",
       "away": "울산",
-      "venue": "광주 월드컵",
+      "venue": "광주 월드컵 경기장",
       "attendance": 3516
     },
     {
@@ -2211,7 +2211,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "김해",
       "away": "서울E",
-      "venue": "김해 종합",
+      "venue": "김해 종합 운동장",
       "attendance": 2160
     },
     {
@@ -2241,7 +2241,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "전남",
       "away": "부산",
-      "venue": "광양 전용",
+      "venue": "광양 전용 구장",
       "attendance": 1883
     },
     {
@@ -2251,7 +2251,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "수원FC",
       "away": "전남",
-      "venue": "수원 종합",
+      "venue": "수원 종합 운동장",
       "attendance": 1494
     },
     {
@@ -2261,7 +2261,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "천안",
       "away": "김해",
-      "venue": "천안 종합",
+      "venue": "천안 종합 운동장",
       "attendance": 1560
     },
     {
@@ -2271,7 +2271,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "울산",
       "away": "전북",
-      "venue": "울산 문수",
+      "venue": "울산 문수 축구경기장",
       "attendance": 20173
     },
     {
@@ -2281,7 +2281,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "김천",
       "away": "부천",
-      "venue": "김천 종합",
+      "venue": "김천 종합 운동장",
       "attendance": 1467
     },
     {
@@ -2291,7 +2291,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "광주",
       "away": "포항",
-      "venue": "광주 월드컵",
+      "venue": "광주 월드컵 경기장",
       "attendance": 3633
     },
     {
@@ -2301,7 +2301,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "안산",
       "away": "수원",
-      "venue": "안산 와스타디움",
+      "venue": "안산 와~스타디움",
       "attendance": 9952
     },
     {
@@ -2321,7 +2321,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "화성",
       "away": "파주",
-      "venue": "화성 종합",
+      "venue": "화성종합경기타운",
       "attendance": 3037
     },
     {
@@ -2331,7 +2331,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "용인",
       "away": "충북청주",
-      "venue": "용인 미르",
+      "venue": "용인 미르스타디움",
       "attendance": 3121
     },
     {
@@ -2341,7 +2341,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "제주",
       "away": "대전",
-      "venue": "제주 월드컵",
+      "venue": "제주 월드컵 경기장",
       "attendance": 4028
     },
     {
@@ -2351,7 +2351,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "인천",
       "away": "안양",
-      "venue": "인천 전용",
+      "venue": "인천 축구 전용경기장",
       "attendance": 10616
     },
     {
@@ -2361,7 +2361,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "서울",
       "away": "강원",
-      "venue": "서울 월드컵",
+      "venue": "서울 월드컵 경기장",
       "attendance": 17872
     },
     {
@@ -2371,7 +2371,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "충남아산",
       "away": "경남",
-      "venue": "아산 이순신",
+      "venue": "이순신 종합운동장",
       "attendance": 2212
     },
     {
@@ -2381,7 +2381,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "부산",
       "away": "김포",
-      "venue": "부산 구덕",
+      "venue": "부산 구덕 운동장",
       "attendance": 3012
     },
     {
@@ -2391,7 +2391,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "대전",
       "away": "울산",
-      "venue": "대전 월드컵",
+      "venue": "대전 월드컵 경기장",
       "attendance": 7165
     },
     {
@@ -2411,7 +2411,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "인천",
       "away": "전북",
-      "venue": "인천 전용",
+      "venue": "인천 축구 전용경기장",
       "attendance": 12984
     },
     {
@@ -2421,7 +2421,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "제주",
       "away": "포항",
-      "venue": "제주 월드컵",
+      "venue": "제주 월드컵 경기장",
       "attendance": 4225
     },
     {
@@ -2431,7 +2431,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "전남",
       "away": "충남아산",
-      "venue": "광양 전용",
+      "venue": "광양 전용 구장",
       "attendance": 4413
     },
     {
@@ -2451,7 +2451,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "수원FC",
       "away": "서울E",
-      "venue": "수원 종합",
+      "venue": "수원 종합 운동장",
       "attendance": 2008
     },
     {
@@ -2461,7 +2461,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "성남",
       "away": "부산",
-      "venue": "탄천 종합",
+      "venue": "탄천 종합 운동장",
       "attendance": 2302
     },
     {
@@ -2471,7 +2471,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "안양",
       "away": "광주",
-      "venue": "안양 종합",
+      "venue": "안양 종합 운동장",
       "attendance": 5937
     },
     {
@@ -2481,7 +2481,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "부천",
       "away": "서울",
-      "venue": "부천 종합",
+      "venue": "부천 종합 운동장",
       "attendance": 9218
     },
     {
@@ -2501,7 +2501,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "수원",
       "away": "파주",
-      "venue": "수원 월드컵",
+      "venue": "수원 월드컵 경기장",
       "attendance": 11098
     },
     {
@@ -2511,7 +2511,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "충북청주",
       "away": "천안",
-      "venue": "청주 종합",
+      "venue": "청주 종합 경기장",
       "attendance": 1152
     },
     {
@@ -2521,7 +2521,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "용인",
       "away": "화성",
-      "venue": "용인 미르",
+      "venue": "용인 미르스타디움",
       "attendance": 2731
     },
     {
@@ -2531,7 +2531,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "제주",
       "away": "강원",
-      "venue": "제주 월드컵",
+      "venue": "제주 월드컵 경기장",
       "attendance": 3107
     },
     {
@@ -2541,7 +2541,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "울산",
       "away": "인천",
-      "venue": "울산 문수",
+      "venue": "울산 문수 축구경기장",
       "attendance": 5083
     },
     {
@@ -2551,7 +2551,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "전북",
       "away": "대전",
-      "venue": "전주 월드컵",
+      "venue": "전주 월드컵 경기장",
       "attendance": 10258
     },
     {
@@ -2561,7 +2561,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "부천",
       "away": "안양",
-      "venue": "부천 종합",
+      "venue": "부천 종합 운동장",
       "attendance": 3531
     },
     {
@@ -2571,7 +2571,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "광주",
       "away": "김천",
-      "venue": "광주 월드컵",
+      "venue": "광주 월드컵 경기장",
       "attendance": 1385
     },
     {
@@ -2581,7 +2581,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "서울",
       "away": "포항",
-      "venue": "서울 월드컵",
+      "venue": "서울 월드컵 경기장",
       "attendance": 11139
     },
     {
@@ -2591,7 +2591,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "서울E",
       "away": "천안",
-      "venue": "목동 종합",
+      "venue": "목동 종합 운동장",
       "attendance": 2263
     },
     {
@@ -2601,7 +2601,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "김해",
       "away": "충북청주",
-      "venue": "김해 종합",
+      "venue": "김해 종합 운동장",
       "attendance": 1017
     },
     {
@@ -2621,7 +2621,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "김천",
       "away": "대전",
-      "venue": "김천 종합",
+      "venue": "김천 종합 운동장",
       "attendance": 2035
     },
     {
@@ -2631,7 +2631,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "부산",
       "away": "수원",
-      "venue": "부산 구덕",
+      "venue": "부산 구덕 운동장",
       "attendance": 10193
     },
     {
@@ -2651,7 +2651,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "전남",
       "away": "경남",
-      "venue": "광양 전용",
+      "venue": "광양 전용 구장",
       "attendance": 4043
     },
     {
@@ -2661,7 +2661,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "화성",
       "away": "충남아산",
-      "venue": "화성 종합",
+      "venue": "화성종합경기타운",
       "attendance": 2538
     },
     {
@@ -2671,7 +2671,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "안양",
       "away": "강원",
-      "venue": "안양 종합",
+      "venue": "안양 종합 운동장",
       "attendance": 5461
     },
     {
@@ -2681,7 +2681,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "광주",
       "away": "제주",
-      "venue": "광주 월드컵",
+      "venue": "광주 월드컵 경기장",
       "attendance": 1999
     },
     {
@@ -2691,7 +2691,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "인천",
       "away": "부천",
-      "venue": "인천 전용",
+      "venue": "인천 축구 전용경기장",
       "attendance": 8623
     },
     {
@@ -2701,7 +2701,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "서울",
       "away": "울산",
-      "venue": "서울 월드컵",
+      "venue": "서울 월드컵 경기장",
       "attendance": 24343
     },
     {
@@ -2741,7 +2741,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "전북",
       "away": "서울",
-      "venue": "전주 월드컵",
+      "venue": "전주 월드컵 경기장",
       "attendance": 23081
     },
     {
@@ -2761,7 +2761,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "충남아산",
       "away": "성남",
-      "venue": "아산 이순신",
+      "venue": "이순신 종합운동장",
       "attendance": 2375
     },
     {
@@ -2771,7 +2771,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "천안",
       "away": "용인",
-      "venue": "천안 종합",
+      "venue": "천안 종합 운동장",
       "attendance": 1709
     },
     {
@@ -2781,7 +2781,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "충북청주",
       "away": "수원",
-      "venue": "청주 종합",
+      "venue": "청주 종합 경기장",
       "attendance": 6089
     },
     {
@@ -2791,7 +2791,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "화성",
       "away": "대구",
-      "venue": "화성 종합",
+      "venue": "화성종합경기타운",
       "attendance": 3777
     },
     {
@@ -2801,7 +2801,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "울산",
       "away": "안양",
-      "venue": "울산 문수",
+      "venue": "울산 문수 축구경기장",
       "attendance": 8072
     },
     {
@@ -2811,7 +2811,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "대전",
       "away": "광주",
-      "venue": "대전 월드컵",
+      "venue": "대전 월드컵 경기장",
       "attendance": 4762
     },
     {
@@ -2821,7 +2821,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "제주",
       "away": "인천",
-      "venue": "제주 월드컵",
+      "venue": "제주 월드컵 경기장",
       "attendance": 4280
     },
     {
@@ -2831,7 +2831,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "부산",
       "away": "서울E",
-      "venue": "부산 구덕",
+      "venue": "부산 구덕 운동장",
       "attendance": 2339
     },
     {
@@ -2851,7 +2851,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "전남",
       "away": "파주",
-      "venue": "광양 전용",
+      "venue": "광양 전용 구장",
       "attendance": 2725
     },
     {
@@ -2861,7 +2861,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "안산",
       "away": "김해",
-      "venue": "안산 와스타디움",
+      "venue": "안산 와~스타디움",
       "attendance": 2230
     },
     {
@@ -2871,7 +2871,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "충남아산",
       "away": "안산",
-      "venue": "아산 이순신",
+      "venue": "이순신 종합운동장",
       "attendance": 1658
     },
     {
@@ -2901,7 +2901,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "화성",
       "away": "서울E",
-      "venue": "화성 종합",
+      "venue": "화성종합경기타운",
       "attendance": 2392
     },
     {
@@ -2911,7 +2911,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "수원",
       "away": "김해",
-      "venue": "수원 월드컵",
+      "venue": "수원 월드컵 경기장",
       "attendance": 10040
     },
     {
@@ -2921,7 +2921,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "용인",
       "away": "부산",
-      "venue": "용인 미르",
+      "venue": "용인 미르스타디움",
       "attendance": 2018
     },
     {
@@ -2931,7 +2931,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "안양",
       "away": "대전",
-      "venue": "안양 종합",
+      "venue": "안양 종합 운동장",
       "attendance": 6039
     },
     {
@@ -2941,7 +2941,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "부천",
       "away": "광주",
-      "venue": "부천 종합",
+      "venue": "부천 종합 운동장",
       "attendance": 5187
     },
     {
@@ -2951,7 +2951,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "김천",
       "away": "서울",
-      "venue": "김천 종합",
+      "venue": "김천 종합 운동장",
       "attendance": 2696
     },
     {
@@ -2961,7 +2961,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "전북",
       "away": "제주",
-      "venue": "전주 월드컵",
+      "venue": "전주 월드컵 경기장",
       "attendance": 10246
     },
     {
@@ -2991,7 +2991,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "성남",
       "away": "천안",
-      "venue": "탄천 종합",
+      "venue": "탄천 종합 운동장",
       "attendance": 1778
     },
     {
@@ -3001,7 +3001,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "광주",
       "away": "포항",
-      "venue": "광주 월드컵",
+      "venue": "광주 월드컵 경기장",
       "attendance": 2452
     },
     {
@@ -3011,7 +3011,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "제주",
       "away": "안양",
-      "venue": "제주 월드컵",
+      "venue": "제주 월드컵 경기장",
       "attendance": 3628
     },
     {
@@ -3021,7 +3021,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "서울",
       "away": "대전",
-      "venue": "서울 월드컵",
+      "venue": "서울 월드컵 경기장",
       "attendance": 21311
     },
     {
@@ -3031,7 +3031,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "충북청주",
       "away": "전남",
-      "venue": "청주 종합",
+      "venue": "청주 종합 경기장",
       "attendance": 1478
     },
     {
@@ -3041,7 +3041,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "김해",
       "away": "경남",
-      "venue": "김해 종합",
+      "venue": "김해 종합 운동장",
       "attendance": 1176
     },
     {
@@ -3051,7 +3051,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "수원",
       "away": "수원FC",
-      "venue": "수원 월드컵",
+      "venue": "수원 월드컵 경기장",
       "attendance": 21153
     },
     {
@@ -3061,7 +3061,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "부산",
       "away": "화성",
-      "venue": "부산 구덕",
+      "venue": "부산 구덕 운동장",
       "attendance": 3174
     },
     {
@@ -3071,7 +3071,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "인천",
       "away": "김천",
-      "venue": "인천 전용",
+      "venue": "인천 축구 전용경기장",
       "attendance": 8013
     },
     {
@@ -3081,7 +3081,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "부천",
       "away": "전북",
-      "venue": "부천 종합",
+      "venue": "부천 종합 운동장",
       "attendance": 9268
     },
     {
@@ -3091,7 +3091,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "울산",
       "away": "강원",
-      "venue": "울산 문수",
+      "venue": "울산 문수 축구경기장",
       "attendance": 9350
     },
     {
@@ -3101,7 +3101,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "서울E",
       "away": "안산",
-      "venue": "목동 종합",
+      "venue": "목동 종합 운동장",
       "attendance": 3510
     },
     {
@@ -3141,7 +3141,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "안양",
       "away": "서울",
-      "venue": "안양 종합",
+      "venue": "안양 종합 운동장",
       "attendance": 8856
     },
     {
@@ -3151,7 +3151,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "전북",
       "away": "울산",
-      "venue": "전주 월드컵",
+      "venue": "전주 월드컵 경기장",
       "attendance": 18841
     },
     {
@@ -3161,7 +3161,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "부천",
       "away": "포항",
-      "venue": "부천 종합",
+      "venue": "부천 종합 운동장",
       "attendance": 4283
     },
     {
@@ -3171,7 +3171,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "제주",
       "away": "김천",
-      "venue": "제주 월드컵",
+      "venue": "제주 월드컵 경기장",
       "attendance": 3418
     },
     {
@@ -3191,7 +3191,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "수원FC",
       "away": "김해",
-      "venue": "수원 종합",
+      "venue": "수원 종합 운동장",
       "attendance": 1631
     },
     {
@@ -3201,7 +3201,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "천안",
       "away": "수원",
-      "venue": "천안 종합",
+      "venue": "천안 종합 운동장",
       "attendance": 13068
     },
     {
@@ -3211,7 +3211,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "안산",
       "away": "성남",
-      "venue": "안산 와스타디움",
+      "venue": "안산 와~스타디움",
       "attendance": 2210
     },
     {
@@ -3221,7 +3221,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "대전",
       "away": "강원",
-      "venue": "대전 월드컵",
+      "venue": "대전 월드컵 경기장",
       "attendance": 4747
     },
     {
@@ -3231,7 +3231,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "광주",
       "away": "인천",
-      "venue": "광주 월드컵",
+      "venue": "광주 월드컵 경기장",
       "attendance": 1975
     },
     {
@@ -3241,7 +3241,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "전남",
       "away": "화성",
-      "venue": "광양 전용",
+      "venue": "광양 전용 구장",
       "attendance": 4044
     },
     {
@@ -3251,7 +3251,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "충남아산",
       "away": "용인",
-      "venue": "아산 이순신",
+      "venue": "이순신 종합운동장",
       "attendance": 1354
     },
     {
@@ -3261,7 +3261,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "충북청주",
       "away": "경남",
-      "venue": "청주 종합",
+      "venue": "청주 종합 경기장",
       "attendance": 1542
     },
     {
@@ -3271,7 +3271,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "서울E",
       "away": "파주",
-      "venue": "목동 종합",
+      "venue": "목동 종합 운동장",
       "attendance": 3980
     },
     {
@@ -3281,7 +3281,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "서울",
       "away": "부천",
-      "venue": "서울 월드컵",
+      "venue": "서울 월드컵 경기장",
       "attendance": 11334
     },
     {
@@ -3291,7 +3291,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "김천",
       "away": "전북",
-      "venue": "김천 종합",
+      "venue": "김천 종합 운동장",
       "attendance": 2684
     },
     {
@@ -3301,7 +3301,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "제주",
       "away": "포항",
-      "venue": "제주 월드컵",
+      "venue": "제주 월드컵 경기장",
       "attendance": 2538
     },
     {
@@ -3311,7 +3311,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "안양",
       "away": "인천",
-      "venue": "안양 종합",
+      "venue": "안양 종합 운동장",
       "attendance": 4596
     },
     {
@@ -3321,7 +3321,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "대전",
       "away": "울산",
-      "venue": "대전 월드컵",
+      "venue": "대전 월드컵 경기장",
       "attendance": 4077
     },
     {
@@ -3341,7 +3341,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "안산",
       "away": "대구",
-      "venue": "안산 와스타디움",
+      "venue": "안산 와~스타디움",
       "attendance": 2295
     },
     {
@@ -3351,7 +3351,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "전남",
       "away": "천안",
-      "venue": "광양 전용",
+      "venue": "광양 전용 구장",
       "attendance": 2143
     },
     {
@@ -3361,7 +3361,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "울산",
       "away": "김천",
-      "venue": "울산 문수",
+      "venue": "울산 문수 축구경기장",
       "attendance": 8546
     },
     {
@@ -3371,7 +3371,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "부천",
       "away": "안양",
-      "venue": "부천 종합",
+      "venue": "부천 종합 운동장",
       "attendance": 7066
     },
     {
@@ -3401,7 +3401,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "화성",
       "away": "충북청주",
-      "venue": "화성 종합",
+      "venue": "화성종합경기타운",
       "attendance": 4318
     },
     {
@@ -3411,7 +3411,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "성남",
       "away": "서울E",
-      "venue": "탄천 종합",
+      "venue": "탄천 종합 운동장",
       "attendance": 2639
     },
     {
@@ -3421,7 +3421,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "광주",
       "away": "서울",
-      "venue": "광주 월드컵",
+      "venue": "광주 월드컵 경기장",
       "attendance": 1770
     },
     {
@@ -3431,7 +3431,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "인천",
       "away": "전북",
-      "venue": "인천 전용",
+      "venue": "인천 축구 전용경기장",
       "attendance": 11056
     },
     {
@@ -3441,7 +3441,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "제주",
       "away": "대전",
-      "venue": "제주 월드컵",
+      "venue": "제주 월드컵 경기장",
       "attendance": 2878
     },
     {
@@ -3461,7 +3461,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "김해",
       "away": "용인",
-      "venue": "김해 종합",
+      "venue": "김해 종합 운동장",
       "attendance": 684
     },
     {
@@ -3471,7 +3471,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "수원FC",
       "away": "부산",
-      "venue": "수원 종합",
+      "venue": "수원 종합 운동장",
       "attendance": 2580
     },
     {
@@ -3481,7 +3481,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "충북청주",
       "away": "서울E",
-      "venue": "청주 종합",
+      "venue": "청주 종합 경기장",
       "attendance": 2610
     },
     {
@@ -3501,7 +3501,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "부천",
       "away": "대전",
-      "venue": "부천 종합",
+      "venue": "부천 종합 운동장",
       "attendance": 5623
     },
     {
@@ -3511,7 +3511,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "서울",
       "away": "인천",
-      "venue": "서울 월드컵",
+      "venue": "서울 월드컵 경기장",
       "attendance": 28288
     },
     {
@@ -3521,7 +3521,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "전북",
       "away": "포항",
-      "venue": "전주 월드컵",
+      "venue": "전주 월드컵 경기장",
       "attendance": 11716
     },
     {
@@ -3531,7 +3531,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "제주",
       "away": "울산",
-      "venue": "제주 월드컵",
+      "venue": "제주 월드컵 경기장",
       "attendance": 12037
     },
     {
@@ -3541,7 +3541,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "부산",
       "away": "안산",
-      "venue": "부산 구덕",
+      "venue": "부산 구덕 운동장",
       "attendance": 2664
     },
     {
@@ -3551,7 +3551,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "천안",
       "away": "화성",
-      "venue": "천안 종합",
+      "venue": "천안 종합 운동장",
       "attendance": 2488
     },
     {
@@ -3561,7 +3561,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "용인",
       "away": "수원FC",
-      "venue": "용인 미르",
+      "venue": "용인 미르스타디움",
       "attendance": 4038
     },
     {
@@ -3571,7 +3571,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "김해",
       "away": "전남",
-      "venue": "김해 종합",
+      "venue": "김해 종합 운동장",
       "attendance": 1002
     },
     {
@@ -3581,7 +3581,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "안양",
       "away": "강원",
-      "venue": "안양 종합",
+      "venue": "안양 종합 운동장",
       "attendance": 6044
     },
     {
@@ -3591,7 +3591,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "김천",
       "away": "광주",
-      "venue": "김천 종합",
+      "venue": "김천 종합 운동장",
       "attendance": 1345
     },
     {
@@ -3601,7 +3601,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "수원",
       "away": "충남아산",
-      "venue": "수원 월드컵",
+      "venue": "수원 월드컵 경기장",
       "attendance": 13481
     },
     {
@@ -3621,7 +3621,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "울산",
       "away": "서울",
-      "venue": "울산 문수",
+      "venue": "울산 문수 축구경기장",
       "attendance": 7753
     },
     {
@@ -3631,7 +3631,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "인천",
       "away": "부천",
-      "venue": "인천 전용",
+      "venue": "인천 축구 전용경기장",
       "attendance": 5794
     },
     {
@@ -3641,7 +3641,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "대전",
       "away": "안양",
-      "venue": "대전 월드컵",
+      "venue": "대전 월드컵 경기장",
       "attendance": 2944
     },
     {
@@ -3661,7 +3661,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "광주",
       "away": "제주",
-      "venue": "광주 월드컵",
+      "venue": "광주 월드컵 경기장",
       "attendance": 991
     },
     {
@@ -3671,7 +3671,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "포항",
       "away": "김천",
-      "venue": "상주 시민",
+      "venue": "상주 시민 운동장",
       "attendance": 2207
     },
     {
@@ -3681,7 +3681,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "전북",
       "away": "서울",
-      "venue": "전주 월드컵",
+      "venue": "전주 월드컵 경기장",
       "attendance": 18821
     },
     {
@@ -3691,7 +3691,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "울산",
       "away": "인천",
-      "venue": "울산 문수",
+      "venue": "울산 문수 축구경기장",
       "attendance": 11167
     },
     {
@@ -3701,7 +3701,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "부천",
       "away": "제주",
-      "venue": "부천 종합",
+      "venue": "부천 종합 운동장",
       "attendance": 6269
     },
     {
@@ -3711,7 +3711,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "대전",
       "away": "포항",
-      "venue": "대전 월드컵",
+      "venue": "대전 월드컵 경기장",
       "attendance": 7686
     },
     {
@@ -3731,7 +3731,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "서울E",
       "away": "수원",
-      "venue": "목동 종합",
+      "venue": "목동 종합 운동장",
       "attendance": 11077
     },
     {
@@ -3741,7 +3741,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "안산",
       "away": "화성",
-      "venue": "안산 와스타디움",
+      "venue": "안산 와~스타디움",
       "attendance": 3360
     },
     {
@@ -3751,7 +3751,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "충남아산",
       "away": "충북청주",
-      "venue": "아산 이순신",
+      "venue": "이순신 종합운동장",
       "attendance": 3679
     },
     {
@@ -3761,7 +3761,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "김천",
       "away": "강원",
-      "venue": "김천 종합",
+      "venue": "김천 종합 운동장",
       "attendance": 1659
     },
     {
@@ -3771,7 +3771,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "광주",
       "away": "안양",
-      "venue": "광주 월드컵",
+      "venue": "광주 월드컵 경기장",
       "attendance": 2011
     },
     {
@@ -3791,7 +3791,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "전남",
       "away": "김포",
-      "venue": "광양 전용",
+      "venue": "광양 전용 구장",
       "attendance": 3934
     },
     {
@@ -3801,7 +3801,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "부산",
       "away": "김해",
-      "venue": "부산 구덕",
+      "venue": "부산 구덕 운동장",
       "attendance": 2194
     },
     {
@@ -3811,7 +3811,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "수원FC",
       "away": "천안",
-      "venue": "수원 종합",
+      "venue": "수원 종합 운동장",
       "attendance": 1755
     },
     {
@@ -3821,7 +3821,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "부천",
       "away": "김천",
-      "venue": "부천 종합",
+      "venue": "부천 종합 운동장",
       "attendance": 4602
     },
     {
@@ -3831,7 +3831,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "안양",
       "away": "울산",
-      "venue": "안양 종합",
+      "venue": "안양 종합 운동장",
       "attendance": 7477
     },
     {
@@ -3841,7 +3841,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "전남",
       "away": "수원FC",
-      "venue": "광양 전용",
+      "venue": "광양 전용 구장",
       "attendance": 4235
     },
     {
@@ -3851,7 +3851,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "충남아산",
       "away": "천안",
-      "venue": "아산 이순신",
+      "venue": "이순신 종합운동장",
       "attendance": 3791
     },
     {
@@ -3861,7 +3861,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "서울E",
       "away": "대구",
-      "venue": "목동 종합",
+      "venue": "목동 종합 운동장",
       "attendance": 6105
     },
     {
@@ -3891,7 +3891,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "전북",
       "away": "광주",
-      "venue": "전주 월드컵",
+      "venue": "전주 월드컵 경기장",
       "attendance": 11239
     },
     {
@@ -3901,7 +3901,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "인천",
       "away": "대전",
-      "venue": "인천 전용",
+      "venue": "인천 축구 전용경기장",
       "attendance": 9312
     },
     {
@@ -3911,7 +3911,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "포항",
       "away": "서울",
-      "venue": "상주 시민",
+      "venue": "상주 시민 운동장",
       "attendance": 4034
     },
     {
@@ -3921,7 +3921,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "안산",
       "away": "충북청주",
-      "venue": "안산 와스타디움",
+      "venue": "안산 와~스타디움",
       "attendance": 4030
     },
     {
@@ -3931,7 +3931,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "용인",
       "away": "경남",
-      "venue": "용인 미르",
+      "venue": "용인 미르스타디움",
       "attendance": 3038
     },
     {
@@ -3941,7 +3941,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "김해",
       "away": "파주",
-      "venue": "김해 종합",
+      "venue": "김해 종합 운동장",
       "attendance": 874
     },
     {
@@ -3951,7 +3951,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "성남",
       "away": "화성",
-      "venue": "탄천 종합",
+      "venue": "탄천 종합 운동장",
       "attendance": 3065
     },
     {
@@ -3971,7 +3971,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "대전",
       "away": "전북",
-      "venue": "대전 월드컵",
+      "venue": "대전 월드컵 경기장",
       "attendance": 15420
     },
     {
@@ -3991,7 +3991,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "인천",
       "away": "포항",
-      "venue": "인천 전용",
+      "venue": "인천 축구 전용경기장",
       "attendance": 12189
     },
     {
@@ -4001,7 +4001,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "수원FC",
       "away": "화성",
-      "venue": "수원 종합",
+      "venue": "수원 종합 운동장",
       "attendance": 3558
     },
     {
@@ -4011,7 +4011,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "충북청주",
       "away": "성남",
-      "venue": "청주 종합",
+      "venue": "청주 종합 경기장",
       "attendance": 3034
     },
     {
@@ -4031,7 +4031,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "서울",
       "away": "제주",
-      "venue": "서울 월드컵",
+      "venue": "서울 월드컵 경기장",
       "attendance": 23403
     },
     {
@@ -4041,7 +4041,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "김천",
       "away": "안양",
-      "venue": "김천 종합",
+      "venue": "김천 종합 운동장",
       "attendance": 2363
     },
     {
@@ -4051,7 +4051,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "전남",
       "away": "용인",
-      "venue": "광양 전용",
+      "venue": "광양 전용 구장",
       "attendance": 3940
     },
     {
@@ -4071,7 +4071,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "천안",
       "away": "경남",
-      "venue": "천안 종합",
+      "venue": "천안 종합 운동장",
       "attendance": 1817
     },
     {
@@ -4081,7 +4081,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "김해",
       "away": "충남아산",
-      "venue": "김해 종합",
+      "venue": "김해 종합 운동장",
       "attendance": 1067
     },
     {
@@ -4091,7 +4091,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "광주",
       "away": "울산",
-      "venue": "광주 월드컵",
+      "venue": "광주 월드컵 경기장",
       "attendance": 6763
     },
     {
@@ -4101,7 +4101,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "수원",
       "away": "안산",
-      "venue": "수원 월드컵",
+      "venue": "수원 월드컵 경기장",
       "attendance": 16924
     },
     {
@@ -4111,7 +4111,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "울산",
       "away": "부천",
-      "venue": "울산 문수",
+      "venue": "울산 문수 축구경기장",
       "attendance": 25017
     },
     {
@@ -4131,7 +4131,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "성남",
       "away": "수원FC",
-      "venue": "탄천 종합",
+      "venue": "탄천 종합 운동장",
       "attendance": 3720
     },
     {
@@ -4141,7 +4141,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "용인",
       "away": "안산",
-      "venue": "용인 미르",
+      "venue": "용인 미르스타디움",
       "attendance": 2984
     },
     {
@@ -4171,7 +4171,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "서울",
       "away": "김천",
-      "venue": "서울 월드컵",
+      "venue": "서울 월드컵 경기장",
       "attendance": 13788
     },
     {
@@ -4181,7 +4181,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "대전",
       "away": "광주",
-      "venue": "대전 월드컵",
+      "venue": "대전 월드컵 경기장",
       "attendance": 6695
     },
     {
@@ -4191,7 +4191,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "전북",
       "away": "제주",
-      "venue": "전주 월드컵",
+      "venue": "전주 월드컵 경기장",
       "attendance": 11469
     },
     {
@@ -4221,7 +4221,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "수원",
       "away": "화성",
-      "venue": "수원 월드컵",
+      "venue": "수원 월드컵 경기장",
       "attendance": 13029
     },
     {
@@ -4231,7 +4231,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "서울E",
       "away": "김해",
-      "venue": "목동 종합",
+      "venue": "목동 종합 운동장",
       "attendance": 2904
     },
     {
@@ -4241,7 +4241,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "부산",
       "away": "전남",
-      "venue": "부산 구덕",
+      "venue": "부산 구덕 운동장",
       "attendance": 2164
     },
     {
@@ -4251,7 +4251,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "울산",
       "away": "포항",
-      "venue": "울산 문수",
+      "venue": "울산 문수 축구경기장",
       "attendance": 15228
     },
     {
@@ -4261,7 +4261,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "안양",
       "away": "전북",
-      "venue": "안양 종합",
+      "venue": "안양 종합 운동장",
       "attendance": 9126
     },
     {
@@ -4271,7 +4271,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "부천",
       "away": "광주",
-      "venue": "부천 종합",
+      "venue": "부천 종합 운동장",
       "attendance": 6076
     },
     {
@@ -4281,7 +4281,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "김천",
       "away": "대전",
-      "venue": "김천 종합",
+      "venue": "김천 종합 운동장",
       "attendance": 1614
     },
     {
@@ -4291,7 +4291,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "인천",
       "away": "제주",
-      "venue": "인천 전용",
+      "venue": "인천 축구 전용경기장",
       "attendance": 11541
     },
     {
@@ -4301,7 +4301,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "서울",
       "away": "강원",
-      "venue": "서울 월드컵",
+      "venue": "서울 월드컵 경기장",
       "attendance": 30022
     },
     {
@@ -4311,7 +4311,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "전남",
       "away": "대구",
-      "venue": "순천 팔마",
+      "venue": "순천 팔마 운동장",
       "attendance": 4507
     },
     {
@@ -4331,7 +4331,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "성남",
       "away": "수원",
-      "venue": "탄천 종합",
+      "venue": "탄천 종합 운동장",
       "attendance": 9726
     },
     {
@@ -4341,7 +4341,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "수원FC",
       "away": "충남아산",
-      "venue": "수원 종합",
+      "venue": "수원 종합 운동장",
       "attendance": 2500
     },
     {
@@ -4351,7 +4351,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "부산",
       "away": "경남",
-      "venue": "부산 구덕",
+      "venue": "부산 구덕 운동장",
       "attendance": 1758
     },
     {
@@ -4361,7 +4361,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "천안",
       "away": "안산",
-      "venue": "천안 종합",
+      "venue": "천안 종합 운동장",
       "attendance": 2504
     },
     {
@@ -4371,7 +4371,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "충북청주",
       "away": "용인",
-      "venue": "청주 종합",
+      "venue": "청주 종합 경기장",
       "attendance": 2637
     },
     {
@@ -4391,7 +4391,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "전북",
       "away": "대전",
-      "venue": "전주 월드컵",
+      "venue": "전주 월드컵 경기장",
       "attendance": 7654
     },
     {
@@ -4401,7 +4401,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "광주",
       "away": "김천",
-      "venue": "광주 월드컵",
+      "venue": "광주 월드컵 경기장",
       "attendance": 1813
     },
     {
@@ -4421,7 +4421,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "용인",
       "away": "서울E",
-      "venue": "용인 미르",
+      "venue": "용인 미르스타디움",
       "attendance": 3712
     },
     {
@@ -4431,7 +4431,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "충남아산",
       "away": "김포",
-      "venue": "아산 이순신",
+      "venue": "이순신 종합운동장",
       "attendance": 2720
     },
     {
@@ -4461,7 +4461,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "울산",
       "away": "강원",
-      "venue": "울산 문수",
+      "venue": "울산 문수 축구경기장",
       "attendance": 7038
     },
     {
@@ -4471,7 +4471,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "서울",
       "away": "인천",
-      "venue": "서울 월드컵",
+      "venue": "서울 월드컵 경기장",
       "attendance": 12050
     },
     {
@@ -4481,7 +4481,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "안양",
       "away": "부천",
-      "venue": "안양 종합",
+      "venue": "안양 종합 운동장",
       "attendance": 4464
     },
     {
@@ -4491,7 +4491,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "수원FC",
       "away": "안산",
-      "venue": "수원 종합",
+      "venue": "수원 종합 운동장",
       "attendance": 1682
     },
     {
@@ -4501,7 +4501,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "전남",
       "away": "성남",
-      "venue": "광양 전용",
+      "venue": "광양 전용 구장",
       "attendance": 2981
     },
     {
@@ -4511,7 +4511,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "충북청주",
       "away": "파주",
-      "venue": "청주 종합",
+      "venue": "청주 종합 경기장",
       "attendance": 2734
     },
     {
@@ -4521,7 +4521,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "김해",
       "away": "천안",
-      "venue": "김해 종합",
+      "venue": "김해 종합 운동장",
       "attendance": 3582
     },
     {
@@ -4531,7 +4531,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "제주",
       "away": "광주",
-      "venue": "제주 월드컵",
+      "venue": "제주 월드컵 경기장",
       "attendance": 3039
     },
     {
@@ -4541,7 +4541,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "김천",
       "away": "안양",
-      "venue": "김천 종합",
+      "venue": "김천 종합 운동장",
       "attendance": 1125
     },
     {
@@ -4551,7 +4551,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "성남",
       "away": "대구",
-      "venue": "탄천 종합",
+      "venue": "탄천 종합 운동장",
       "attendance": 2544
     },
     {
@@ -4561,7 +4561,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "수원FC",
       "away": "경남",
-      "venue": "수원 종합",
+      "venue": "수원 종합 운동장",
       "attendance": 1605
     },
     {
@@ -4581,7 +4581,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "김해",
       "away": "화성",
-      "venue": "김해 종합",
+      "venue": "김해 종합 운동장",
       "attendance": 2701
     },
     {
@@ -4591,7 +4591,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "서울E",
       "away": "전남",
-      "venue": "목동 종합",
+      "venue": "목동 종합 운동장",
       "attendance": 4506
     },
     {
@@ -4601,7 +4601,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "서울",
       "away": "울산",
-      "venue": "서울 월드컵",
+      "venue": "서울 월드컵 경기장",
       "attendance": 13037
     },
     {
@@ -4611,7 +4611,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "대전",
       "away": "인천",
-      "venue": "대전 월드컵",
+      "venue": "대전 월드컵 경기장",
       "attendance": 6387
     },
     {
@@ -4631,7 +4631,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "부천",
       "away": "포항",
-      "venue": "부천 종합",
+      "venue": "부천 종합 운동장",
       "attendance": 3585
     },
     {
@@ -4641,7 +4641,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "수원",
       "away": "용인",
-      "venue": "수원 월드컵",
+      "venue": "수원 월드컵 경기장",
       "attendance": 23135
     },
     {
@@ -4651,7 +4651,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "천안",
       "away": "부산",
-      "venue": "천안 종합",
+      "venue": "천안 종합 운동장",
       "attendance": 2340
     },
     {
@@ -4671,7 +4671,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "전북",
       "away": "서울",
-      "venue": "전주 월드컵",
+      "venue": "전주 월드컵 경기장",
       "attendance": 8411
     },
     {
@@ -4701,7 +4701,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "인천",
       "away": "울산",
-      "venue": "인천 전용",
+      "venue": "인천 축구 전용경기장",
       "attendance": 8971
     },
     {
@@ -4711,7 +4711,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "수원",
       "away": "경남",
-      "venue": "수원 월드컵",
+      "venue": "수원 월드컵 경기장",
       "attendance": 19291
     },
     {
@@ -4721,7 +4721,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "부산",
       "away": "충북청주",
-      "venue": "부산 구덕",
+      "venue": "부산 구덕 운동장",
       "attendance": 2161
     },
     {
@@ -4741,7 +4741,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "성남",
       "away": "용인",
-      "venue": "탄천 종합",
+      "venue": "탄천 종합 운동장",
       "attendance": 2562
     },
     {
@@ -4751,7 +4751,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "김천",
       "away": "제주",
-      "venue": "김천 종합",
+      "venue": "김천 종합 운동장",
       "attendance": 940
     },
     {
@@ -4761,7 +4761,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "광주",
       "away": "부천",
-      "venue": "광주 월드컵",
+      "venue": "광주 월드컵 경기장",
       "attendance": 2545
     },
     {
@@ -4781,7 +4781,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "전남",
       "away": "안산",
-      "venue": "광양 전용",
+      "venue": "광양 전용 구장",
       "attendance": 3143
     },
     {
@@ -4801,7 +4801,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "서울E",
       "away": "충남아산",
-      "venue": "목동 종합",
+      "venue": "목동 종합 운동장",
       "attendance": 4690
     },
     {
@@ -4811,7 +4811,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "서울",
       "away": "대전",
-      "venue": "서울 월드컵",
+      "venue": "서울 월드컵 경기장",
       "attendance": 27477
     },
     {
@@ -4821,7 +4821,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "안양",
       "away": "제주",
-      "venue": "안양 종합",
+      "venue": "안양 종합 운동장",
       "attendance": 4052
     },
     {
@@ -4841,7 +4841,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "부천",
       "away": "김천",
-      "venue": "부천 종합",
+      "venue": "부천 종합 운동장",
       "attendance": 3748
     },
     {
@@ -4851,7 +4851,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "용인",
       "away": "파주",
-      "venue": "용인 미르",
+      "venue": "용인 미르스타디움",
       "attendance": 2831
     },
     {
@@ -4861,7 +4861,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "김해",
       "away": "성남",
-      "venue": "김해 종합",
+      "venue": "김해 종합 운동장",
       "attendance": 2115
     },
     {
@@ -4871,7 +4871,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "울산",
       "away": "전북",
-      "venue": "울산 문수",
+      "venue": "울산 문수 축구경기장",
       "attendance": 15120
     },
     {
@@ -4881,7 +4881,7 @@
       "competition": "하나은행 K리그1 2026",
       "home": "인천",
       "away": "강원",
-      "venue": "인천 전용",
+      "venue": "인천 축구 전용경기장",
       "attendance": 10230
     },
     {
@@ -4891,7 +4891,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "충남아산",
       "away": "부산",
-      "venue": "아산 이순신",
+      "venue": "이순신 종합운동장",
       "attendance": 2159
     },
     {
@@ -4901,7 +4901,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "천안",
       "away": "대구",
-      "venue": "천안 종합",
+      "venue": "천안 종합 운동장",
       "attendance": 4447
     },
     {
@@ -4931,7 +4931,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "전남",
       "away": "수원",
-      "venue": "순천 팔마",
+      "venue": "순천 팔마 운동장",
       "attendance": 8688
     },
     {
@@ -4941,7 +4941,7 @@
       "competition": "하나은행 K리그2 2026",
       "home": "수원FC",
       "away": "충북청주",
-      "venue": "수원 종합",
+      "venue": "수원 종합 운동장",
       "attendance": 3446
     }
   ]
