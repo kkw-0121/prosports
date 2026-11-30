@@ -1,7 +1,7 @@
 {
   "league": "WKBL",
   "season": "2026-2027",
-  "collected_at": "2026-11-30T10:52:46+09:00",
+  "collected_at": "2026-11-30T14:23:31+09:00",
   "source_url": "https://www.wkbl.or.kr/game/sch/schedule1.asp + https://www.wkbl.or.kr/history/crowd.asp",
   "games": [
     {
@@ -11,7 +11,8 @@
       "stage": "regular",
       "home": "KB스타즈",
       "away": "BNK 썸",
-      "venue": null,
+      "venue": "청주체육관",
+      "result_ym": "202611",
       "attendance": null,
       "attendance_known": false,
       "pending": false
@@ -23,7 +24,8 @@
       "stage": "regular",
       "home": "삼성생명",
       "away": "하나은행",
-      "venue": null,
+      "venue": "용인실내체육관",
+      "result_ym": "202611",
       "attendance": null,
       "attendance_known": false,
       "pending": false
@@ -35,7 +37,8 @@
       "stage": "regular",
       "home": "신한은행",
       "away": "우리은행",
-      "venue": null,
+      "venue": "인천도원체육관",
+      "result_ym": "202611",
       "attendance": null,
       "attendance_known": false,
       "pending": false
@@ -47,7 +50,8 @@
       "stage": "regular",
       "home": "하나은행",
       "away": "KB스타즈",
-      "venue": null,
+      "venue": "부천체육관",
+      "result_ym": "202611",
       "attendance": null,
       "attendance_known": false,
       "pending": false
@@ -59,7 +63,8 @@
       "stage": "regular",
       "home": "BNK 썸",
       "away": "신한은행",
-      "venue": null,
+      "venue": "부산사직실내체육관",
+      "result_ym": "202611",
       "attendance": null,
       "attendance_known": false,
       "pending": false
@@ -71,7 +76,8 @@
       "stage": "regular",
       "home": "우리은행",
       "away": "삼성생명",
-      "venue": null,
+      "venue": "아산이순신체육관",
+      "result_ym": "202611",
       "attendance": null,
       "attendance_known": false,
       "pending": false
@@ -83,7 +89,8 @@
       "stage": "regular",
       "home": "BNK 썸",
       "away": "하나은행",
-      "venue": null,
+      "venue": "부산사직실내체육관",
+      "result_ym": "202611",
       "attendance": null,
       "attendance_known": false,
       "pending": false
@@ -95,7 +102,8 @@
       "stage": "regular",
       "home": "KB스타즈",
       "away": "우리은행",
-      "venue": null,
+      "venue": "청주체육관",
+      "result_ym": "202611",
       "attendance": null,
       "attendance_known": false,
       "pending": false
@@ -107,7 +115,8 @@
       "stage": "regular",
       "home": "신한은행",
       "away": "삼성생명",
-      "venue": null,
+      "venue": "인천도원체육관",
+      "result_ym": "202611",
       "attendance": null,
       "attendance_known": false,
       "pending": false
@@ -119,7 +128,8 @@
       "stage": "regular",
       "home": "우리은행",
       "away": "BNK 썸",
-      "venue": null,
+      "venue": "아산이순신체육관",
+      "result_ym": "202611",
       "attendance": null,
       "attendance_known": false,
       "pending": false
@@ -131,7 +141,8 @@
       "stage": "regular",
       "home": "삼성생명",
       "away": "KB스타즈",
-      "venue": null,
+      "venue": "용인실내체육관",
+      "result_ym": "202611",
       "attendance": null,
       "attendance_known": false,
       "pending": false
@@ -143,7 +154,8 @@
       "stage": "regular",
       "home": "하나은행",
       "away": "신한은행",
-      "venue": null,
+      "venue": "부천체육관",
+      "result_ym": "202611",
       "attendance": null,
       "attendance_known": false,
       "pending": false
@@ -155,7 +167,8 @@
       "stage": "regular",
       "home": "삼성생명",
       "away": "BNK 썸",
-      "venue": null,
+      "venue": "용인실내체육관",
+      "result_ym": "202611",
       "attendance": null,
       "attendance_known": false,
       "pending": false
@@ -167,7 +180,8 @@
       "stage": "regular",
       "home": "하나은행",
       "away": "우리은행",
-      "venue": null,
+      "venue": "부천체육관",
+      "result_ym": "202611",
       "attendance": null,
       "attendance_known": false,
       "pending": false
@@ -179,7 +193,8 @@
       "stage": "regular",
       "home": "신한은행",
       "away": "KB스타즈",
-      "venue": null,
+      "venue": "인천도원체육관",
+      "result_ym": "202611",
       "attendance": null,
       "attendance_known": false,
       "pending": false
@@ -191,7 +206,8 @@
       "stage": "regular",
       "home": "하나은행",
       "away": "삼성생명",
-      "venue": null,
+      "venue": "부천체육관",
+      "result_ym": "202611",
       "attendance": null,
       "attendance_known": false,
       "pending": false
@@ -203,7 +219,8 @@
       "stage": "regular",
       "home": "KB스타즈",
       "away": "신한은행",
-      "venue": null,
+      "venue": "청주체육관",
+      "result_ym": "202611",
       "attendance": null,
       "attendance_known": false,
       "pending": false
@@ -215,7 +232,8 @@
       "stage": "regular",
       "home": "BNK 썸",
       "away": "우리은행",
-      "venue": null,
+      "venue": "부산사직실내체육관",
+      "result_ym": "202611",
       "attendance": null,
       "attendance_known": false,
       "pending": false
@@ -227,7 +245,8 @@
       "stage": "regular",
       "home": "KB스타즈",
       "away": "삼성생명",
-      "venue": null,
+      "venue": "청주체육관",
+      "result_ym": "202611",
       "attendance": null,
       "attendance_known": false,
       "pending": false
@@ -239,7 +258,8 @@
       "stage": "regular",
       "home": "신한은행",
       "away": "하나은행",
-      "venue": null,
+      "venue": "인천도원체육관",
+      "result_ym": "202611",
       "attendance": null,
       "attendance_known": false,
       "pending": false
@@ -251,7 +271,8 @@
       "stage": "regular",
       "home": "우리은행",
       "away": "KB스타즈",
-      "venue": null,
+      "venue": "아산이순신체육관",
+      "result_ym": "202611",
       "attendance": null,
       "attendance_known": false,
       "pending": false
@@ -263,7 +284,8 @@
       "stage": "regular",
       "home": "삼성생명",
       "away": "신한은행",
-      "venue": null,
+      "venue": "용인실내체육관",
+      "result_ym": "202611",
       "attendance": null,
       "attendance_known": false,
       "pending": false
@@ -275,7 +297,8 @@
       "stage": "regular",
       "home": "BNK 썸",
       "away": "KB스타즈",
-      "venue": null,
+      "venue": "부산사직실내체육관",
+      "result_ym": "202611",
       "attendance": null,
       "attendance_known": false,
       "pending": false
@@ -287,7 +310,8 @@
       "stage": "regular",
       "home": "우리은행",
       "away": "하나은행",
-      "venue": null,
+      "venue": "아산이순신체육관",
+      "result_ym": "202611",
       "attendance": null,
       "attendance_known": false,
       "pending": false
@@ -299,7 +323,8 @@
       "stage": "regular",
       "home": "BNK 썸",
       "away": "삼성생명",
-      "venue": null,
+      "venue": "부산사직실내체육관",
+      "result_ym": "202611",
       "attendance": null,
       "attendance_known": false,
       "pending": false
