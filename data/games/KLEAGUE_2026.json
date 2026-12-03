@@ -1,7 +1,7 @@
 {
   "league": "KLEAGUE",
   "season": "2026",
-  "collected_at": "2026-12-03T02:29:24+09:00",
+  "collected_at": "2026-12-03T11:14:35+09:00",
   "source_url": "https://www.kleague.com/record/audience.do + https://portal.kleague.com (플레이오프)",
   "games": [
     {
@@ -4943,6 +4943,26 @@
       "away": "충북청주",
       "venue": "수원 종합 운동장",
       "attendance": 3446
+    },
+    {
+      "game_id": "하나은행 K리그2 2026-273",
+      "date": "2026-12-02",
+      "stage": "k_po",
+      "competition": "하나은행 K리그2 2026",
+      "home": "서울E",
+      "away": "부산",
+      "venue": "목동 종합",
+      "attendance": 5126
+    },
+    {
+      "game_id": "하나은행 K리그2 2026-274",
+      "date": "2026-12-02",
+      "stage": "k_po",
+      "competition": "하나은행 K리그2 2026",
+      "home": "대구",
+      "away": "화성",
+      "venue": "대구iM뱅크PARK",
+      "attendance": 8287
     }
   ]
 }
