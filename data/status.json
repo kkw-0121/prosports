@@ -1,8 +1,8 @@
 {
   "leagues": {
     "KBO": {
-      "last_attempt": "2026-12-03T11:14:04+09:00",
-      "last_success": "2026-12-03T11:14:04+09:00",
+      "last_attempt": "2026-12-04T02:30:14+09:00",
+      "last_success": "2026-12-04T02:30:14+09:00",
       "last_error": null,
       "seasons": {
         "2027": {
@@ -13,13 +13,13 @@
       }
     },
     "KLEAGUE": {
-      "last_attempt": "2026-12-03T11:15:23+09:00",
-      "last_success": "2026-12-03T11:15:23+09:00",
+      "last_attempt": "2026-12-04T02:31:39+09:00",
+      "last_success": "2026-12-04T02:31:39+09:00",
       "last_error": null,
       "seasons": {
         "2026": {
           "games": 496,
-          "attendance": 3126851,
+          "attendance": 3126844,
           "warnings": []
         },
         "2027": {
@@ -30,20 +30,20 @@
       }
     },
     "KBL": {
-      "last_attempt": "2026-12-03T11:15:51+09:00",
-      "last_success": "2026-12-03T11:15:51+09:00",
+      "last_attempt": "2026-12-04T02:32:09+09:00",
+      "last_success": "2026-12-04T02:32:09+09:00",
       "last_error": null,
       "seasons": {
         "2026-2027": {
-          "games": 77,
-          "attendance": 247724,
+          "games": 79,
+          "attendance": 253161,
           "warnings": []
         }
       }
     },
     "WKBL": {
-      "last_attempt": "2026-12-03T11:16:00+09:00",
-      "last_success": "2026-12-03T11:16:00+09:00",
+      "last_attempt": "2026-12-04T02:32:19+09:00",
+      "last_success": "2026-12-04T02:32:19+09:00",
       "last_error": null,
       "seasons": {
         "2026-2027": {
@@ -54,17 +54,17 @@
       }
     },
     "KOVO": {
-      "last_attempt": "2026-12-03T11:16:25+09:00",
-      "last_success": "2026-12-03T11:16:25+09:00",
+      "last_attempt": "2026-12-04T02:32:45+09:00",
+      "last_success": "2026-12-04T02:32:45+09:00",
       "last_error": null,
       "seasons": {
         "2026-2027": {
-          "games": 56,
-          "attendance": 120941,
+          "games": 58,
+          "attendance": 125451,
           "warnings": []
         }
       }
     }
   },
-  "updated_at": "2026-12-03T11:16:25+09:00"
+  "updated_at": "2026-12-04T02:32:45+09:00"
 }
