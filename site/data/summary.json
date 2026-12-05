@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T10:22:31+09:00",
-  "as_of": "2026-12-05",
+  "generated_at": "2026-12-06T01:17:01+09:00",
+  "as_of": "2026-12-06",
   "excel_as_of": "2026.11.24",
   "rows": [
     {
@@ -61,18 +61,18 @@
       "row": "2026 (2025-2026)",
       "year": "2026",
       "split": "2025-2026",
-      "attendance": 17900960,
-      "games": 1886,
-      "average": 9491.495227995758,
+      "attendance": 17916963,
+      "games": 1890,
+      "average": 9479.874603174603,
       "complete": true
     },
     {
       "row": "2027 (2026-2027)",
       "year": "2027",
       "split": "2026-2027",
-      "attendance": 421313,
-      "games": 166,
-      "average": 2538.0301204819275,
+      "attendance": 443257,
+      "games": 176,
+      "average": 2518.505681818182,
       "complete": true
     }
   ],
@@ -352,7 +352,7 @@
             "average": null
           },
           "has_data": false,
-          "collected_at": "2026-12-05T10:18:23+09:00",
+          "collected_at": "2026-12-06T01:14:27+09:00",
           "last_game": null,
           "official": [],
           "official_status": "not_provided",
@@ -362,8 +362,8 @@
       "status": {
         "state": "ok",
         "label": "정상",
-        "message": "마지막 성공 2026-12-05 10:18",
-        "last_success": "2026-12-05T10:18:23+09:00"
+        "message": "마지막 성공 2026-12-06 01:14",
+        "last_success": "2026-12-06T01:14:27+09:00"
       }
     },
     "KLEAGUE": {
@@ -588,9 +588,9 @@
           "source": "collected",
           "items": {
             "k1": {
-              "attendance": 1905737,
-              "games": 222,
-              "average": 8584.4009009009
+              "attendance": 1914374,
+              "games": 225,
+              "average": 8508.32888888889
             },
             "k2": {
               "attendance": 1207701,
@@ -598,25 +598,25 @@
               "average": 4440.077205882353
             },
             "k_po": {
-              "attendance": 13406,
-              "games": 2,
-              "average": 6703.0
+              "attendance": 20772,
+              "games": 3,
+              "average": 6924.0
             }
           },
           "total": {
-            "attendance": 3126844,
-            "games": 496,
-            "average": 6304.120967741936
+            "attendance": 3142847,
+            "games": 500,
+            "average": 6285.694
           },
           "has_data": true,
-          "collected_at": "2026-12-05T10:20:36+09:00",
-          "last_game": "2026-12-02",
+          "collected_at": "2026-12-06T01:15:02+09:00",
+          "last_game": "2026-12-05",
           "official": [
             {
               "key": "k1",
               "label": "K리그1",
-              "official": 1905737,
-              "ours": 1905737,
+              "official": 1914374,
+              "ours": 1914374,
               "diff": 0,
               "note": "K리그 홈페이지 관중 현황 리그 누적"
             },
@@ -658,7 +658,7 @@
             "average": null
           },
           "has_data": false,
-          "collected_at": "2026-12-05T10:21:26+09:00",
+          "collected_at": "2026-12-06T01:15:53+09:00",
           "last_game": null,
           "official": [],
           "official_status": "not_provided",
@@ -668,8 +668,8 @@
       "status": {
         "state": "ok",
         "label": "정상",
-        "message": "마지막 성공 2026-12-05 10:21",
-        "last_success": "2026-12-05T10:21:26+09:00"
+        "message": "마지막 성공 2026-12-06 01:15",
+        "last_success": "2026-12-06T01:15:53+09:00"
       }
     },
     "KBL": {
@@ -886,9 +886,9 @@
           "source": "collected",
           "items": {
             "regular": {
-              "attendance": 257893,
-              "games": 81,
-              "average": 3183.864197530864
+              "attendance": 270240,
+              "games": 84,
+              "average": 3217.1428571428573
             },
             "postseason": {
               "attendance": 0,
@@ -897,19 +897,19 @@
             }
           },
           "total": {
-            "attendance": 257893,
-            "games": 81,
-            "average": 3183.864197530864
+            "attendance": 270240,
+            "games": 84,
+            "average": 3217.1428571428573
           },
           "has_data": true,
-          "collected_at": "2026-12-05T10:21:55+09:00",
-          "last_game": "2026-12-04",
+          "collected_at": "2026-12-06T01:16:23+09:00",
+          "last_game": "2026-12-05",
           "official": [
             {
               "key": "total",
               "label": "시즌 전체",
-              "official": 257893,
-              "ours": 257893,
+              "official": 270240,
+              "ours": 270240,
               "diff": 0,
               "note": "KBL 관중현황 '전체 관중현황' 시즌 합계 (정규+PO)"
             }
@@ -921,8 +921,8 @@
       "status": {
         "state": "ok",
         "label": "정상",
-        "message": "마지막 성공 2026-12-05 10:21",
-        "last_success": "2026-12-05T10:21:55+09:00"
+        "message": "마지막 성공 2026-12-06 01:16",
+        "last_success": "2026-12-06T01:16:23+09:00"
       }
     },
     "WKBL": {
@@ -1139,9 +1139,9 @@
           "source": "collected",
           "items": {
             "regular": {
-              "attendance": 34625,
-              "games": 25,
-              "average": 1385.0
+              "attendance": 38506,
+              "games": 30,
+              "average": 1283.5333333333333
             },
             "postseason": {
               "attendance": 0,
@@ -1150,37 +1150,35 @@
             }
           },
           "total": {
-            "attendance": 34625,
-            "games": 25,
-            "average": 1385.0
+            "attendance": 38506,
+            "games": 30,
+            "average": 1283.5333333333333
           },
           "has_data": true,
-          "collected_at": "2026-12-05T10:22:05+09:00",
-          "last_game": "2026-12-04",
+          "collected_at": "2026-12-06T01:16:35+09:00",
+          "last_game": "2026-12-05",
           "official": [
             {
               "key": "total",
               "label": "시즌 전체",
-              "official": 34625,
-              "ours": 34625,
+              "official": 38506,
+              "ours": 38506,
               "diff": 0,
               "note": "WKBL 역대관중현황 시즌 합계 (정규+PO+챔프전)"
             }
           ],
           "official_status": "provided",
-          "notes": [
-            "관중 반영 대기 3경기 (연맹 집계 반영 후 포함): 2026-11-30 우리은행-신한은행, 2026-12-02 하나은행-BNK 썸, 2026-12-04 삼성생명-우리은행"
-          ],
-          "played_games": 28,
-          "pending_games": 3,
-          "reflected_through": "2026-11-29"
+          "notes": [],
+          "played_games": 30,
+          "pending_games": 0,
+          "reflected_through": "2026-12-05"
         }
       },
       "status": {
         "state": "ok",
         "label": "정상",
-        "message": "마지막 성공 2026-12-05 10:22",
-        "last_success": "2026-12-05T10:22:05+09:00"
+        "message": "마지막 성공 2026-12-06 01:16",
+        "last_success": "2026-12-06T01:16:35+09:00"
       }
     },
     "KOVO": {
@@ -1517,9 +1515,9 @@
           "source": "collected",
           "items": {
             "men_regular": {
-              "attendance": 64895,
-              "games": 30,
-              "average": 2163.1666666666665
+              "attendance": 68208,
+              "games": 31,
+              "average": 2200.2580645161293
             },
             "men_postseason": {
               "attendance": 0,
@@ -1527,9 +1525,9 @@
               "average": null
             },
             "women_regular": {
-              "attendance": 63900,
-              "games": 30,
-              "average": 2130.0
+              "attendance": 66303,
+              "games": 31,
+              "average": 2138.8064516129034
             },
             "women_postseason": {
               "attendance": 0,
@@ -1543,13 +1541,13 @@
             }
           },
           "total": {
-            "attendance": 128795,
-            "games": 60,
-            "average": 2146.5833333333335
+            "attendance": 134511,
+            "games": 62,
+            "average": 2169.532258064516
           },
           "has_data": true,
-          "collected_at": "2026-12-05T10:22:31+09:00",
-          "last_game": "2026-12-04",
+          "collected_at": "2026-12-06T01:17:01+09:00",
+          "last_game": "2026-12-05",
           "official": [],
           "official_status": "not_provided",
           "notes": []
@@ -1558,8 +1556,8 @@
       "status": {
         "state": "ok",
         "label": "정상",
-        "message": "마지막 성공 2026-12-05 10:22",
-        "last_success": "2026-12-05T10:22:31+09:00"
+        "message": "마지막 성공 2026-12-06 01:17",
+        "last_success": "2026-12-06T01:17:01+09:00"
       }
     }
   },
@@ -4156,6 +4154,12 @@
             "day": 278,
             "attendance": 3126844,
             "games": 496
+          },
+          {
+            "date": "2026-12-05",
+            "day": 281,
+            "attendance": 3142847,
+            "games": 500
           }
         ],
         "prev": [
@@ -4803,21 +4807,21 @@
           }
         ],
         "compare": {
-          "day": 278,
-          "date": "2026-12-02",
-          "prev_date": "2025-11-09",
+          "day": 281,
+          "date": "2026-12-05",
+          "prev_date": "2025-11-22",
           "cur": {
-            "attendance": 3126844,
-            "games": 496,
-            "average": 6304.120967741936
+            "attendance": 3142847,
+            "games": 500,
+            "average": 6285.694
           },
           "prev": {
-            "attendance": 3320852,
-            "games": 482,
-            "average": 6889.734439834025
+            "attendance": 3365641,
+            "games": 487,
+            "average": 6910.967145790554
           },
-          "rate_attendance": -5.842115216215598,
-          "rate_average": -8.49979744801596
+          "rate_attendance": -6.6196602667961315,
+          "rate_average": -9.047549099859424
         },
         "notes": []
       },
@@ -7074,6 +7078,12 @@
             "day": 63,
             "attendance": 257893,
             "games": 81
+          },
+          {
+            "date": "2026-12-05",
+            "day": 64,
+            "attendance": 270240,
+            "games": 84
           }
         ],
         "prev": [
@@ -8111,21 +8121,21 @@
           }
         ],
         "compare": {
-          "day": 63,
-          "date": "2026-12-04",
-          "prev_date": "2025-12-04",
+          "day": 64,
+          "date": "2026-12-05",
+          "prev_date": "2025-12-05",
           "cur": {
-            "attendance": 257893,
-            "games": 81,
-            "average": 3183.864197530864
+            "attendance": 270240,
+            "games": 84,
+            "average": 3217.1428571428573
           },
           "prev": {
-            "attendance": 245675,
-            "games": 85,
-            "average": 2890.294117647059
+            "attendance": 249676,
+            "games": 87,
+            "average": 2869.8390804597702
           },
-          "rate_attendance": 4.9732370001017605,
-          "rate_average": 10.157100555662334
+          "rate_attendance": 8.236274211377946,
+          "rate_average": 12.101855433212874
         },
         "notes": []
       },
@@ -8145,6 +8155,12 @@
             "day": 29,
             "attendance": 34625,
             "games": 25
+          },
+          {
+            "date": "2026-12-05",
+            "day": 35,
+            "attendance": 38506,
+            "games": 30
           }
         ],
         "prev": [],
@@ -8338,6 +8354,12 @@
             "day": 35,
             "attendance": 128795,
             "games": 60
+          },
+          {
+            "date": "2026-12-05",
+            "day": 36,
+            "attendance": 134511,
+            "games": 62
           }
         ],
         "prev": [
@@ -9201,21 +9223,21 @@
           }
         ],
         "compare": {
-          "day": 35,
-          "date": "2026-12-04",
-          "prev_date": "2025-11-21",
+          "day": 36,
+          "date": "2026-12-05",
+          "prev_date": "2025-11-22",
           "cur": {
-            "attendance": 128795,
-            "games": 60,
-            "average": 2146.5833333333335
+            "attendance": 134511,
+            "games": 62,
+            "average": 2169.532258064516
           },
           "prev": {
-            "attendance": 128148,
-            "games": 59,
-            "average": 2172.0
+            "attendance": 132726,
+            "games": 61,
+            "average": 2175.8360655737706
           },
-          "rate_attendance": 0.5048849767456378,
-          "rate_average": -1.1701964395334492
+          "rate_attendance": 1.3448759097689977,
+          "rate_average": -0.28971886296921867
         },
         "notes": []
       }
@@ -9224,13 +9246,123 @@
   "recent": [
     {
       "league": "WKBL",
+      "date": "2026-12-05",
+      "label": "정규리그",
+      "home": "신한은행",
+      "away": "BNK 썸",
+      "venue": "인천도원체육관",
+      "attendance": null,
+      "pending": false
+    },
+    {
+      "league": "WKBL",
+      "date": "2026-12-05",
+      "label": "정규리그",
+      "home": "KB스타즈",
+      "away": "하나은행",
+      "venue": "청주체육관",
+      "attendance": null,
+      "pending": false
+    },
+    {
+      "league": "KOVO",
+      "date": "2026-12-05",
+      "label": "남자부 정규리그",
+      "home": "우리카드",
+      "away": "OK저축은행",
+      "venue": "서울장충체육관",
+      "attendance": 3313,
+      "pending": false
+    },
+    {
+      "league": "KOVO",
+      "date": "2026-12-05",
+      "label": "여자부 정규리그",
+      "home": "정관장",
+      "away": "현대건설",
+      "venue": "대전충무체육관",
+      "attendance": 2403,
+      "pending": false
+    },
+    {
+      "league": "KLEAGUE",
+      "date": "2026-12-05",
+      "label": "K리그1",
+      "home": "제주",
+      "away": "부천",
+      "venue": "제주 월드컵 경기장",
+      "attendance": 4113,
+      "pending": false
+    },
+    {
+      "league": "KLEAGUE",
+      "date": "2026-12-05",
+      "label": "K리그1",
+      "home": "안양",
+      "away": "광주",
+      "venue": "안양 종합 운동장",
+      "attendance": 3387,
+      "pending": false
+    },
+    {
+      "league": "KLEAGUE",
+      "date": "2026-12-05",
+      "label": "K리그1",
+      "home": "김천",
+      "away": "포항",
+      "venue": "김천 종합 운동장",
+      "attendance": 1137,
+      "pending": false
+    },
+    {
+      "league": "KLEAGUE",
+      "date": "2026-12-05",
+      "label": "PO",
+      "home": "서울E",
+      "away": "대구",
+      "venue": "목동 종합",
+      "attendance": 7366,
+      "pending": false
+    },
+    {
+      "league": "KBL",
+      "date": "2026-12-05",
+      "label": "정규리그",
+      "home": "고양 소노",
+      "away": null,
+      "venue": "고양소노아레나",
+      "attendance": 5075,
+      "pending": false
+    },
+    {
+      "league": "KBL",
+      "date": "2026-12-05",
+      "label": "정규리그",
+      "home": "창원 LG",
+      "away": null,
+      "venue": "창원체육관",
+      "attendance": 3940,
+      "pending": false
+    },
+    {
+      "league": "KBL",
+      "date": "2026-12-05",
+      "label": "정규리그",
+      "home": "원주 DB",
+      "away": null,
+      "venue": "원주DB프로미아레나",
+      "attendance": 3332,
+      "pending": false
+    },
+    {
+      "league": "WKBL",
       "date": "2026-12-04",
       "label": "정규리그",
       "home": "삼성생명",
       "away": "우리은행",
       "venue": "용인실내체육관",
       "attendance": null,
-      "pending": true
+      "pending": false
     },
     {
       "league": "KOVO",
@@ -9320,7 +9452,7 @@
       "away": "BNK 썸",
       "venue": "부천체육관",
       "attendance": null,
-      "pending": true
+      "pending": false
     },
     {
       "league": "KOVO",
@@ -9390,116 +9522,6 @@
       "away": "신한은행",
       "venue": "아산이순신체육관",
       "attendance": null,
-      "pending": true
-    },
-    {
-      "league": "WKBL",
-      "date": "2026-11-29",
-      "label": "정규리그",
-      "home": "BNK 썸",
-      "away": "삼성생명",
-      "venue": "부산사직실내체육관",
-      "attendance": null,
-      "pending": false
-    },
-    {
-      "league": "KOVO",
-      "date": "2026-11-29",
-      "label": "남자부 정규리그",
-      "home": "삼성화재",
-      "away": "현대캐피탈",
-      "venue": "대전충무체육관",
-      "attendance": 2958,
-      "pending": false
-    },
-    {
-      "league": "KOVO",
-      "date": "2026-11-29",
-      "label": "여자부 정규리그",
-      "home": "SOOP",
-      "away": "한국도로공사",
-      "venue": "숲 스타디움",
-      "attendance": 2022,
-      "pending": false
-    },
-    {
-      "league": "KLEAGUE",
-      "date": "2026-11-29",
-      "label": "K리그1",
-      "home": "울산",
-      "away": "전북",
-      "venue": "울산 문수 축구경기장",
-      "attendance": 15120,
-      "pending": false
-    },
-    {
-      "league": "KLEAGUE",
-      "date": "2026-11-29",
-      "label": "K리그1",
-      "home": "인천",
-      "away": "강원",
-      "venue": "인천 축구 전용경기장",
-      "attendance": 10230,
-      "pending": false
-    },
-    {
-      "league": "KLEAGUE",
-      "date": "2026-11-29",
-      "label": "K리그2",
-      "home": "충남아산",
-      "away": "부산",
-      "venue": "이순신 종합운동장",
-      "attendance": 2159,
-      "pending": false
-    },
-    {
-      "league": "KLEAGUE",
-      "date": "2026-11-29",
-      "label": "K리그2",
-      "home": "천안",
-      "away": "대구",
-      "venue": "천안 종합 운동장",
-      "attendance": 4447,
-      "pending": false
-    },
-    {
-      "league": "KLEAGUE",
-      "date": "2026-11-29",
-      "label": "K리그2",
-      "home": "김포",
-      "away": "화성",
-      "venue": "김포솔터축구장",
-      "attendance": 1266,
-      "pending": false
-    },
-    {
-      "league": "KLEAGUE",
-      "date": "2026-11-29",
-      "label": "K리그2",
-      "home": "경남",
-      "away": "서울E",
-      "venue": "창원 축구센터",
-      "attendance": 2136,
-      "pending": false
-    },
-    {
-      "league": "KLEAGUE",
-      "date": "2026-11-29",
-      "label": "K리그2",
-      "home": "전남",
-      "away": "수원",
-      "venue": "순천 팔마 운동장",
-      "attendance": 8688,
-      "pending": false
-    },
-    {
-      "league": "KLEAGUE",
-      "date": "2026-11-29",
-      "label": "K리그2",
-      "home": "수원FC",
-      "away": "충북청주",
-      "venue": "수원 종합 운동장",
-      "attendance": 3446,
       "pending": false
     }
   ],

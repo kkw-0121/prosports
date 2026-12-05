@@ -1,11 +1,11 @@
 {
   "league": "KBL",
   "season": "2026-2027",
-  "collected_at": "2026-12-05T10:21:55+09:00",
+  "collected_at": "2026-12-06T01:16:23+09:00",
   "source_url": "https://www.kbl.or.kr/record/crowd",
   "items": {
     "total": {
-      "attendance": 257893,
+      "attendance": 270240,
       "games": null,
       "note": "KBL 관중현황 '전체 관중현황' 시즌 합계 (정규+PO)"
     }
