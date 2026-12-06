@@ -1,7 +1,7 @@
 {
   "league": "WKBL",
   "season": "2026-2027",
-  "collected_at": "2026-12-06T01:16:35+09:00",
+  "collected_at": "2026-12-06T10:04:08+09:00",
   "source_url": "https://www.wkbl.or.kr/game/sch/schedule1.asp + https://www.wkbl.or.kr/history/crowd.asp",
   "games": [
     {
@@ -426,8 +426,5 @@
       "total": 38506,
       "recorded_at": "2026-12-06T01:16:35+09:00"
     }
-  ],
-  "notes": [
-    "관중 반영 대기 경기 5개가 한꺼번에 반영됨 → 경기별 구분 불가 (합계는 정확)"
   ]
 }

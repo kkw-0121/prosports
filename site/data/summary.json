@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T01:17:01+09:00",
+  "generated_at": "2026-12-06T10:04:34+09:00",
   "as_of": "2026-12-06",
   "excel_as_of": "2026.11.24",
   "rows": [
@@ -61,9 +61,9 @@
       "row": "2026 (2025-2026)",
       "year": "2026",
       "split": "2025-2026",
-      "attendance": 17916963,
+      "attendance": 17916957,
       "games": 1890,
-      "average": 9479.874603174603,
+      "average": 9479.871428571429,
       "complete": true
     },
     {
@@ -352,7 +352,7 @@
             "average": null
           },
           "has_data": false,
-          "collected_at": "2026-12-06T01:14:27+09:00",
+          "collected_at": "2026-12-06T10:02:05+09:00",
           "last_game": null,
           "official": [],
           "official_status": "not_provided",
@@ -362,8 +362,8 @@
       "status": {
         "state": "ok",
         "label": "정상",
-        "message": "마지막 성공 2026-12-06 01:14",
-        "last_success": "2026-12-06T01:14:27+09:00"
+        "message": "마지막 성공 2026-12-06 10:02",
+        "last_success": "2026-12-06T10:02:05+09:00"
       }
     },
     "KLEAGUE": {
@@ -598,18 +598,18 @@
               "average": 4440.077205882353
             },
             "k_po": {
-              "attendance": 20772,
+              "attendance": 20766,
               "games": 3,
-              "average": 6924.0
+              "average": 6922.0
             }
           },
           "total": {
-            "attendance": 3142847,
+            "attendance": 3142841,
             "games": 500,
-            "average": 6285.694
+            "average": 6285.682
           },
           "has_data": true,
-          "collected_at": "2026-12-06T01:15:02+09:00",
+          "collected_at": "2026-12-06T10:02:40+09:00",
           "last_game": "2026-12-05",
           "official": [
             {
@@ -658,7 +658,7 @@
             "average": null
           },
           "has_data": false,
-          "collected_at": "2026-12-06T01:15:53+09:00",
+          "collected_at": "2026-12-06T10:03:30+09:00",
           "last_game": null,
           "official": [],
           "official_status": "not_provided",
@@ -668,8 +668,8 @@
       "status": {
         "state": "ok",
         "label": "정상",
-        "message": "마지막 성공 2026-12-06 01:15",
-        "last_success": "2026-12-06T01:15:53+09:00"
+        "message": "마지막 성공 2026-12-06 10:03",
+        "last_success": "2026-12-06T10:03:30+09:00"
       }
     },
     "KBL": {
@@ -902,7 +902,7 @@
             "average": 3217.1428571428573
           },
           "has_data": true,
-          "collected_at": "2026-12-06T01:16:23+09:00",
+          "collected_at": "2026-12-06T10:03:57+09:00",
           "last_game": "2026-12-05",
           "official": [
             {
@@ -921,8 +921,8 @@
       "status": {
         "state": "ok",
         "label": "정상",
-        "message": "마지막 성공 2026-12-06 01:16",
-        "last_success": "2026-12-06T01:16:23+09:00"
+        "message": "마지막 성공 2026-12-06 10:03",
+        "last_success": "2026-12-06T10:03:57+09:00"
       }
     },
     "WKBL": {
@@ -1155,7 +1155,7 @@
             "average": 1283.5333333333333
           },
           "has_data": true,
-          "collected_at": "2026-12-06T01:16:35+09:00",
+          "collected_at": "2026-12-06T10:04:08+09:00",
           "last_game": "2026-12-05",
           "official": [
             {
@@ -1177,8 +1177,8 @@
       "status": {
         "state": "ok",
         "label": "정상",
-        "message": "마지막 성공 2026-12-06 01:16",
-        "last_success": "2026-12-06T01:16:35+09:00"
+        "message": "마지막 성공 2026-12-06 10:04",
+        "last_success": "2026-12-06T10:04:08+09:00"
       }
     },
     "KOVO": {
@@ -1546,7 +1546,7 @@
             "average": 2169.532258064516
           },
           "has_data": true,
-          "collected_at": "2026-12-06T01:17:01+09:00",
+          "collected_at": "2026-12-06T10:04:34+09:00",
           "last_game": "2026-12-05",
           "official": [],
           "official_status": "not_provided",
@@ -1556,8 +1556,8 @@
       "status": {
         "state": "ok",
         "label": "정상",
-        "message": "마지막 성공 2026-12-06 01:17",
-        "last_success": "2026-12-06T01:17:01+09:00"
+        "message": "마지막 성공 2026-12-06 10:04",
+        "last_success": "2026-12-06T10:04:34+09:00"
       }
     }
   },
@@ -4158,7 +4158,7 @@
           {
             "date": "2026-12-05",
             "day": 281,
-            "attendance": 3142847,
+            "attendance": 3142841,
             "games": 500
           }
         ],
@@ -4811,17 +4811,17 @@
           "date": "2026-12-05",
           "prev_date": "2025-11-22",
           "cur": {
-            "attendance": 3142847,
+            "attendance": 3142841,
             "games": 500,
-            "average": 6285.694
+            "average": 6285.682
           },
           "prev": {
             "attendance": 3365641,
             "games": 487,
             "average": 6910.967145790554
           },
-          "rate_attendance": -6.6196602667961315,
-          "rate_average": -9.047549099859424
+          "rate_attendance": -6.619838538929137,
+          "rate_average": -9.04772273691698
         },
         "notes": []
       },
@@ -9321,7 +9321,7 @@
       "home": "서울E",
       "away": "대구",
       "venue": "목동 종합",
-      "attendance": 7366,
+      "attendance": 7360,
       "pending": false
     },
     {
