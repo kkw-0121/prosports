@@ -1,8 +1,8 @@
 {
   "leagues": {
     "KBO": {
-      "last_attempt": "2026-12-06T10:02:05+09:00",
-      "last_success": "2026-12-06T10:02:05+09:00",
+      "last_attempt": "2026-12-07T01:17:17+09:00",
+      "last_success": "2026-12-07T01:17:17+09:00",
       "last_error": null,
       "seasons": {
         "2027": {
@@ -13,13 +13,13 @@
       }
     },
     "KLEAGUE": {
-      "last_attempt": "2026-12-06T10:03:30+09:00",
-      "last_success": "2026-12-06T10:03:30+09:00",
+      "last_attempt": "2026-12-07T01:18:35+09:00",
+      "last_success": "2026-12-07T01:18:35+09:00",
       "last_error": null,
       "seasons": {
         "2026": {
-          "games": 500,
-          "attendance": 3142841,
+          "games": 503,
+          "attendance": 3164156,
           "warnings": []
         },
         "2027": {
@@ -30,20 +30,20 @@
       }
     },
     "KBL": {
-      "last_attempt": "2026-12-06T10:03:57+09:00",
-      "last_success": "2026-12-06T10:03:57+09:00",
+      "last_attempt": "2026-12-07T01:19:03+09:00",
+      "last_success": "2026-12-07T01:19:03+09:00",
       "last_error": null,
       "seasons": {
         "2026-2027": {
-          "games": 84,
-          "attendance": 270240,
+          "games": 87,
+          "attendance": 279937,
           "warnings": []
         }
       }
     },
     "WKBL": {
-      "last_attempt": "2026-12-06T10:04:08+09:00",
-      "last_success": "2026-12-06T10:04:08+09:00",
+      "last_attempt": "2026-12-07T01:19:14+09:00",
+      "last_success": "2026-12-07T01:19:14+09:00",
       "last_error": null,
       "seasons": {
         "2026-2027": {
@@ -54,17 +54,17 @@
       }
     },
     "KOVO": {
-      "last_attempt": "2026-12-06T10:04:34+09:00",
-      "last_success": "2026-12-06T10:04:34+09:00",
+      "last_attempt": "2026-12-07T01:19:38+09:00",
+      "last_success": "2026-12-07T01:19:38+09:00",
       "last_error": null,
       "seasons": {
         "2026-2027": {
-          "games": 62,
-          "attendance": 134511,
+          "games": 64,
+          "attendance": 141417,
           "warnings": []
         }
       }
     }
   },
-  "updated_at": "2026-12-06T10:04:34+09:00"
+  "updated_at": "2026-12-07T01:19:38+09:00"
 }

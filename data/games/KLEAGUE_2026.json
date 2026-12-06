@@ -1,7 +1,7 @@
 {
   "league": "KLEAGUE",
   "season": "2026",
-  "collected_at": "2026-12-06T10:02:40+09:00",
+  "collected_at": "2026-12-07T01:17:48+09:00",
   "source_url": "https://www.kleague.com/record/audience.do + https://portal.kleague.com (플레이오프)",
   "games": [
     {
@@ -5003,6 +5003,36 @@
       "away": "대구",
       "venue": "목동 종합",
       "attendance": 7360
+    },
+    {
+      "game_id": "하나은행 K리그1 2026-226",
+      "date": "2026-12-06",
+      "stage": "k1",
+      "competition": "하나은행 K리그1 2026",
+      "home": "대전",
+      "away": "울산",
+      "venue": "대전 월드컵 경기장",
+      "attendance": 8074
+    },
+    {
+      "game_id": "하나은행 K리그1 2026-227",
+      "date": "2026-12-06",
+      "stage": "k1",
+      "competition": "하나은행 K리그1 2026",
+      "home": "강원",
+      "away": "서울",
+      "venue": "강릉하이원아레나",
+      "attendance": 5233
+    },
+    {
+      "game_id": "하나은행 K리그1 2026-228",
+      "date": "2026-12-06",
+      "stage": "k1",
+      "competition": "하나은행 K리그1 2026",
+      "home": "전북",
+      "away": "인천",
+      "venue": "전주 월드컵 경기장",
+      "attendance": 8008
     }
   ]
 }

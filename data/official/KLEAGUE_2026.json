@@ -1,12 +1,12 @@
 {
   "league": "KLEAGUE",
   "season": "2026",
-  "collected_at": "2026-12-06T10:02:40+09:00",
+  "collected_at": "2026-12-07T01:17:48+09:00",
   "source_url": "https://www.kleague.com/record/audience.do + https://portal.kleague.com (플레이오프)",
   "items": {
     "k1": {
-      "attendance": 1914374,
-      "games": 225,
+      "attendance": 1935689,
+      "games": 228,
       "note": "K리그 홈페이지 관중 현황 리그 누적"
     },
     "k2": {
