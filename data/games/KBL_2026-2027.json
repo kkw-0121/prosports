@@ -1,7 +1,7 @@
 {
   "league": "KBL",
   "season": "2026-2027",
-  "collected_at": "2026-12-07T10:07:03+09:00",
+  "collected_at": "2026-12-08T01:40:32+09:00",
   "source_url": "https://www.kbl.or.kr/record/crowd",
   "games": [
     {
@@ -873,6 +873,16 @@
       "away": null,
       "venue": "원주DB프로미아레나",
       "attendance": 3084
+    },
+    {
+      "game_id": "2026-2027-정규경기-88",
+      "date": "2026-12-07",
+      "stage": "regular",
+      "round": 2,
+      "home": "창원 LG",
+      "away": null,
+      "venue": "창원체육관",
+      "attendance": 2202
     }
   ],
   "notes": [
