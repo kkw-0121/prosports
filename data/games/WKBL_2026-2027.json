@@ -1,7 +1,7 @@
 {
   "league": "WKBL",
   "season": "2026-2027",
-  "collected_at": "2026-12-07T01:19:14+09:00",
+  "collected_at": "2026-12-07T10:07:13+09:00",
   "source_url": "https://www.wkbl.or.kr/game/sch/schedule1.asp + https://www.wkbl.or.kr/history/crowd.asp",
   "games": [
     {
@@ -403,17 +403,17 @@
       "away": "삼성생명",
       "venue": "인천도원체육관",
       "result_ym": "202612",
-      "attendance": null,
-      "attendance_known": false,
-      "pending": true
+      "attendance": 3376,
+      "attendance_known": true,
+      "pending": false
     }
   ],
   "attendance_method": "season_total_snapshot",
-  "season_total": 38506,
+  "season_total": 41882,
   "stage_totals": {
     "regular": {
-      "attendance": 38506,
-      "games": 30
+      "attendance": 41882,
+      "games": 31
     },
     "postseason": {
       "attendance": 0,
@@ -438,6 +438,12 @@
       "games": 30,
       "total": 38506,
       "recorded_at": "2026-12-06T01:16:35+09:00"
+    },
+    {
+      "last_game": "2026-12-06",
+      "games": 31,
+      "total": 41882,
+      "recorded_at": "2026-12-07T10:07:13+09:00"
     }
   ]
 }
