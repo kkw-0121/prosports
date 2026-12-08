@@ -72,7 +72,11 @@
       const now = Date.now(); if (now - lastWheel < 150) return; lastWheel = now;
       move(e.deltaY > 0 ? 1 : -1);
     }, { passive: false });
-    document.addEventListener("click", (e) => { if (!panel.hidden && !panel.contains(e.target) && !button.contains(e.target)) close(); });
+    // 바깥 클릭이면 닫기. 달 넘기기는 달력을 다시 그려 누른 버튼이 사라지므로, 클릭 당시 경로(composedPath)로 판단
+    document.addEventListener("click", (e) => {
+      const path = e.composedPath();
+      if (!panel.hidden && !path.includes(panel) && !path.includes(button)) close();
+    });
     document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !panel.hidden) close(); });
     sync();
     return { sync, open, close };
