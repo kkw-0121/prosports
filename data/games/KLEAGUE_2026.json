@@ -1,7 +1,7 @@
 {
   "league": "KLEAGUE",
   "season": "2026",
-  "collected_at": "2026-12-09T10:16:55+09:00",
+  "collected_at": "2026-12-10T02:06:46+09:00",
   "source_url": "https://www.kleague.com/record/audience.do + https://portal.kleague.com (플레이오프)",
   "games": [
     {
@@ -5033,6 +5033,16 @@
       "away": "인천",
       "venue": "전주 월드컵 경기장",
       "attendance": 8008
+    },
+    {
+      "game_id": "하나은행 K리그 승강 PO 2026-1",
+      "date": "2026-12-09",
+      "stage": "k_po",
+      "competition": "하나은행 K리그 승강 PO 2026",
+      "home": "서울E",
+      "away": "광주",
+      "venue": "목동 종합",
+      "attendance": 4415
     }
   ]
 }

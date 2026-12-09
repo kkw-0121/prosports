@@ -1,7 +1,7 @@
 {
   "league": "KBL",
   "season": "2026-2027",
-  "collected_at": "2026-12-09T10:18:01+09:00",
+  "collected_at": "2026-12-10T02:07:37+09:00",
   "source_url": "https://www.kbl.or.kr/record/crowd",
   "games": [
     {
@@ -893,6 +893,16 @@
       "away": null,
       "venue": "안양 정관장 아레나",
       "attendance": 2019
+    },
+    {
+      "game_id": "2026-2027-정규경기-90",
+      "date": "2026-12-09",
+      "stage": "regular",
+      "round": 2,
+      "home": "서울 삼성",
+      "away": null,
+      "venue": "잠실학생",
+      "attendance": 2767
     }
   ],
   "notes": [
