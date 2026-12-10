@@ -1,7 +1,7 @@
 {
   "league": "KBL",
   "season": "2026-2027",
-  "collected_at": "2026-12-10T10:35:18+09:00",
+  "collected_at": "2026-12-11T02:02:11+09:00",
   "source_url": "https://www.kbl.or.kr/record/crowd",
   "games": [
     {
@@ -903,6 +903,16 @@
       "away": null,
       "venue": "잠실학생",
       "attendance": 2767
+    },
+    {
+      "game_id": "2026-2027-정규경기-91",
+      "date": "2026-12-10",
+      "stage": "regular",
+      "round": 3,
+      "home": "대구 한국가스공사",
+      "away": null,
+      "venue": "대구",
+      "attendance": 2924
     }
   ],
   "notes": [
