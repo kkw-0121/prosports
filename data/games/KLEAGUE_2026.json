@@ -1,7 +1,7 @@
 {
   "league": "KLEAGUE",
   "season": "2026",
-  "collected_at": "2026-12-11T10:31:20+09:00",
+  "collected_at": "2026-12-12T02:00:10+09:00",
   "source_url": "https://www.kleague.com/record/audience.do + https://portal.kleague.com (플레이오프)",
   "games": [
     {
@@ -5042,7 +5042,7 @@
       "home": "서울E",
       "away": "광주",
       "venue": "목동 종합",
-      "attendance": 4415
+      "attendance": 4406
     }
   ]
 }
