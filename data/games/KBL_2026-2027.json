@@ -1,7 +1,7 @@
 {
   "league": "KBL",
   "season": "2026-2027",
-  "collected_at": "2026-12-11T02:02:11+09:00",
+  "collected_at": "2026-12-11T10:33:23+09:00",
   "source_url": "https://www.kbl.or.kr/record/crowd",
   "games": [
     {
@@ -432,7 +432,7 @@
       "home": "울산 현대모비스",
       "away": null,
       "venue": "울산동천",
-      "attendance": 1775
+      "attendance": 1765
     },
     {
       "game_id": "2026-2027-정규경기-44",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T02:02:44+09:00",
+  "generated_at": "2026-12-11T10:33:59+09:00",
   "as_of": "2026-12-11",
   "excel_as_of": "2026.11.24",
   "rows": [
@@ -70,9 +70,9 @@
       "row": "2027 (2026-2027)",
       "year": "2027",
       "split": "2026-2027",
-      "attendance": 483695,
+      "attendance": 483685,
       "games": 192,
-      "average": 2519.2447916666665,
+      "average": 2519.1927083333335,
       "complete": true
     }
   ],
@@ -352,7 +352,7 @@
             "average": null
           },
           "has_data": false,
-          "collected_at": "2026-12-11T02:00:56+09:00",
+          "collected_at": "2026-12-11T10:30:48+09:00",
           "last_game": null,
           "official": [],
           "official_status": "not_provided",
@@ -362,8 +362,8 @@
       "status": {
         "state": "ok",
         "label": "정상",
-        "message": "마지막 성공 2026-12-11 02:00",
-        "last_success": "2026-12-11T02:00:56+09:00"
+        "message": "마지막 성공 2026-12-11 10:30",
+        "last_success": "2026-12-11T10:30:48+09:00"
       }
     },
     "KLEAGUE": {
@@ -609,7 +609,7 @@
             "average": 6286.847222222223
           },
           "has_data": true,
-          "collected_at": "2026-12-11T02:01:27+09:00",
+          "collected_at": "2026-12-11T10:31:20+09:00",
           "last_game": "2026-12-09",
           "official": [
             {
@@ -658,7 +658,7 @@
             "average": null
           },
           "has_data": false,
-          "collected_at": "2026-12-11T02:01:43+09:00",
+          "collected_at": "2026-12-11T10:32:55+09:00",
           "last_game": null,
           "official": [],
           "official_status": "not_provided",
@@ -668,8 +668,8 @@
       "status": {
         "state": "ok",
         "label": "정상",
-        "message": "마지막 성공 2026-12-11 02:01",
-        "last_success": "2026-12-11T02:01:43+09:00"
+        "message": "마지막 성공 2026-12-11 10:32",
+        "last_success": "2026-12-11T10:32:55+09:00"
       }
     },
     "KBL": {
@@ -886,9 +886,9 @@
           "source": "collected",
           "items": {
             "regular": {
-              "attendance": 289849,
+              "attendance": 289839,
               "games": 91,
-              "average": 3185.153846153846
+              "average": 3185.043956043956
             },
             "postseason": {
               "attendance": 0,
@@ -897,19 +897,19 @@
             }
           },
           "total": {
-            "attendance": 289849,
+            "attendance": 289839,
             "games": 91,
-            "average": 3185.153846153846
+            "average": 3185.043956043956
           },
           "has_data": true,
-          "collected_at": "2026-12-11T02:02:11+09:00",
+          "collected_at": "2026-12-11T10:33:23+09:00",
           "last_game": "2026-12-10",
           "official": [
             {
               "key": "total",
               "label": "시즌 전체",
-              "official": 289849,
-              "ours": 289849,
+              "official": 289839,
+              "ours": 289839,
               "diff": 0,
               "note": "KBL 관중현황 '전체 관중현황' 시즌 합계 (정규+PO)"
             }
@@ -921,8 +921,8 @@
       "status": {
         "state": "ok",
         "label": "정상",
-        "message": "마지막 성공 2026-12-11 02:02",
-        "last_success": "2026-12-11T02:02:11+09:00"
+        "message": "마지막 성공 2026-12-11 10:33",
+        "last_success": "2026-12-11T10:33:23+09:00"
       }
     },
     "WKBL": {
@@ -1155,7 +1155,7 @@
             "average": 1351.032258064516
           },
           "has_data": true,
-          "collected_at": "2026-12-11T02:02:21+09:00",
+          "collected_at": "2026-12-11T10:33:33+09:00",
           "last_game": "2026-12-09",
           "official": [
             {
@@ -1179,8 +1179,8 @@
       "status": {
         "state": "ok",
         "label": "정상",
-        "message": "마지막 성공 2026-12-11 02:02",
-        "last_success": "2026-12-11T02:02:21+09:00"
+        "message": "마지막 성공 2026-12-11 10:33",
+        "last_success": "2026-12-11T10:33:33+09:00"
       }
     },
     "KOVO": {
@@ -1548,7 +1548,7 @@
             "average": 2170.9142857142856
           },
           "has_data": true,
-          "collected_at": "2026-12-11T02:02:44+09:00",
+          "collected_at": "2026-12-11T10:33:59+09:00",
           "last_game": "2026-12-10",
           "official": [],
           "official_status": "not_provided",
@@ -1558,8 +1558,8 @@
       "status": {
         "state": "ok",
         "label": "정상",
-        "message": "마지막 성공 2026-12-11 02:02",
-        "last_success": "2026-12-11T02:02:44+09:00"
+        "message": "마지막 성공 2026-12-11 10:33",
+        "last_success": "2026-12-11T10:33:59+09:00"
       }
     }
   },
@@ -6952,181 +6952,181 @@
           {
             "date": "2026-10-29",
             "day": 27,
-            "attendance": 137064,
+            "attendance": 137054,
             "games": 43
           },
           {
             "date": "2026-10-30",
             "day": 28,
-            "attendance": 140525,
+            "attendance": 140515,
             "games": 44
           },
           {
             "date": "2026-10-31",
             "day": 29,
-            "attendance": 149626,
+            "attendance": 149616,
             "games": 47
           },
           {
             "date": "2026-11-01",
             "day": 30,
-            "attendance": 163554,
+            "attendance": 163544,
             "games": 50
           },
           {
             "date": "2026-11-02",
             "day": 31,
-            "attendance": 165217,
+            "attendance": 165207,
             "games": 51
           },
           {
             "date": "2026-11-03",
             "day": 32,
-            "attendance": 167702,
+            "attendance": 167692,
             "games": 52
           },
           {
             "date": "2026-11-04",
             "day": 33,
-            "attendance": 170220,
+            "attendance": 170210,
             "games": 53
           },
           {
             "date": "2026-11-05",
             "day": 34,
-            "attendance": 171448,
+            "attendance": 171438,
             "games": 54
           },
           {
             "date": "2026-11-06",
             "day": 35,
-            "attendance": 173989,
+            "attendance": 173979,
             "games": 55
           },
           {
             "date": "2026-11-07",
             "day": 36,
-            "attendance": 183933,
+            "attendance": 183923,
             "games": 58
           },
           {
             "date": "2026-11-08",
             "day": 37,
-            "attendance": 195400,
+            "attendance": 195390,
             "games": 61
           },
           {
             "date": "2026-11-09",
             "day": 38,
-            "attendance": 197749,
+            "attendance": 197739,
             "games": 62
           },
           {
             "date": "2026-11-10",
             "day": 39,
-            "attendance": 199522,
+            "attendance": 199512,
             "games": 63
           },
           {
             "date": "2026-11-11",
             "day": 40,
-            "attendance": 202373,
+            "attendance": 202363,
             "games": 64
           },
           {
             "date": "2026-11-12",
             "day": 41,
-            "attendance": 204976,
+            "attendance": 204966,
             "games": 65
           },
           {
             "date": "2026-11-13",
             "day": 42,
-            "attendance": 207815,
+            "attendance": 207805,
             "games": 66
           },
           {
             "date": "2026-11-14",
             "day": 43,
-            "attendance": 220151,
+            "attendance": 220141,
             "games": 69
           },
           {
             "date": "2026-11-15",
             "day": 44,
-            "attendance": 233758,
+            "attendance": 233748,
             "games": 72
           },
           {
             "date": "2026-11-16",
             "day": 45,
-            "attendance": 237105,
+            "attendance": 237095,
             "games": 73
           },
           {
             "date": "2026-11-17",
             "day": 46,
-            "attendance": 240223,
+            "attendance": 240213,
             "games": 74
           },
           {
             "date": "2026-11-18",
             "day": 47,
-            "attendance": 242840,
+            "attendance": 242830,
             "games": 75
           },
           {
             "date": "2026-11-19",
             "day": 48,
-            "attendance": 247724,
+            "attendance": 247714,
             "games": 77
           },
           {
             "date": "2026-12-03",
             "day": 62,
-            "attendance": 253161,
+            "attendance": 253151,
             "games": 79
           },
           {
             "date": "2026-12-04",
             "day": 63,
-            "attendance": 257893,
+            "attendance": 257883,
             "games": 81
           },
           {
             "date": "2026-12-05",
             "day": 64,
-            "attendance": 270240,
+            "attendance": 270230,
             "games": 84
           },
           {
             "date": "2026-12-06",
             "day": 65,
-            "attendance": 279937,
+            "attendance": 279927,
             "games": 87
           },
           {
             "date": "2026-12-07",
             "day": 66,
-            "attendance": 282139,
+            "attendance": 282129,
             "games": 88
           },
           {
             "date": "2026-12-08",
             "day": 67,
-            "attendance": 284158,
+            "attendance": 284148,
             "games": 89
           },
           {
             "date": "2026-12-09",
             "day": 68,
-            "attendance": 286925,
+            "attendance": 286915,
             "games": 90
           },
           {
             "date": "2026-12-10",
             "day": 69,
-            "attendance": 289849,
+            "attendance": 289839,
             "games": 91
           }
         ],
@@ -8169,17 +8169,17 @@
           "date": "2026-12-10",
           "prev_date": "2025-12-10",
           "cur": {
-            "attendance": 289849,
+            "attendance": 289839,
             "games": 91,
-            "average": 3185.153846153846
+            "average": 3185.043956043956
           },
           "prev": {
             "attendance": 276883,
             "games": 96,
             "average": 2884.1979166666665
           },
-          "rate_attendance": 4.682844378311417,
-          "rate_average": 10.43464901448238
+          "rate_attendance": 4.6792327445166375,
+          "rate_average": 10.430838939270298
         },
         "notes": []
       },
