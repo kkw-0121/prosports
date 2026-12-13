@@ -1,7 +1,7 @@
 {
   "league": "KBL",
   "season": "2026-2027",
-  "collected_at": "2026-12-13T10:40:28+09:00",
+  "collected_at": "2026-12-14T01:34:07+09:00",
   "source_url": "https://www.kbl.or.kr/record/crowd",
   "games": [
     {
@@ -953,6 +953,36 @@
       "away": null,
       "venue": "잠실학생",
       "attendance": 3906
+    },
+    {
+      "game_id": "2026-2027-정규경기-96",
+      "date": "2026-12-13",
+      "stage": "regular",
+      "round": 3,
+      "home": "서울 SK",
+      "away": null,
+      "venue": "잠실학생",
+      "attendance": 4610
+    },
+    {
+      "game_id": "2026-2027-정규경기-97",
+      "date": "2026-12-13",
+      "stage": "regular",
+      "round": 3,
+      "home": "울산 현대모비스",
+      "away": null,
+      "venue": "울산동천",
+      "attendance": 3857
+    },
+    {
+      "game_id": "2026-2027-정규경기-98",
+      "date": "2026-12-13",
+      "stage": "regular",
+      "round": 3,
+      "home": "부산 KCC",
+      "away": null,
+      "venue": "부산사직",
+      "attendance": 4632
     }
   ],
   "notes": [
