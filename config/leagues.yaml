@@ -56,7 +56,7 @@ leagues:
       - { key: k2,   label: K리그2, stages: [k2],   first_row: 3, attendance_col: E, games_col: F }
       - { key: k_po, label: PO,     stages: [k_po], first_row: 3, attendance_col: G, games_col: H }
     total: [k1, k2, k_po]
-    collect: ["2026", "2027"]   # 2026은 PO가 아직 남아 있음
+    collect: ["2027"]            # 2026은 12/12 승강 PO로 끝나 확정 (마지막 수집값 고정)
 
   KBL:
     name: 남자농구

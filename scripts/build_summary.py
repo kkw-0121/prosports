@@ -195,14 +195,11 @@ def build_progress(cfg: dict, leagues_out: dict) -> list[dict]:
 
 
 def build_recent(cfg: dict, as_of: str) -> list[dict]:
-    """최근 7일 경기 목록 (자동 수집 시즌 기준)."""
+    """최근 7일 경기 목록 (수집한 경기별 자료 전체 기준: 막 끝나 확정된 시즌의 마지막 경기도 보이게)."""
     start = (datetime.fromisoformat(as_of) - timedelta(days=RECENT_DAYS - 1)).strftime("%Y-%m-%d")
     rows = []
     for code, lg in cfg["leagues"].items():
-        for sid in lg["collect"]:
-            p = DATA_DIR / "games" / f"{code}_{sid}.json"
-            if not p.exists():
-                continue
+        for p in sorted((DATA_DIR / "games").glob(f"{code}_*.json")):
             for g in load_json(p)["games"]:
                 if not (start <= g["date"] <= as_of):
                     continue

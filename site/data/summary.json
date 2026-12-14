@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T01:34:43+09:00",
+  "generated_at": "2026-12-14T09:40:42+09:00",
   "as_of": "2026-12-14",
   "excel_as_of": "2026.11.24",
   "rows": [
@@ -585,7 +585,7 @@
         },
         "2026": {
           "row": "2026 (2025-2026)",
-          "source": "collected",
+          "source": "final",
           "items": {
             "k1": {
               "attendance": 1935689,
@@ -3601,7 +3601,7 @@
       "KLEAGUE": {
         "season": "2026",
         "prev_season": "2025",
-        "state": "live",
+        "state": "final",
         "cur": [
           {
             "date": "2026-02-28",
