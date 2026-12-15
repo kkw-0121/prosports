@@ -1,7 +1,7 @@
 {
   "league": "KBL",
   "season": "2026-2027",
-  "collected_at": "2026-12-15T02:06:08+09:00",
+  "collected_at": "2026-12-15T10:32:37+09:00",
   "source_url": "https://www.kbl.or.kr/record/crowd",
   "games": [
     {
@@ -948,7 +948,7 @@
       "game_id": "2026-2027-정규경기-95",
       "date": "2026-12-12",
       "stage": "regular",
-      "round": 1,
+      "round": 3,
       "home": "서울 삼성",
       "away": null,
       "venue": "잠실학생",
