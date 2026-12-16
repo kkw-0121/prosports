@@ -1,7 +1,7 @@
 {
   "league": "KBL",
   "season": "2026-2027",
-  "collected_at": "2026-12-16T10:07:34+09:00",
+  "collected_at": "2026-12-17T01:06:07+09:00",
   "source_url": "https://www.kbl.or.kr/record/crowd",
   "games": [
     {
@@ -1003,6 +1003,16 @@
       "away": null,
       "venue": "잠실학생",
       "attendance": 3101
+    },
+    {
+      "game_id": "2026-2027-정규경기-101",
+      "date": "2026-12-16",
+      "stage": "regular",
+      "round": 3,
+      "home": "부산 KCC",
+      "away": null,
+      "venue": "부산사직",
+      "attendance": 2547
     }
   ],
   "notes": [
