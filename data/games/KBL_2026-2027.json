@@ -1,7 +1,7 @@
 {
   "league": "KBL",
   "season": "2026-2027",
-  "collected_at": "2026-12-17T09:54:01+09:00",
+  "collected_at": "2026-12-18T01:05:03+09:00",
   "source_url": "https://www.kbl.or.kr/record/crowd",
   "games": [
     {
@@ -1013,6 +1013,16 @@
       "away": null,
       "venue": "부산사직",
       "attendance": 2547
+    },
+    {
+      "game_id": "2026-2027-정규경기-102",
+      "date": "2026-12-17",
+      "stage": "regular",
+      "round": 3,
+      "home": "울산 현대모비스",
+      "away": null,
+      "venue": "울산동천",
+      "attendance": 1661
     }
   ],
   "notes": [
