@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:06:43+09:00",
+  "generated_at": "2026-12-17T09:54:38+09:00",
   "as_of": "2026-12-17",
   "excel_as_of": "2026.11.24",
   "rows": [
@@ -352,7 +352,7 @@
             "average": null
           },
           "has_data": false,
-          "collected_at": "2026-12-17T01:05:20+09:00",
+          "collected_at": "2026-12-17T09:53:09+09:00",
           "last_game": null,
           "official": [],
           "official_status": "not_provided",
@@ -362,8 +362,8 @@
       "status": {
         "state": "ok",
         "label": "정상",
-        "message": "마지막 성공 2026-12-17 01:05",
-        "last_success": "2026-12-17T01:05:20+09:00"
+        "message": "마지막 성공 2026-12-17 09:53",
+        "last_success": "2026-12-17T09:53:09+09:00"
       }
     },
     "KLEAGUE": {
@@ -658,7 +658,7 @@
             "average": null
           },
           "has_data": false,
-          "collected_at": "2026-12-17T01:05:39+09:00",
+          "collected_at": "2026-12-17T09:53:31+09:00",
           "last_game": null,
           "official": [],
           "official_status": "not_provided",
@@ -668,8 +668,8 @@
       "status": {
         "state": "ok",
         "label": "정상",
-        "message": "마지막 성공 2026-12-17 01:05",
-        "last_success": "2026-12-17T01:05:39+09:00"
+        "message": "마지막 성공 2026-12-17 09:53",
+        "last_success": "2026-12-17T09:53:31+09:00"
       }
     },
     "KBL": {
@@ -902,7 +902,7 @@
             "average": 3235.633663366337
           },
           "has_data": true,
-          "collected_at": "2026-12-17T01:06:07+09:00",
+          "collected_at": "2026-12-17T09:54:01+09:00",
           "last_game": "2026-12-16",
           "official": [
             {
@@ -921,8 +921,8 @@
       "status": {
         "state": "ok",
         "label": "정상",
-        "message": "마지막 성공 2026-12-17 01:06",
-        "last_success": "2026-12-17T01:06:07+09:00"
+        "message": "마지막 성공 2026-12-17 09:54",
+        "last_success": "2026-12-17T09:54:01+09:00"
       }
     },
     "WKBL": {
@@ -1155,7 +1155,7 @@
             "average": 1327.3783783783783
           },
           "has_data": true,
-          "collected_at": "2026-12-17T01:06:18+09:00",
+          "collected_at": "2026-12-17T09:54:11+09:00",
           "last_game": "2026-12-16",
           "official": [
             {
@@ -1179,8 +1179,8 @@
       "status": {
         "state": "ok",
         "label": "정상",
-        "message": "마지막 성공 2026-12-17 01:06",
-        "last_success": "2026-12-17T01:06:18+09:00"
+        "message": "마지막 성공 2026-12-17 09:54",
+        "last_success": "2026-12-17T09:54:11+09:00"
       }
     },
     "KOVO": {
@@ -1548,7 +1548,7 @@
             "average": 2189.9625
           },
           "has_data": true,
-          "collected_at": "2026-12-17T01:06:43+09:00",
+          "collected_at": "2026-12-17T09:54:38+09:00",
           "last_game": "2026-12-16",
           "official": [],
           "official_status": "not_provided",
@@ -1558,8 +1558,8 @@
       "status": {
         "state": "ok",
         "label": "정상",
-        "message": "마지막 성공 2026-12-17 01:06",
-        "last_success": "2026-12-17T01:06:43+09:00"
+        "message": "마지막 성공 2026-12-17 09:54",
+        "last_success": "2026-12-17T09:54:38+09:00"
       }
     }
   },
