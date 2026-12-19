@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:02:36+09:00",
+  "generated_at": "2026-12-19T09:52:42+09:00",
   "as_of": "2026-12-19",
   "excel_as_of": "2026.11.24",
   "rows": [
@@ -352,7 +352,7 @@
             "average": null
           },
           "has_data": false,
-          "collected_at": "2026-12-19T01:01:14+09:00",
+          "collected_at": "2026-12-19T09:50:54+09:00",
           "last_game": null,
           "official": [],
           "official_status": "not_provided",
@@ -362,8 +362,8 @@
       "status": {
         "state": "ok",
         "label": "정상",
-        "message": "마지막 성공 2026-12-19 01:01",
-        "last_success": "2026-12-19T01:01:14+09:00"
+        "message": "마지막 성공 2026-12-19 09:50",
+        "last_success": "2026-12-19T09:50:54+09:00"
       }
     },
     "KLEAGUE": {
@@ -658,7 +658,7 @@
             "average": null
           },
           "has_data": false,
-          "collected_at": "2026-12-19T01:01:32+09:00",
+          "collected_at": "2026-12-19T09:51:36+09:00",
           "last_game": null,
           "official": [],
           "official_status": "not_provided",
@@ -666,10 +666,10 @@
         }
       },
       "status": {
-        "state": "ok",
-        "label": "정상",
-        "message": "마지막 성공 2026-12-19 01:01",
-        "last_success": "2026-12-19T01:01:32+09:00"
+        "state": "fail",
+        "label": "실패",
+        "message": "[2027] 플레이오프(데이터 포털) 수집 실패 → K리그1·2는 갱신, PO는 직전 값(0경기) 유지: data.kleague.com 에서 손님 접속 주소를 찾지 못함",
+        "last_success": "2026-12-19T09:51:36+09:00"
       }
     },
     "KBL": {
@@ -902,7 +902,7 @@
             "average": 3214.359223300971
           },
           "has_data": true,
-          "collected_at": "2026-12-19T01:02:00+09:00",
+          "collected_at": "2026-12-19T09:52:05+09:00",
           "last_game": "2026-12-18",
           "official": [
             {
@@ -921,8 +921,8 @@
       "status": {
         "state": "ok",
         "label": "정상",
-        "message": "마지막 성공 2026-12-19 01:02",
-        "last_success": "2026-12-19T01:02:00+09:00"
+        "message": "마지막 성공 2026-12-19 09:52",
+        "last_success": "2026-12-19T09:52:05+09:00"
       }
     },
     "WKBL": {
@@ -1155,7 +1155,7 @@
             "average": 1327.3783783783783
           },
           "has_data": true,
-          "collected_at": "2026-12-19T01:02:11+09:00",
+          "collected_at": "2026-12-19T09:52:15+09:00",
           "last_game": "2026-12-18",
           "official": [
             {
@@ -1179,8 +1179,8 @@
       "status": {
         "state": "ok",
         "label": "정상",
-        "message": "마지막 성공 2026-12-19 01:02",
-        "last_success": "2026-12-19T01:02:11+09:00"
+        "message": "마지막 성공 2026-12-19 09:52",
+        "last_success": "2026-12-19T09:52:15+09:00"
       }
     },
     "KOVO": {
@@ -1548,7 +1548,7 @@
             "average": 2182.059523809524
           },
           "has_data": true,
-          "collected_at": "2026-12-19T01:02:36+09:00",
+          "collected_at": "2026-12-19T09:52:42+09:00",
           "last_game": "2026-12-18",
           "official": [],
           "official_status": "not_provided",
@@ -1558,8 +1558,8 @@
       "status": {
         "state": "ok",
         "label": "정상",
-        "message": "마지막 성공 2026-12-19 01:02",
-        "last_success": "2026-12-19T01:02:36+09:00"
+        "message": "마지막 성공 2026-12-19 09:52",
+        "last_success": "2026-12-19T09:52:42+09:00"
       }
     }
   },
