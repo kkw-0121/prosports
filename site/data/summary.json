@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T01:01:38+09:00",
+  "generated_at": "2026-12-21T10:19:36+09:00",
   "as_of": "2026-12-21",
   "excel_as_of": "2026.11.24",
   "rows": [
@@ -70,9 +70,9 @@
       "row": "2027 (2026-2027)",
       "year": "2027",
       "split": "2026-2027",
-      "attendance": 599940,
-      "games": 234,
-      "average": 2563.846153846154,
+      "attendance": 605648,
+      "games": 240,
+      "average": 2523.5333333333333,
       "complete": true
     }
   ],
@@ -352,7 +352,7 @@
             "average": null
           },
           "has_data": false,
-          "collected_at": "2026-12-21T01:00:15+09:00",
+          "collected_at": "2026-12-21T10:18:17+09:00",
           "last_game": null,
           "official": [],
           "official_status": "not_provided",
@@ -362,8 +362,8 @@
       "status": {
         "state": "ok",
         "label": "정상",
-        "message": "마지막 성공 2026-12-21 01:00",
-        "last_success": "2026-12-21T01:00:15+09:00"
+        "message": "마지막 성공 2026-12-21 10:18",
+        "last_success": "2026-12-21T10:18:17+09:00"
       }
     },
     "KLEAGUE": {
@@ -658,7 +658,7 @@
             "average": null
           },
           "has_data": false,
-          "collected_at": "2026-12-21T01:00:33+09:00",
+          "collected_at": "2026-12-21T10:18:35+09:00",
           "last_game": null,
           "official": [],
           "official_status": "not_provided",
@@ -668,8 +668,8 @@
       "status": {
         "state": "ok",
         "label": "정상",
-        "message": "마지막 성공 2026-12-21 01:00",
-        "last_success": "2026-12-21T01:00:33+09:00"
+        "message": "마지막 성공 2026-12-21 10:18",
+        "last_success": "2026-12-21T10:18:35+09:00"
       }
     },
     "KBL": {
@@ -902,7 +902,7 @@
             "average": 3251.4587155963304
           },
           "has_data": true,
-          "collected_at": "2026-12-21T01:01:02+09:00",
+          "collected_at": "2026-12-21T10:19:02+09:00",
           "last_game": "2026-12-20",
           "official": [
             {
@@ -921,8 +921,8 @@
       "status": {
         "state": "ok",
         "label": "정상",
-        "message": "마지막 성공 2026-12-21 01:01",
-        "last_success": "2026-12-21T01:01:02+09:00"
+        "message": "마지막 성공 2026-12-21 10:19",
+        "last_success": "2026-12-21T10:19:02+09:00"
       }
     },
     "WKBL": {
@@ -1139,9 +1139,9 @@
           "source": "collected",
           "items": {
             "regular": {
-              "attendance": 49113,
-              "games": 37,
-              "average": 1327.3783783783783
+              "attendance": 54821,
+              "games": 43,
+              "average": 1274.906976744186
             },
             "postseason": {
               "attendance": 0,
@@ -1150,37 +1150,35 @@
             }
           },
           "total": {
-            "attendance": 49113,
-            "games": 37,
-            "average": 1327.3783783783783
+            "attendance": 54821,
+            "games": 43,
+            "average": 1274.906976744186
           },
           "has_data": true,
-          "collected_at": "2026-12-21T01:01:13+09:00",
+          "collected_at": "2026-12-21T10:19:11+09:00",
           "last_game": "2026-12-20",
           "official": [
             {
               "key": "total",
               "label": "시즌 전체",
-              "official": 49113,
-              "ours": 49113,
+              "official": 54821,
+              "ours": 54821,
               "diff": 0,
               "note": "WKBL 역대관중현황 시즌 합계 (정규+PO+챔프전)"
             }
           ],
           "official_status": "provided",
-          "notes": [
-            "관중 반영 대기 6경기 (연맹 집계 반영 후 포함): 2026-12-14 BNK 썸-삼성생명, 2026-12-16 우리은행-신한은행, 2026-12-18 삼성생명-하나은행"
-          ],
+          "notes": [],
           "played_games": 43,
-          "pending_games": 6,
-          "reflected_through": "2026-12-13"
+          "pending_games": 0,
+          "reflected_through": "2026-12-20"
         }
       },
       "status": {
         "state": "ok",
         "label": "정상",
-        "message": "마지막 성공 2026-12-21 01:01",
-        "last_success": "2026-12-21T01:01:13+09:00"
+        "message": "마지막 성공 2026-12-21 10:19",
+        "last_success": "2026-12-21T10:19:11+09:00"
       }
     },
     "KOVO": {
@@ -1548,7 +1546,7 @@
             "average": 2232.0227272727275
           },
           "has_data": true,
-          "collected_at": "2026-12-21T01:01:38+09:00",
+          "collected_at": "2026-12-21T10:19:36+09:00",
           "last_game": "2026-12-20",
           "official": [],
           "official_status": "not_provided",
@@ -1558,8 +1556,8 @@
       "status": {
         "state": "ok",
         "label": "정상",
-        "message": "마지막 성공 2026-12-21 01:01",
-        "last_success": "2026-12-21T01:01:38+09:00"
+        "message": "마지막 성공 2026-12-21 10:19",
+        "last_success": "2026-12-21T10:19:36+09:00"
       }
     }
   },
@@ -8283,6 +8281,12 @@
             "day": 43,
             "attendance": 49113,
             "games": 37
+          },
+          {
+            "date": "2026-12-20",
+            "day": 50,
+            "attendance": 54821,
+            "games": 43
           }
         ],
         "prev": [],
@@ -9452,7 +9456,7 @@
       "away": "삼성생명",
       "venue": "아산이순신체육관",
       "attendance": null,
-      "pending": true
+      "pending": false
     },
     {
       "league": "KOVO",
@@ -9512,7 +9516,7 @@
       "away": "BNK 썸",
       "venue": "아산이순신체육관",
       "attendance": null,
-      "pending": true
+      "pending": false
     },
     {
       "league": "WKBL",
@@ -9522,7 +9526,7 @@
       "away": "KB스타즈",
       "venue": "인천도원체육관",
       "attendance": null,
-      "pending": true
+      "pending": false
     },
     {
       "league": "KOVO",
@@ -9582,7 +9586,7 @@
       "away": "하나은행",
       "venue": "용인실내체육관",
       "attendance": null,
-      "pending": true
+      "pending": false
     },
     {
       "league": "KOVO",
@@ -9652,7 +9656,7 @@
       "away": "신한은행",
       "venue": "아산이순신체육관",
       "attendance": null,
-      "pending": true
+      "pending": false
     },
     {
       "league": "KOVO",

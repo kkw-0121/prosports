@@ -1,7 +1,7 @@
 {
   "league": "WKBL",
   "season": "2026-2027",
-  "collected_at": "2026-12-21T01:01:13+09:00",
+  "collected_at": "2026-12-21T10:19:11+09:00",
   "source_url": "https://www.wkbl.or.kr/game/sch/schedule1.asp + https://www.wkbl.or.kr/history/crowd.asp",
   "games": [
     {
@@ -496,7 +496,7 @@
       "result_ym": "202612",
       "attendance": null,
       "attendance_known": false,
-      "pending": true
+      "pending": false
     },
     {
       "game_id": "047-01-39",
@@ -509,7 +509,7 @@
       "result_ym": "202612",
       "attendance": null,
       "attendance_known": false,
-      "pending": true
+      "pending": false
     },
     {
       "game_id": "047-01-40",
@@ -522,7 +522,7 @@
       "result_ym": "202612",
       "attendance": null,
       "attendance_known": false,
-      "pending": true
+      "pending": false
     },
     {
       "game_id": "047-01-41",
@@ -535,7 +535,7 @@
       "result_ym": "202612",
       "attendance": null,
       "attendance_known": false,
-      "pending": true
+      "pending": false
     },
     {
       "game_id": "047-01-42",
@@ -548,7 +548,7 @@
       "result_ym": "202612",
       "attendance": null,
       "attendance_known": false,
-      "pending": true
+      "pending": false
     },
     {
       "game_id": "047-01-43",
@@ -561,15 +561,15 @@
       "result_ym": "202612",
       "attendance": null,
       "attendance_known": false,
-      "pending": true
+      "pending": false
     }
   ],
   "attendance_method": "season_total_snapshot",
-  "season_total": 49113,
+  "season_total": 54821,
   "stage_totals": {
     "regular": {
-      "attendance": 49113,
-      "games": 37
+      "attendance": 54821,
+      "games": 43
     },
     "postseason": {
       "attendance": 0,
@@ -606,6 +606,15 @@
       "games": 37,
       "total": 49113,
       "recorded_at": "2026-12-14T01:34:19+09:00"
+    },
+    {
+      "last_game": "2026-12-20",
+      "games": 43,
+      "total": 54821,
+      "recorded_at": "2026-12-21T10:19:11+09:00"
     }
+  ],
+  "notes": [
+    "관중 반영 대기 경기 6개가 한꺼번에 반영됨 → 경기별 구분 불가 (합계는 정확)"
   ]
 }
