@@ -1,7 +1,7 @@
 {
   "league": "WKBL",
   "season": "2026-2027",
-  "collected_at": "2026-12-21T10:19:11+09:00",
+  "collected_at": "2026-12-22T01:14:31+09:00",
   "source_url": "https://www.wkbl.or.kr/game/sch/schedule1.asp + https://www.wkbl.or.kr/history/crowd.asp",
   "games": [
     {
@@ -562,6 +562,19 @@
       "attendance": null,
       "attendance_known": false,
       "pending": false
+    },
+    {
+      "game_id": "047-01-44",
+      "game_type": "01",
+      "date": "2026-12-21",
+      "stage": "regular",
+      "home": "하나은행",
+      "away": "신한은행",
+      "venue": "부천체육관",
+      "result_ym": "202612",
+      "attendance": null,
+      "attendance_known": false,
+      "pending": true
     }
   ],
   "attendance_method": "season_total_snapshot",
@@ -613,8 +626,5 @@
       "total": 54821,
       "recorded_at": "2026-12-21T10:19:11+09:00"
     }
-  ],
-  "notes": [
-    "관중 반영 대기 경기 6개가 한꺼번에 반영됨 → 경기별 구분 불가 (합계는 정확)"
   ]
 }
