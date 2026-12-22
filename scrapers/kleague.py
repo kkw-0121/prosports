@@ -6,6 +6,7 @@
   데이터센터 > 공식기록 > 관중정보 > '경기별' 표(리그 3=플레이오프)를 헤드리스 브라우저로 조회.
 - 포털이 실패하면 K리그1·2는 그대로 갱신하고, 플레이오프는 직전 값을 유지한다.
   PO 기간(11~12월)이거나 이미 PO 경기가 있으면 '실패'로 알림(메일)이 가고, 그 밖의 시기엔 참고 메모만 남긴다.
+- 시즌 개막 전(홈페이지에 끝난 경기가 하나도 없음)에는 플레이오프가 있을 수 없으므로 포털을 조회하지 않음.
 - 리그컵은 집계 제외라 조회하지 않음.
 """
 from __future__ import annotations
@@ -196,7 +197,7 @@ def collect(season: str) -> Result:
     games, official = _homepage(http, season)
     notes, partial_error = [], None
     try:
-        po = _portal_po(season)
+        po = _portal_po(season) if games else []       # 개막 전이면 PO도 없음 → 포털 조회 생략
     except Exception as e:  # noqa: BLE001 — K리그1·2는 살리고 PO만 직전 값 유지
         prev = load_previous("KLEAGUE", season) or {}
         po = [g for g in prev.get("games", []) if g["stage"] == "k_po"]

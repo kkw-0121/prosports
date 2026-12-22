@@ -5,8 +5,9 @@ WKBL 사이트에는 경기별 관중 수가 없다. 그래서:
     · 월별 화면의 game_type 01 → 정규리그 / '플레이오프/챔피언결정전' 화면 → PO / 그 밖(올스타 등)은 제외
 - 관중 수: 역대관중현황(crowd.asp)의 시즌 합계를 매 수집마다 저장(season_total)
     · 진행 중 시즌은 구단별 값이 없고 시즌 합계만 공개됨
-    · 새로 끝난 경기는 '반영 대기(pending)'로 두고, 합계가 늘었을 때 대기 경기가 1경기면 증가분 = 그 경기 관중
-    · 알 수 없으면 경기별 관중은 비워 둠(attendance_known=false). 추정하지 않음
+    · 새로 끝난 경기는 '반영 대기(pending)'로 두고, 합계가 늘면 반영된 것으로 봄
+    · 경기별 관중은 항상 비워 둠(attendance_known=false). 합계 증가분으로 계산하지 않음:
+      연맹이 앞 경기를 늦게 올려 섞일 수 있음 (2026-12-06 경기가 3,376명으로 잘못 계산된 적 있음)
 - 정규/PO 관중 합계(stage_totals): PO 시작 전 = 시즌 합계 전체가 정규리그.
   PO가 시작되면 마지막 정규리그 시점의 합계를 정규리그 값으로 고정하고, 이후 증가분을 PO로 계산.
 """
@@ -114,20 +115,17 @@ def collect(season: str) -> Result:
     notes = []
 
     # ---- 경기별 관중
-    # 이전에 정한 값은 유지. 새로 끝난 경기는 pending(관중 반영 대기)으로 두고,
-    # 시즌 합계가 늘었을 때 대기 경기가 정확히 1경기면 증가분 = 그 경기 관중.
+    # 연맹이 공개하지 않으므로 항상 비워 둠. 새로 끝난 경기는 pending(관중 반영 대기)으로 두고,
+    # 시즌 합계가 늘면 대기를 풂.
     for g in games:
         old = prev_games.get(g["game_id"])
         if old is not None and old.get("venue"):
             g["venue"] = old["venue"]                     # 이미 읽은 경기장은 다시 요청하지 않음
         else:
             g["venue"] = _venue(http, code, g)
-        if old is not None:
-            for k in ("attendance", "attendance_known", "pending"):
-                g[k] = old.get(k)
-        else:
-            g["attendance"], g["attendance_known"] = None, False
-            g["pending"] = prev_total is not None        # 첫 수집 때는 아래 기준점으로 정함
+        g["attendance"], g["attendance_known"] = None, False
+        # 처음 보는 경기는 반영 대기로 시작 (첫 수집 때는 아래 기준점으로 정함)
+        g["pending"] = old.get("pending") if old is not None else prev_total is not None
     if prev_total is None:
         anchor = (load_config().get("wkbl_anchor") or {}).get(season)
         ordered = sorted(games, key=lambda g: (g["date"], g["stage"] != "regular", int(g["game_id"].split("-")[-1])))
@@ -147,13 +145,10 @@ def collect(season: str) -> Result:
         if delta < 0:
             notes.append(f"시즌 합계가 {delta:,}명 줄었음 (연맹 정정으로 보임)")
         elif delta > 0:
-            if len(pending) == 1:
-                pending[0]["attendance"], pending[0]["attendance_known"] = delta, True
-                pending[0]["pending"] = False
-            elif not pending:
+            if not pending:
                 notes.append(f"새 경기 없이 시즌 합계가 {delta:+,}명 바뀜 (연맹 정정으로 보임)")
             else:
-                notes.append(f"관중 반영 대기 경기 {len(pending)}개가 한꺼번에 반영됨 → 경기별 구분 불가 (합계는 정확)")
+                notes.append(f"시즌 합계가 {delta:+,}명 늘어 대기 경기 {len(pending)}개를 반영된 것으로 봄 (경기별 관중은 미공개)")
                 for g in pending:
                     g["pending"] = False
 
@@ -174,10 +169,6 @@ def collect(season: str) -> Result:
         notes.append("정규리그 종료 시점 합계를 확보하지 못해 정규/PO 관중을 나눌 수 없음 (합계만 정확)")
     stage_totals = {"regular": {"attendance": reg_att, "games": reg_n},
                     "postseason": {"attendance": po_att, "games": po_n}}
-
-    known = sum(g["attendance"] for g in games if g["attendance_known"])
-    if known > total:
-        raise CollectError(f"WKBL 경기별 관중 합({known:,})이 시즌 합계({total:,})보다 큼")
 
     # 시즌 합계 기록 (날짜별 누적 관중 그래프용). 합계나 반영 경기 수가 바뀔 때만 한 줄 추가
     history = list(prev.get("total_history") or [])
