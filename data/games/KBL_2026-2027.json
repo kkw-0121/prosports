@@ -1,7 +1,7 @@
 {
   "league": "KBL",
   "season": "2026-2027",
-  "collected_at": "2026-12-23T09:57:09+09:00",
+  "collected_at": "2026-12-24T01:16:05+09:00",
   "source_url": "https://www.kbl.or.kr/record/crowd",
   "games": [
     {
@@ -1113,6 +1113,16 @@
       "away": null,
       "venue": "잠실학생",
       "attendance": 2708
+    },
+    {
+      "game_id": "2026-2027-정규경기-112",
+      "date": "2026-12-23",
+      "stage": "regular",
+      "round": 3,
+      "home": "고양 소노",
+      "away": null,
+      "venue": "고양소노아레나",
+      "attendance": 3731
     }
   ],
   "notes": [
