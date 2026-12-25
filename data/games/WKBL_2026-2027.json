@@ -1,7 +1,7 @@
 {
   "league": "WKBL",
   "season": "2026-2027",
-  "collected_at": "2026-12-25T01:15:07+09:00",
+  "collected_at": "2026-12-25T09:55:14+09:00",
   "source_url": "https://www.wkbl.or.kr/game/sch/schedule1.asp + https://www.wkbl.or.kr/history/crowd.asp",
   "games": [
     {
@@ -645,8 +645,5 @@
       "total": 57558,
       "recorded_at": "2026-12-25T01:15:07+09:00"
     }
-  ],
-  "notes": [
-    "시즌 합계가 +2,737명 늘어 대기 경기 2개를 반영된 것으로 봄 (경기별 관중은 미공개)"
   ]
 }
