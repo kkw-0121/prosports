@@ -1,7 +1,7 @@
 {
   "league": "WKBL",
   "season": "2026-2027",
-  "collected_at": "2026-12-25T09:55:14+09:00",
+  "collected_at": "2026-12-26T01:05:53+09:00",
   "source_url": "https://www.wkbl.or.kr/game/sch/schedule1.asp + https://www.wkbl.or.kr/history/crowd.asp",
   "games": [
     {
@@ -588,6 +588,19 @@
       "attendance": null,
       "attendance_known": false,
       "pending": false
+    },
+    {
+      "game_id": "047-01-46",
+      "game_type": "01",
+      "date": "2026-12-25",
+      "stage": "regular",
+      "home": "삼성생명",
+      "away": "신한은행",
+      "venue": "용인실내체육관",
+      "result_ym": "202612",
+      "attendance": null,
+      "attendance_known": false,
+      "pending": true
     }
   ],
   "attendance_method": "season_total_snapshot",

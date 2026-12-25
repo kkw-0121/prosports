@@ -1,7 +1,7 @@
 {
   "league": "KBL",
   "season": "2026-2027",
-  "collected_at": "2026-12-25T09:55:04+09:00",
+  "collected_at": "2026-12-26T01:05:41+09:00",
   "source_url": "https://www.kbl.or.kr/record/crowd",
   "games": [
     {
@@ -1143,6 +1143,36 @@
       "away": null,
       "venue": "수원 KT 소닉붐 아레나",
       "attendance": 2715
+    },
+    {
+      "game_id": "2026-2027-정규경기-115",
+      "date": "2026-12-25",
+      "stage": "regular",
+      "round": 3,
+      "home": "고양 소노",
+      "away": null,
+      "venue": "고양소노아레나",
+      "attendance": 6248
+    },
+    {
+      "game_id": "2026-2027-정규경기-116",
+      "date": "2026-12-25",
+      "stage": "regular",
+      "round": 3,
+      "home": "창원 LG",
+      "away": null,
+      "venue": "창원체육관",
+      "attendance": 4549
+    },
+    {
+      "game_id": "2026-2027-정규경기-117",
+      "date": "2026-12-25",
+      "stage": "regular",
+      "round": 3,
+      "home": "서울 SK",
+      "away": null,
+      "venue": "잠실학생",
+      "attendance": 5205
     }
   ],
   "notes": [
