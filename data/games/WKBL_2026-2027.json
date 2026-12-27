@@ -1,7 +1,7 @@
 {
   "league": "WKBL",
   "season": "2026-2027",
-  "collected_at": "2026-12-27T09:51:47+09:00",
+  "collected_at": "2026-12-28T00:59:29+09:00",
   "source_url": "https://www.wkbl.or.kr/game/sch/schedule1.asp + https://www.wkbl.or.kr/history/crowd.asp",
   "games": [
     {
@@ -623,6 +623,19 @@
       "home": "BNK 썸",
       "away": "우리은행",
       "venue": "부산사직실내체육관",
+      "result_ym": "202612",
+      "attendance": null,
+      "attendance_known": false,
+      "pending": true
+    },
+    {
+      "game_id": "047-01-49",
+      "game_type": "01",
+      "date": "2026-12-27",
+      "stage": "regular",
+      "home": "KB스타즈",
+      "away": "신한은행",
+      "venue": "청주체육관",
       "result_ym": "202612",
       "attendance": null,
       "attendance_known": false,
