@@ -1,7 +1,7 @@
 {
   "league": "WKBL",
   "season": "2026-2027",
-  "collected_at": "2026-12-28T00:59:29+09:00",
+  "collected_at": "2026-12-28T09:56:42+09:00",
   "source_url": "https://www.wkbl.or.kr/game/sch/schedule1.asp + https://www.wkbl.or.kr/history/crowd.asp",
   "games": [
     {
@@ -600,7 +600,7 @@
       "result_ym": "202612",
       "attendance": null,
       "attendance_known": false,
-      "pending": true
+      "pending": false
     },
     {
       "game_id": "047-01-47",
@@ -613,7 +613,7 @@
       "result_ym": "202612",
       "attendance": null,
       "attendance_known": false,
-      "pending": true
+      "pending": false
     },
     {
       "game_id": "047-01-48",
@@ -626,7 +626,7 @@
       "result_ym": "202612",
       "attendance": null,
       "attendance_known": false,
-      "pending": true
+      "pending": false
     },
     {
       "game_id": "047-01-49",
@@ -639,15 +639,15 @@
       "result_ym": "202612",
       "attendance": null,
       "attendance_known": false,
-      "pending": true
+      "pending": false
     }
   ],
   "attendance_method": "season_total_snapshot",
-  "season_total": 57558,
+  "season_total": 67418,
   "stage_totals": {
     "regular": {
-      "attendance": 57558,
-      "games": 45
+      "attendance": 67418,
+      "games": 49
     },
     "postseason": {
       "attendance": 0,
@@ -696,6 +696,15 @@
       "games": 45,
       "total": 57558,
       "recorded_at": "2026-12-25T01:15:07+09:00"
+    },
+    {
+      "last_game": "2026-12-27",
+      "games": 49,
+      "total": 67418,
+      "recorded_at": "2026-12-28T09:56:42+09:00"
     }
+  ],
+  "notes": [
+    "시즌 합계가 +9,860명 늘어 대기 경기 4개를 반영된 것으로 봄 (경기별 관중은 미공개)"
   ]
 }
