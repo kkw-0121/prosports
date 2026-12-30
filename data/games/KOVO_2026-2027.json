@@ -1,7 +1,7 @@
 {
   "league": "KOVO",
   "season": "2026-2027",
-  "collected_at": "2026-12-30T14:56:08+09:00",
+  "collected_at": "2026-12-31T06:34:06+09:00",
   "source_url": "https://kovo.co.kr/games/v-leagues/schedules?season=023&gender=all&league=201",
   "games": [
     {
@@ -1125,6 +1125,28 @@
       "away": "흥국생명",
       "venue": "서울장충체육관",
       "attendance": 2975
+    },
+    {
+      "game_id": "023-201-1-103",
+      "date": "2026-12-30",
+      "stage": "regular",
+      "division": "men",
+      "league_name": "정규리그",
+      "home": "한국전력",
+      "away": "OK저축은행",
+      "venue": "수원체육관",
+      "attendance": 1725
+    },
+    {
+      "game_id": "023-201-2-104",
+      "date": "2026-12-30",
+      "stage": "regular",
+      "division": "women",
+      "league_name": "정규리그",
+      "home": "IBK기업은행",
+      "away": "정관장",
+      "venue": "화성종합실내체육관",
+      "attendance": 2097
     }
   ],
   "notes": [
