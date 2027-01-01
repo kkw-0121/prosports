@@ -1,7 +1,7 @@
 {
   "league": "WKBL",
   "season": "2026-2027",
-  "collected_at": "2027-01-01T15:23:57+09:00",
+  "collected_at": "2027-01-02T06:47:56+09:00",
   "source_url": "https://www.wkbl.or.kr/game/sch/schedule1.asp + https://www.wkbl.or.kr/history/crowd.asp",
   "games": [
     {
@@ -663,6 +663,19 @@
       "away": "신한은행",
       "venue": "부산사직실내체육관",
       "result_ym": "202612",
+      "attendance": null,
+      "attendance_known": false,
+      "pending": true
+    },
+    {
+      "game_id": "047-01-52",
+      "game_type": "01",
+      "date": "2027-01-01",
+      "stage": "regular",
+      "home": "우리은행",
+      "away": "KB스타즈",
+      "venue": "아산이순신체육관",
+      "result_ym": "202701",
       "attendance": null,
       "attendance_known": false,
       "pending": true

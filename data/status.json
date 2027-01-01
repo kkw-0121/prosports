@@ -1,8 +1,8 @@
 {
   "leagues": {
     "KBO": {
-      "last_attempt": "2027-01-01T15:23:12+09:00",
-      "last_success": "2027-01-01T15:23:12+09:00",
+      "last_attempt": "2027-01-02T06:47:14+09:00",
+      "last_success": "2027-01-02T06:47:14+09:00",
       "last_error": null,
       "seasons": {
         "2027": {
@@ -13,8 +13,8 @@
       }
     },
     "KLEAGUE": {
-      "last_attempt": "2027-01-01T15:23:17+09:00",
-      "last_success": "2027-01-01T15:23:17+09:00",
+      "last_attempt": "2027-01-02T06:47:18+09:00",
+      "last_success": "2027-01-02T06:47:18+09:00",
       "last_error": null,
       "seasons": {
         "2027": {
@@ -25,20 +25,20 @@
       }
     },
     "KBL": {
-      "last_attempt": "2027-01-01T15:23:46+09:00",
-      "last_success": "2027-01-01T15:23:46+09:00",
+      "last_attempt": "2027-01-02T06:47:45+09:00",
+      "last_success": "2027-01-02T06:47:45+09:00",
       "last_error": null,
       "seasons": {
         "2026-2027": {
-          "games": 127,
-          "attendance": 425014,
+          "games": 129,
+          "attendance": 432304,
           "warnings": []
         }
       }
     },
     "WKBL": {
-      "last_attempt": "2027-01-01T15:23:57+09:00",
-      "last_success": "2027-01-01T15:23:57+09:00",
+      "last_attempt": "2027-01-02T06:47:56+09:00",
+      "last_success": "2027-01-02T06:47:56+09:00",
       "last_error": null,
       "seasons": {
         "2026-2027": {
@@ -49,19 +49,17 @@
       }
     },
     "KOVO": {
-      "last_attempt": "2027-01-01T15:24:24+09:00",
-      "last_success": "2027-01-01T15:24:24+09:00",
+      "last_attempt": "2027-01-02T06:48:19+09:00",
+      "last_success": "2027-01-02T06:48:19+09:00",
       "last_error": null,
       "seasons": {
         "2026-2027": {
-          "games": 107,
-          "attendance": 246231,
-          "warnings": [
-            "관중 0명: 023-201-1-107 (2027-01-01)"
-          ]
+          "games": 108,
+          "attendance": 252237,
+          "warnings": []
         }
       }
     }
   },
-  "updated_at": "2027-01-01T15:24:24+09:00"
+  "updated_at": "2027-01-02T06:48:19+09:00"
 }
