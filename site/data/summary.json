@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:30:18+09:00",
+  "generated_at": "2027-01-01T15:24:24+09:00",
   "as_of": "2027-01-01",
   "excel_as_of": "2026.11.24",
   "rows": [
@@ -71,8 +71,8 @@
       "year": "2027",
       "split": "2026-2027",
       "attendance": 738663,
-      "games": 282,
-      "average": 2619.372340425532,
+      "games": 283,
+      "average": 2610.1166077738517,
       "complete": true
     }
   ],
@@ -352,7 +352,7 @@
             "average": null
           },
           "has_data": false,
-          "collected_at": "2027-01-01T06:29:11+09:00",
+          "collected_at": "2027-01-01T15:23:12+09:00",
           "last_game": null,
           "official": [],
           "official_status": "not_provided",
@@ -362,8 +362,8 @@
       "status": {
         "state": "ok",
         "label": "정상",
-        "message": "마지막 성공 2027-01-01 06:29",
-        "last_success": "2027-01-01T06:29:11+09:00"
+        "message": "마지막 성공 2027-01-01 15:23",
+        "last_success": "2027-01-01T15:23:12+09:00"
       }
     },
     "KLEAGUE": {
@@ -658,7 +658,7 @@
             "average": null
           },
           "has_data": false,
-          "collected_at": "2027-01-01T06:29:15+09:00",
+          "collected_at": "2027-01-01T15:23:17+09:00",
           "last_game": null,
           "official": [],
           "official_status": "not_provided",
@@ -668,8 +668,8 @@
       "status": {
         "state": "ok",
         "label": "정상",
-        "message": "마지막 성공 2027-01-01 06:29",
-        "last_success": "2027-01-01T06:29:15+09:00"
+        "message": "마지막 성공 2027-01-01 15:23",
+        "last_success": "2027-01-01T15:23:17+09:00"
       }
     },
     "KBL": {
@@ -902,7 +902,7 @@
             "average": 3346.566929133858
           },
           "has_data": true,
-          "collected_at": "2027-01-01T06:29:43+09:00",
+          "collected_at": "2027-01-01T15:23:46+09:00",
           "last_game": "2026-12-31",
           "official": [
             {
@@ -921,8 +921,8 @@
       "status": {
         "state": "ok",
         "label": "정상",
-        "message": "마지막 성공 2027-01-01 06:29",
-        "last_success": "2027-01-01T06:29:43+09:00"
+        "message": "마지막 성공 2027-01-01 15:23",
+        "last_success": "2027-01-01T15:23:46+09:00"
       }
     },
     "WKBL": {
@@ -1155,7 +1155,7 @@
             "average": 1375.8775510204082
           },
           "has_data": true,
-          "collected_at": "2027-01-01T06:29:53+09:00",
+          "collected_at": "2027-01-01T15:23:57+09:00",
           "last_game": "2026-12-30",
           "official": [
             {
@@ -1179,8 +1179,8 @@
       "status": {
         "state": "ok",
         "label": "정상",
-        "message": "마지막 성공 2027-01-01 06:29",
-        "last_success": "2027-01-01T06:29:53+09:00"
+        "message": "마지막 성공 2027-01-01 15:23",
+        "last_success": "2027-01-01T15:23:57+09:00"
       }
     },
     "KOVO": {
@@ -1518,8 +1518,8 @@
           "items": {
             "men_regular": {
               "attendance": 123472,
-              "games": 53,
-              "average": 2329.6603773584907
+              "games": 54,
+              "average": 2286.5185185185187
             },
             "men_postseason": {
               "attendance": 0,
@@ -1544,12 +1544,12 @@
           },
           "total": {
             "attendance": 246231,
-            "games": 106,
-            "average": 2322.933962264151
+            "games": 107,
+            "average": 2301.2242990654204
           },
           "has_data": true,
-          "collected_at": "2027-01-01T06:30:18+09:00",
-          "last_game": "2026-12-31",
+          "collected_at": "2027-01-01T15:24:24+09:00",
+          "last_game": "2027-01-01",
           "official": [],
           "official_status": "not_provided",
           "notes": []
@@ -1558,8 +1558,8 @@
       "status": {
         "state": "ok",
         "label": "정상",
-        "message": "마지막 성공 2027-01-01 06:30",
-        "last_success": "2027-01-01T06:30:18+09:00"
+        "message": "마지막 성공 2027-01-01 15:24",
+        "last_success": "2027-01-01T15:24:24+09:00"
       }
     }
   },
@@ -8698,6 +8698,12 @@
             "day": 62,
             "attendance": 246231,
             "games": 106
+          },
+          {
+            "date": "2027-01-01",
+            "day": 63,
+            "attendance": 246231,
+            "games": 107
           }
         ],
         "prev": [
@@ -9561,27 +9567,37 @@
           }
         ],
         "compare": {
-          "day": 62,
-          "date": "2026-12-31",
-          "prev_date": "2025-12-18",
+          "day": 63,
+          "date": "2027-01-01",
+          "prev_date": "2025-12-19",
           "cur": {
             "attendance": 246231,
-            "games": 106,
-            "average": 2322.933962264151
+            "games": 107,
+            "average": 2301.2242990654204
           },
           "prev": {
-            "attendance": 234810,
-            "games": 105,
-            "average": 2236.285714285714
+            "attendance": 239079,
+            "games": 107,
+            "average": 2234.3831775700933
           },
-          "rate_attendance": 4.863932541203527,
-          "rate_average": 3.8746501587393465
+          "rate_attendance": 2.991479803746879,
+          "rate_average": 2.9914798037468793
         },
         "notes": []
       }
     }
   ],
   "recent": [
+    {
+      "league": "KOVO",
+      "date": "2027-01-01",
+      "label": "남자부 정규리그",
+      "home": "대한항공",
+      "away": "삼성화재",
+      "venue": "인천계양체육관",
+      "attendance": 0,
+      "pending": false
+    },
     {
       "league": "KOVO",
       "date": "2026-12-31",

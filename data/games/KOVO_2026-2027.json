@@ -1,7 +1,7 @@
 {
   "league": "KOVO",
   "season": "2026-2027",
-  "collected_at": "2027-01-01T06:30:18+09:00",
+  "collected_at": "2027-01-01T15:24:24+09:00",
   "source_url": "https://kovo.co.kr/games/v-leagues/schedules?season=023&gender=all&league=201",
   "games": [
     {
@@ -1169,6 +1169,17 @@
       "away": "한국도로공사",
       "venue": "수원체육관",
       "attendance": 2556
+    },
+    {
+      "game_id": "023-201-1-107",
+      "date": "2027-01-01",
+      "stage": "regular",
+      "division": "men",
+      "league_name": "정규리그",
+      "home": "대한항공",
+      "away": "삼성화재",
+      "venue": "인천계양체육관",
+      "attendance": 0
     }
   ],
   "notes": [
